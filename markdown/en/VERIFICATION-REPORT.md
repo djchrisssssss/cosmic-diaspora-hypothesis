@@ -65,7 +65,7 @@ Biological claims were verified through literature review and PubMed database cr
 | 8 | Abiogenesis probability unknown, range ~1 to 10⁻⁴⁰ (§1.6) | Standard characterization in astrobiology; no consensus on *f*_l bounds. The 10⁻⁴⁰ extreme is cited in Penrose-type arguments. | ✅ Verified (correctly stated as unknown) |
 | 9 | Anthropic Principle / observation selection effects (§0.3) | Bostrom 2002 correctly cited; N=1 self-selection argument is standard in anthropic reasoning literature. | ✅ Verified |
 
-**Result: 7/9 fully verified, 2/9 partially verified or debated (all correctly qualified in the paper).**
+**Result: 6/9 fully verified, 3/9 partially verified or debated (all correctly qualified in the paper).**
 
 ### 2b. Physics, Materials Science & Engineering Claims
 
@@ -89,7 +89,7 @@ Biological claims were verified through literature review and PubMed database cr
 
 ## 3. Citation & Reference Verification
 
-Total references: **67**. By source type (machine audit, [`verification.json`](../../verification/verification.json)): **45 DOI, 20 URL-only, 2 arXiv**. For traceability, the per-item verification below is organized by revision batch rather than by source type: 37 original DOIs (§3a), 17 original URL-only institutional/mission references (§3b), 12 new references [55]–[66] added in v3 (§3c), and 1 new reference [67] added in v4 (§3d). All original 37 DOIs were verified via CrossRef API for resolution, author accuracy, and publication metadata; the 12 new references are verified below in Section 3c.
+Total references: **67**. By source type (machine audit, [`verification.json`](../../verification/verification.json)): **45 DOI, 20 URL-only, 2 arXiv**. For traceability, the per-item verification below is organized by revision batch rather than by source type: 36 original DOIs (§3a), 18 original URL-only institutional/mission references (§3b), 12 new references [55]–[66] added in v3 (§3c), and 1 new reference [67] added in v4 (§3d). All original 36 DOIs were verified via CrossRef API for resolution, author accuracy, and publication metadata; the 12 new references are verified below in Section 3c.
 
 ### 3a. Full DOI Verification
 
@@ -132,11 +132,11 @@ Total references: **67**. By source type (machine audit, [`verification.json`](.
 | [53] | 10.1017/S1473550404001910 | Melott, Lieberman, Laird et al. | Int. J. Astrobiology | 2004 | ✅ | Correct |
 | [54] | 10.1038/nature17196 | Wallner, Feige, Kinoshita et al. | Nature | 2016 | ✅ | Correct |
 
-**Result: 37/37 DOIs resolved successfully. 4 year discrepancies found, all resolved.**
+**Result: 36/36 DOIs resolved successfully. 4 year discrepancies found, all resolved.**
 
 ### 3b. URL-Only References (No DOI)
 
-17 references are institutional or mission pages without DOIs:
+18 references are institutional or mission pages without DOIs:
 
 | Ref | Type | Source |
 |-----|------|--------|
@@ -256,10 +256,10 @@ These are edits made to prepare the document for public release. They are logged
 | Category | Verified | Partially Verified / Debated | Total |
 |----------|----------|------------------------------|-------|
 | Astrophysical claims | 13 | 0 | 13 |
-| Biological claims | 7 | 2 (correctly qualified) | 9 |
+| Biological claims | 6 | 3 (correctly qualified) | 9 |
 | Physics & engineering claims | 11 | 0 | 11 |
-| Citation DOIs (original, full verification) | 37 | 0 | 37 |
-| URL-only references (original) | 17 (institutional) | 0 | 17 |
+| Citation DOIs (original, full verification) | 36 | 0 | 36 |
+| URL-only references (original) | 18 (institutional) | 0 | 18 |
 | New references v3 [55]–[66] | 12 | 0 | 12 |
 | New reference v4 [67] | 1 | 0 | 1 |
 | Structural modifications (v2) | 14 | 0 | 14 |
