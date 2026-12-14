@@ -57,6 +57,6 @@ Zenodo 於 2026-12-14 典藏英文版 PDF。書目資料見 [CITATION.cff](./CIT
 
 [概念 DOI](https://doi.org/10.5281/zenodo.18965613) 代表整個典藏系列。[1.0.0 版](https://doi.org/10.5281/zenodo.18965614) 於 2026-03-12 發布。
 
-作者使用 GPT-5、Claude Opus 4、OpenClaw、Claude Code 與 Codex 協助起草和查核，並對假說、信度判斷及結論負責。
+作者使用 GPT（GPT-5、GPT-6.3 Astra）與 Claude（Opus、Fable）模型，透過 Codex、Claude Code 與 OpenClaw 協助起草和查核，並對假說、信度判斷及結論負責。
 
 [貢獻指南](./CONTRIBUTING.md) · [CC BY 4.0 授權](./LICENSE)

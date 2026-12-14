@@ -61,6 +61,6 @@ Zenodo archived the English PDF on 2026-12-14. See [CITATION.cff](./CITATION.cff
 
 The [concept DOI](https://doi.org/10.5281/zenodo.18965613) identifies all versions. [Version 1.0.0](https://doi.org/10.5281/zenodo.18965614) was published on 2026-03-12.
 
-The author used GPT-5, Claude Opus 4, OpenClaw, Claude Code and Codex to help draft and check the text. The author takes responsibility for the hypotheses, ratings and conclusions.
+The author used GPT models (GPT-5, GPT-6.3 Astra) and Claude models (Opus, Fable), through Codex, Claude Code and OpenClaw, to help draft and check the text. The author takes responsibility for the hypotheses, ratings and conclusions.
 
 [Contributing](./CONTRIBUTING.md) · [CC BY 4.0](./LICENSE)

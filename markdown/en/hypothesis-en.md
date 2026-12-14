@@ -1396,7 +1396,7 @@ Working paper 4.0.0 · 2026-12-14 · [CC BY 4.0](https://creativecommons.org/lic
 
 Cite the English PDF archived on Zenodo using DOI [10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374). The [concept DOI](https://doi.org/10.5281/zenodo.18965613) identifies all versions, including [version 1.0.0](https://doi.org/10.5281/zenodo.18965614).
 
-The author used GPT-5, Claude Opus 4, OpenClaw, Claude Code and Codex to help prepare and check the text. The author is responsible for the hypotheses, judgments and conclusions. The [author-run audit](./VERIFICATION-REPORT.md) covers references and selected calculations. It does not test the hypotheses.
+The author used GPT models (GPT-5, GPT-6.3 Astra) and Claude models (Opus, Fable), through Codex, Claude Code and OpenClaw, to help prepare and check the text. The author is responsible for the hypotheses, judgments and conclusions. The [author-run audit](./VERIFICATION-REPORT.md) covers references and selected calculations. It does not test the hypotheses.
 
 ## References
 
