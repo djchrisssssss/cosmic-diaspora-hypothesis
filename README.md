@@ -2,7 +2,7 @@
 
 # Cosmic Diaspora Hypothesis · 宇宙播遷假說
 
-**[Working paper 4.0.0](https://doi.org/10.5281/zenodo.25200374) · 2026-12-14 · Has not undergone peer review**
+**[Working paper 4.0.1](https://doi.org/10.5281/zenodo.25203434) · 2026-12-15 · Has not undergone peer review**
 
 **Kris Lai** · [Aomi Labs](https://aomilabs.com/) · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · contact@aomilabs.com
 
@@ -55,12 +55,12 @@ make pdf
 
 ## Cite this paper
 
-Lai, K. (2026). *Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena* (Version 4.0.0) [Working paper]. Zenodo. [https://doi.org/10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374)
+Lai, K. (2026). *Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena* (Version 4.0.1) [Working paper]. Zenodo. [https://doi.org/10.5281/zenodo.25203434](https://doi.org/10.5281/zenodo.25203434)
 
-Zenodo archived the English PDF on 2026-12-14. See [CITATION.cff](./CITATION.cff) for citation metadata and [commit `a1eac66`](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis/tree/a1eac662dbd22e6fc40e7c9082116efffc075db1) for the source files used to build it. If you cite a different revision of the repository, include its commit ID.
+Zenodo archived the English PDF on 2026-12-15. Version 4.0.1 updates only the AI-assistance statement; version 4.0.0 is [10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374). See [CITATION.cff](./CITATION.cff) for citation metadata and [tag `v4.0.1`](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis/tree/v4.0.1) for the source files used to build it. If you cite a different revision of the repository, include its commit ID.
 
 The [concept DOI](https://doi.org/10.5281/zenodo.18965613) identifies all versions. [Version 1.0.0](https://doi.org/10.5281/zenodo.18965614) was published on 2026-03-12.
 
-The author used GPT-5, Claude Opus 4, OpenClaw, Claude Code and Codex to help draft and check the text. The author takes responsibility for the hypotheses, ratings and conclusions.
+The author used GPT models (GPT-5, GPT-6.3 Astra) and Claude models (Opus, Fable), through Codex, Claude Code and OpenClaw, to help draft and check the text. The author takes responsibility for the hypotheses, ratings and conclusions.
 
 [Contributing](./CONTRIBUTING.md) · [CC BY 4.0](./LICENSE)

@@ -2,7 +2,7 @@
 
 # 宇宙播遷假說 · Cosmic Diaspora Hypothesis
 
-**[工作論文 4.0.0](https://doi.org/10.5281/zenodo.25200374) · 2026-12-14 · 尚未經同儕審查**
+**[工作論文 4.0.1](https://doi.org/10.5281/zenodo.25203434) · 2026-12-15 · 尚未經同儕審查**
 
 **Kris Lai** · [Aomi Labs](https://aomilabs.com/) · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · contact@aomilabs.com
 
@@ -51,12 +51,12 @@ make pdf
 
 ## 引用本論文
 
-Lai, K. (2026). *Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena* (Version 4.0.0) [Working paper]. Zenodo. [https://doi.org/10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374)
+Lai, K. (2026). *Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena* (Version 4.0.1) [Working paper]. Zenodo. [https://doi.org/10.5281/zenodo.25203434](https://doi.org/10.5281/zenodo.25203434)
 
-Zenodo 於 2026-12-14 典藏英文版 PDF。書目資料見 [CITATION.cff](./CITATION.cff)，編譯該 PDF 所用的原始檔見 [Git 提交 `a1eac66`](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis/tree/a1eac662dbd22e6fc40e7c9082116efffc075db1)。若引用其他修訂稿，請附上該稿的 Git 提交識別碼。
+Zenodo 於 2026-12-15 典藏英文版 PDF。4.0.1 版只更新 AI 協助的聲明；4.0.0 版為 [10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374)。書目資料見 [CITATION.cff](./CITATION.cff)，編譯該 PDF 所用的原始檔見 [Git 標籤 `v4.0.1`](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis/tree/v4.0.1)。若引用其他修訂稿，請附上該稿的 Git 提交識別碼。
 
 [概念 DOI](https://doi.org/10.5281/zenodo.18965613) 代表整個典藏系列。[1.0.0 版](https://doi.org/10.5281/zenodo.18965614) 於 2026-03-12 發布。
 
-作者使用 GPT-5、Claude Opus 4、OpenClaw、Claude Code 與 Codex 協助起草和查核，並對假說、信度判斷及結論負責。
+作者使用 GPT（GPT-5、GPT-6.3 Astra）與 Claude（Opus、Fable）模型，透過 Codex、Claude Code 與 OpenClaw 協助起草和查核，並對假說、信度判斷及結論負責。
 
 [貢獻指南](./CONTRIBUTING.md) · [CC BY 4.0 授權](./LICENSE)
