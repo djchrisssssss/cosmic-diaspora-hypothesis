@@ -1,6 +1,6 @@
 {
   "bib_path": "latex/references.bib",
-  "bib_sha256": "e32d8b57d59878281e6dcf4468583bf5f347d1e594067bcf7095f31cfad251b4",
+  "bib_sha256": "959f6147786a58c5ea3b6e86e08e49174291a6e1259db69d21e863c48c515517",
   "json_output": "verification/verification.json",
   "csv_output": "verification/verification.csv",
   "summary": {
@@ -12,8 +12,8 @@
       "arxiv": 2
     },
     "status_counts": {
-      "verified": 63,
-      "failed": 4
+      "verified": 65,
+      "failed": 2
     },
     "manual_review_keys": [],
     "document_count_consistency": {
@@ -620,17 +620,17 @@
       "title": "{Mars Express MARSIS} (Mars Advanced Radar for Subsurface and Ionosphere Sounding)",
       "year": null,
       "doi": null,
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/mars-express-orbiter-instruments",
       "eprint": null,
       "archive_prefix": null,
       "source_type": "url",
-      "checked_url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
-      "verification_status": "failed",
-      "http_status": 404,
-      "resolved_url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
-      "resolved_identifier": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
+      "checked_url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/mars-express-orbiter-instruments",
+      "verification_status": "verified",
+      "http_status": 200,
+      "resolved_url": "https://www.esa.int/articles/about-us/directorates/science/mars-express/mars-express-orbiter-instruments",
+      "resolved_identifier": "https://www.esa.int/articles/about-us/directorates/science/mars-express/mars-express-orbiter-instruments",
       "resolved_title": null,
-      "notes": "Endpoint responded with 404."
+      "notes": null
     },
     {
       "reference_number": 32,
@@ -658,17 +658,17 @@
       "title": "{EnVision} Mission",
       "year": null,
       "doi": null,
-      "url": "https://www.esa.int/Science_Exploration/Space_Science/Envision",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/envision-factsheet",
       "eprint": null,
       "archive_prefix": null,
       "source_type": "url",
-      "checked_url": "https://www.esa.int/Science_Exploration/Space_Science/Envision",
-      "verification_status": "failed",
-      "http_status": 404,
-      "resolved_url": "https://www.esa.int/about-us/directorates/science/envision",
-      "resolved_identifier": "https://www.esa.int/Science_Exploration/Space_Science/Envision",
+      "checked_url": "https://www.esa.int/articles/about-us/directorates/science/envision-factsheet",
+      "verification_status": "verified",
+      "http_status": 200,
+      "resolved_url": "https://www.esa.int/articles/about-us/directorates/science/envision-factsheet",
+      "resolved_identifier": "https://www.esa.int/articles/about-us/directorates/science/envision-factsheet",
       "resolved_title": null,
-      "notes": "Endpoint responded with 404."
+      "notes": null
     },
     {
       "reference_number": 34,

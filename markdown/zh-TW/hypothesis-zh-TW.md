@@ -1438,11 +1438,11 @@ Seabed 2030 計畫 [25] 的推進將持續擴大全球海底測繪覆蓋率。**
 
 [30] NASA MRO SHARAD (Shallow Radar). https://mars.nasa.gov/mro/mission/instruments/sharad/
 
-[31] ESA Mars Express MARSIS (Mars Advanced Radar for Subsurface and Ionosphere Sounding). https://www.esa.int/Science_Exploration/Space_Science/Mars_Express
+[31] ESA Mars Express MARSIS (Mars Advanced Radar for Subsurface and Ionosphere Sounding). https://www.esa.int/articles/about-us/directorates/science/mars-express/mars-express-orbiter-instruments
 
 [32] NASA VERITAS (Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy). https://science.nasa.gov/mission/veritas/
 
-[33] ESA EnVision Mission. https://www.esa.int/Science_Exploration/Space_Science/Envision
+[33] ESA EnVision Mission. https://www.esa.int/articles/about-us/directorates/science/envision-factsheet
 
 [34] Cliver, E. W. & Dietrich, W. F. (2013). "The 1859 space weather event revisited: limits of extreme activity." *Journal of Space Weather and Space Climate*, 3, A31. https://doi.org/10.1051/swsc/2013053
 

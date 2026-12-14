@@ -51,7 +51,7 @@
 | arXiv 預印本 | 2/2 | arXiv |
 | **引用總數** | **67** | |
 
-> 引用計數依據機器稽核（[`verification.json`](./verification/verification.json)）的來源類型分類。67 篇中，[55]–[66]（12 篇）為 v3 修訂新增、[67]（Sagan 1973，Kardashev 分級內插）為 v4 新增。v3 新增涵蓋：費米悖論消解、生命起源貝氏分析、NfoLD 框架、技術標記可偵測性、金星約束、3I/ATLAS、Rubin 天文台。2026-12-14 重跑時，20 項純 URL 檢查中有 4 項回傳錯誤（兩個 ADS 頁面對自動化請求回 HTTP 405；兩個 ESA 頁面因改版回 404），詳見查核報告的「剩餘輕微備註」。完整方法論、逐項驗證表格及 DOI 審計詳見[引用與事實查核報告](./markdown/zh-TW/VERIFICATION-REPORT-zh-TW.md)。
+> 引用計數依據機器稽核（[`verification.json`](./verification/verification.json)）的來源類型分類。67 篇中，[55]–[66]（12 篇）為 v3 修訂新增、[67]（Sagan 1973，Kardashev 分級內插）為 v4 新增。v3 新增涵蓋：費米悖論消解、生命起源貝氏分析、NfoLD 框架、技術標記可偵測性、金星約束、3I/ATLAS、Rubin 天文台。2026-12-14 重跑時，20 項純 URL 檢查中有 2 項回傳錯誤（兩個 ADS 頁面對自動化請求回 HTTP 405），詳見查核報告的「剩餘輕微備註」。完整方法論、逐項驗證表格及 DOI 審計詳見[引用與事實查核報告](./markdown/zh-TW/VERIFICATION-REPORT-zh-TW.md)。
 
 ---
 

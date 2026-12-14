@@ -51,7 +51,7 @@ Citations and quoted figures have been checked with computational tools and publ
 | arXiv preprints | 2/2 | arXiv |
 | **Total references** | **67** | |
 
-> Reference counts follow the source-type classification in the machine audit ([`verification.json`](./verification/verification.json)). Of the 67, references [55]–[66] (12) were added in the v3 revision and [67] (Sagan 1973, Kardashev-scale interpolation) in v4. The v3 additions cover Fermi paradox dissolution, abiogenesis Bayesian analysis, NfoLD framework, technosignature detectability, Venus constraints, 3I/ATLAS, Rubin Observatory. In the 2026-12-14 re-run, 4 of the 20 URL-only checks returned errors (two ADS pages answer automated requests with HTTP 405; two ESA pages are 404 after a site restructure); see the audit's Remaining Minor Notes. Full methodology, per-claim tables, and the complete DOI audit are documented in the [Reference & Fact Audit](./markdown/en/VERIFICATION-REPORT.md).
+> Reference counts follow the source-type classification in the machine audit ([`verification.json`](./verification/verification.json)). Of the 67, references [55]–[66] (12) were added in the v3 revision and [67] (Sagan 1973, Kardashev-scale interpolation) in v4. The v3 additions cover Fermi paradox dissolution, abiogenesis Bayesian analysis, NfoLD framework, technosignature detectability, Venus constraints, 3I/ATLAS, Rubin Observatory. In the 2026-12-14 re-run, 2 of the 20 URL-only checks returned errors (two ADS pages answer automated requests with HTTP 405); see the audit's Remaining Minor Notes. Full methodology, per-claim tables, and the complete DOI audit are documented in the [Reference & Fact Audit](./markdown/en/VERIFICATION-REPORT.md).
 
 ---
 
