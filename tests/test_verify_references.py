@@ -46,3 +46,9 @@ class ReferenceTests(unittest.TestCase):
     def test_missing_count_is_a_mismatch(self):
         self.assertFalse(audit.build_summary([], [{"matches_bib_count": False}], True)
                          ["document_count_consistency"]["all_matched"])
+
+    def test_signed_storage_redirects(self):
+        url = "https://storage.example.org/file.pdf"
+        self.assertEqual(audit.public_redirect(url + "?ref=normal"), url + "?ref=normal")
+        for key in ("AWSAccessKeyId", "Signature", "X-Amz-Signature"):
+            self.assertEqual(audit.public_redirect(url + "?expires=123&" + key + "=example"), url)

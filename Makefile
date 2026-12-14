@@ -15,7 +15,7 @@ else
 RUN_PYTHON := $(VENV_PYTHON)
 endif
 
-.PHONY: setup verify-references verify-references-offline check-sync test pdf clean
+.PHONY: setup verify-references verify-references-offline check-sync test resilience pdf clean
 
 setup:
 	$(PYTHON) -m venv $(VENV)
@@ -29,6 +29,10 @@ verify-references-offline:
 
 check-sync:
 	$(RUN_PYTHON) scripts/check_sync.py
+	$(RUN_PYTHON) scripts/resilience.py --check
+
+resilience:
+	$(RUN_PYTHON) scripts/resilience.py --write
 
 test:
 	$(RUN_PYTHON) -m unittest discover -s tests

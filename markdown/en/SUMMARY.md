@@ -15,7 +15,9 @@ The author assigns **high** confidence to locally habitable environments on anci
 ## What can we test?
 
 - **What does an empty search mean?** Suppose 100 independent targets yield no detections, with equal sensitivity and no false positives. At a 90% chance of finding a specified signature when present, its one-sided 95% upper prevalence bound is **3.28%**. At 10% sensitivity the bound rises to **29.51%**. At 1% the survey provides no useful upper bound. A claim about observers that leave no trace lies outside this test.
-- **When does a second settlement help?** Suppose each settlement has a 10% chance of missing the same recovery deadline. Independent failures give a **1%** chance that both fail. With a failure correlation of 0.5 the risk is **5.5%**, rising to **10%** for perfectly correlated failures. Both settlements could depend on one supplier.
+- **When does a second settlement help?** Suppose each settlement has a 10% chance of missing the same recovery deadline. Independent failures give a **1%** chance that both fail. With a failure correlation of 0.5 the risk is **5.5%**, rising to **10%** for perfectly correlated failures. If the first site is unchanged, the second cuts the risk of losing the service everywhere by 90%, 45% or 0%, respectively. These are relative reductions.
+
+**Why the supply map matters.** In §11.3, a site must sustain 100 kW throughout the last day of a 30-day interruption in deliveries. Two hypothetical three-site networks have the same single-site miss probability (10%) and the same joint miss probability for every pair (4.375%). Yet all three miss together **4.0234%** of the time when they share one indispensable input, compared with **0.7275%** under pairwise sharing. This measures the risk of missing a service target everywhere. It cannot estimate the probability of extinction. [Compare the two designs](../../assets/resilience-en.svg).
 
 These numbers illustrate assumptions. Actual estimates would require survey calibration or operational data. The argument for building independent settlements is the author's view. This working paper has not undergone peer review.
 

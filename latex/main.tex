@@ -3,6 +3,7 @@
 \usepackage{amsmath}
 \usepackage{amssymb}
 \usepackage{graphicx}
+\usepackage{tikz}
 \usepackage{hyperref}
 \usepackage{booktabs}
 \usepackage{siunitx}
@@ -63,7 +64,8 @@
   Du2018,NASA_ArtemisII,Cooke2021,Morishima2017,Sandwell2014,Yu2024,
   Seu2007,Jordan2009,Seligman2025,Jewitt2025,Cordiner2025,Hutsemekers2026,
   Hibberd2025,RubinSurveyProgress,Hoover2022,Dorsey2025,Marceta2023,Bergner2023,
-  Epley2007,Sagan1973%
+  Epley2007,Sagan1973,
+  Bobbio2001,SnyderDaskin2007,Bruckner2014,KeeterJan2014,KeeterJul2014%
 }
 
 \title{Cosmic Diaspora Hypothesis:\\
@@ -78,13 +80,13 @@ Civilization Evolution, and Extraterrestrial Phenomena}
 \date{December 14, 2026}
 
 \begin{abstract}
-This paper distinguishes three hypotheses about life on different worlds: independent origins, natural transfer and deliberate deployment by a technological civilization. The number of opportunities for life to arise constrains none of the transfer rates by itself. We compare a direct Mars-to-Earth route with a hypothetical relay through Venus. The relay requires an early temperate Venus in one class of climate models. Even under that assumption, overlapping habitable intervals leave the route undetermined. We also separate the origin, location and physical form of a proposed source from errors in observing it. For each search, the relevant question is which predicted signatures a survey could recover. Two illustrative calculations show how detection efficiency changes a null result and how shared failures limit the value of a second settlement. This working paper reports no detection of extraterrestrial technology or past migration.
+This paper distinguishes three hypotheses about life on different worlds: independent origins, natural transfer and deliberate deployment by a technological civilization. The number of opportunities for life to arise constrains none of the transfer rates by itself. We compare a direct Mars-to-Earth route with a hypothetical relay through Venus. The relay requires an early temperate Venus in one class of climate models. Even under that assumption, overlapping habitable intervals leave the route undetermined. We also separate the origin, location and physical form of a proposed source from errors in observing it. For each search, the relevant question is which predicted signatures a survey could recover. We examine how detection efficiency changes the interpretation of a null result. We also model recovery of a critical service after resupply stops. Two hypothetical three-site networks with the same individual and pairwise failure probabilities have different risks of missing the target everywhere (4.0234\% and 0.7275\%). This difference depends on which inputs the sites share. This working paper reports no detection of extraterrestrial technology or past migration.
 \end{abstract}
 
 \maketitle
 
 \section*{How to read this document}
-Length does not measure confidence. Parts I and II review observations alongside engineering extrapolations. Parts III, V and VII ask what an assumed system would require and what a survey could detect. Parts IV and VI compare speculative histories. The ratings distinguish habitability, life and technology. They express the author's judgment. The human mission in Part VI is a personal position. A civilization defined to leave no observable trace falls outside empirical testing.
+Length does not measure confidence. Parts I and II review observations alongside engineering extrapolations. Parts III, V and VII ask what an assumed system would require and what a survey could detect. Parts IV and VI compare speculative histories. The ratings distinguish habitability, life and technology. They express the author's judgment. Part VI separates the author's proposed goals from a conditional model of service recovery. A civilization defined to leave no observable trace falls outside empirical testing.
 
 \section{Methodology \& Scope}\label{sec:methodology}
 
@@ -1426,7 +1428,7 @@ Earth & $\geq$4.0B years ago (liquid water possibly by ${\sim}$4.4B years ago~\c
 
 \textbf{Competing routes.} At the proposed departure time about 3.5 billion years ago, Earth was already a possible destination. The relay requires the optimistic Venus climate scenario. If Venus never had the required surface environment, that rules out this surface relay while leaving direct transfer to Earth open. Overlapping windows alone cannot establish a direction of travel.
 
-The stage durations and risk labels below illustrate a possible sequence. They are assumptions for comparison. Their ordering depends on how long each outpost requires resupply and on how often its suppliers fail together.
+The durations illustrate one possible sequence. A more dispersed network can still depend on a single input. The last column identifies what to test at each stage.
 
 Staged model for interstellar deployment:
 
@@ -1436,12 +1438,12 @@ Staged model for interstellar deployment:
 \footnotesize
 \begin{tabular}{P{0.176\textwidth}P{0.144\textwidth}P{0.345\textwidth}P{0.206\textwidth}}
 \toprule
-Stage & Timescale & Core Objective & Risk Level \\
+Stage & Timescale & Core Objective & Question for a recovery test \\
 \midrule
-Single-planet civilization & 0--$10^{4}$ years & Establish planetary-scale energy control & Extremely high (single point of failure) \\
-Interplanetary expansion & $10^{4}$--$10^{6}$ years & Establish adjacent planetary nodes & High (fragile supply chain) \\
-Intra-stellar-system network & $10^{6}$--$10^{7}$ years & Complete multi-node redundancy within the stellar system & Medium (partial node self-sufficiency) \\
-Interstellar diffusion & $10^{6}$--$10^{9}$ years & Deploy first to neighboring stellar systems (single transits ${\sim}10^{1}$--$10^{5}$ years depending on speed, 0.1c to Voyager-class), then across the galaxy (${\sim}10^{7}$ years at 0.01--0.1c under the assumptions of Sec.~\ref{sec:von-neumann}; up to ${\sim}10^{9}$ years at Voyager-class speeds) & Low (multi-system redundancy) \\
+Single-planet civilization & 0--$10^{4}$ years & Establish planetary-scale energy control & Can local power restart? \\
+Interplanetary expansion & $10^{4}$--$10^{6}$ years & Establish adjacent planetary nodes & Can crews replace a controller without deliveries? \\
+Intra-stellar-system network & $10^{6}$--$10^{7}$ years & Complete multi-node redundancy within the stellar system & Do sites share a software defect? \\
+Interstellar diffusion & $10^{6}$--$10^{9}$ years & Deploy first to neighboring stellar systems (single transits ${\sim}10^{1}$--$10^{5}$ years depending on speed, 0.1c to Voyager-class), then across the galaxy (${\sim}10^{7}$ years at 0.01--0.1c under the assumptions of Sec.~\ref{sec:von-neumann}; up to ${\sim}10^{9}$ years at Voyager-class speeds) & Can a site recover without remote instructions? \\
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -1507,7 +1509,7 @@ Associated material & Mineral structures and recent contamination & Is there ind
 
 \subsubsection{Cosmic-Scale Severance Mechanisms}\label{sec:severance-mechanisms}
 
-When interstellar deployment remains incomplete, the following cosmic-scale events can trigger total collapse of the civilization network:
+These hazards differ in range, mechanism and exposure. Their occurrence rates alone cannot predict how often a service fails across an entire network.
 
 \begin{table*}[htbp]
 \caption{Cosmic-scale severance mechanisms.}
@@ -1528,39 +1530,32 @@ Supernova explosion & Nearby core-collapse supernova (ozone depletion) & Severe 
 \end{tabular}
 \end{table*}
 
-The common characteristic of these events: \textbf{destruction of the ecological supply chain and information carriers.}
+For each event, identify which sites and inputs are exposed, for how long, and what remains available. Failure of a common input can couple distant sites. Other events may spare all of the required inputs.
 
 \subsubsection{Structural Model of Civilization Reset}\label{sec:reset-model}
 
-When a planetary-scale catastrophe occurs, civilizational collapse follows a specific sequence:
+Consider a loss of communication during an interruption of deliveries. A crew may lose access to remote instructions. If a controller then fails, power may remain unavailable and manufacturing may stop. A usable local copy of the procedure, a tested spare or independent power can interrupt this sequence.
 
-\begin{enumerate}
-  \item \textbf{First-layer collapse: Communication and navigation disruption}---Cross-planetary nodes lose contact.
-  \item \textbf{Second-layer collapse: Energy network severance}---Nodes dependent on external supply lose power.
-  \item \textbf{Third-layer collapse: Loss of manufacturing capability}---Critical infrastructure can no longer be repaired or replaced.
-  \item \textbf{Fourth-layer collapse: Knowledge transmission rupture}---High-dimensional knowledge loses its carriers; only oral fragments persist.
-  \item \textbf{Terminal outcome: Civilization reverts to a low-complexity state}---Only genetic-level continuity and mythological memory remain.
-\end{enumerate}
-
-\textbf{Within this model, repeated knock-backs to a low-complexity state are an expected consequence wherever severance events recur faster than multi-node redundancy can be established; this is a model implication, not an observed regularity.}
+Repeated shocks can accumulate damage when restoration takes longer than the interval between them. A single missed deadline need not entail an irreversible loss of knowledge. Assess each link with records of downtime, repairs and retained skills.
 
 \subsubsection{Supply Chain Severance \& Memory Compression}\label{sec:memory-compression}
 
-After civilizational severance, information survival follows a hierarchical structure:
+Retention depends on the medium, maintenance and the people who can use the information. Distinguish a readable record from the ability to act on it.
 
 \begin{table*}[htbp]
-\caption{Information survival hierarchy after civilizational severance.}
+\caption{Records and capabilities after a disruption.}
 \label{tab:memory}
 \footnotesize
 \begin{tabular}{P{0.190\textwidth}P{0.177\textwidth}P{0.282\textwidth}P{0.223\textwidth}}
 \toprule
-Survival Layer & Carrier & Fidelity & Persistence \\
+Record & What can persist & What can be lost & Check before relying on it \\
 \midrule
-Genetic memory & DNA sequences & High for biological lineage information; does not record acquired knowledge unless deliberately encoded & Millions of years \\
-Instinctive behavior & Neural circuits & Medium & Tens of thousands of years \\
-Myth and religion & Oral tradition & Low (highly compressed and distorted) & Thousands of years \\
-Written records & Writing systems & Medium-high & Hundreds to thousands of years \\
-Digital data & Electronic media & Extremely high (but carrier is fragile) & Tens to hundreds of years \\
+DNA & Lineage information & Acquired repair skills are generally absent & Establish what the sequence encodes \\
+Practiced skills & Ability to perform a task & Expertise when practitioners leave & Test replacement crews \\
+Oral accounts & Descriptions of past events & Technical detail and chronology & Seek independent records \\
+Written procedures & Repair steps and diagrams & Context, language or legibility & Attempt a repair from the manual \\
+Digital archives & Software, designs and test data & Access to readers, tools or compatible hardware & Restore from an offline copy \\
+
 \bottomrule
 \end{tabular}
 \end{table*}
@@ -1633,9 +1628,9 @@ Observations sometimes cited as consistent with this inference (each has an esta
   \item \textbf{Expansion of cognitive capacity}: Hominin brain volume roughly doubled over ${\sim}$2 million years (early \textit{Homo}, ${\sim}$550--650 cm$^{3}$~\cite{Rightmire2004} $\to$ \textit{Homo sapiens}, ${\sim}$1,350 cm$^{3}$) and roughly tripled since \textit{Australopithecus} (${\sim}$450 cm$^{3}$) over ${\sim}$3 million years; whether the increase was stepwise or gradual is scale-dependent, and within lineages it appears largely gradual~\cite{Du2018}. Mainstream evolutionary explanations (social intelligence hypothesis, language co-evolution, cultural ratchet effect, etc.) already provide multi-factor models. However, within the interstellar deployment framework, an additional non-mutually-exclusive speculation is: if Earth received external biological seeding, the introduced genetic material may have already contained gene combinations with high cognitive potential, making the substrate of natural selection more favorable for rapid cognitive expansion. This speculation does not replace evolutionary explanations but is superimposed upon them.
 \end{itemize}
 
-\subsection{Human Mission Positioning}\label{sec:human-mission}
+\subsection{Human goals and recovery of critical services}\label{sec:human-mission}
 
-\noindent\textit{Author's perspective.}
+\noindent\textit{The proposed goals reflect the author's perspective. The recovery model tests a conditional prediction.}
 
 \subsubsection{A conditional goal for human civilization}\label{sec:paradigm-shift}
 
@@ -1644,6 +1639,8 @@ The historical speculation above is unnecessary for the following argument. Even
 If preserving essential capabilities across disruptions is a priority, the following goals are possible choices.
 
 \subsubsection{Multi-Node Civilization Building}\label{sec:multi-node}
+
+The goals in Table~\ref{tab:multi-node} concern different capabilities. For each goal, specify what must still work if contact with Earth is lost.
 
 \begin{table*}[htbp]
 \caption{Multi-node civilization building: missions and progress.}
@@ -1661,19 +1658,71 @@ Transition civilization from single-point to multi-node & Distributed civilizati
 \end{tabular}
 \end{table*}
 
-\subsubsection{Critical Conditions for Civilization Survival}\label{sec:critical-conditions}
+\subsubsection{Multi-node civilization resilience}\label{sec:critical-conditions}
 
-The following design goals could reduce exposure to the loss of one planet. Their value depends on the specific failure modes.
+\textbf{What would count as recovery?} Consider a disruption that stops external deliveries to every settlement at time zero. For this example, a site passes if it supplies at least 100 kW of net electrical power continuously for the final 24 hours of a 30-day trial. A site that never loses power also passes. The network passes if any one site passes. The thresholds are illustrative. These design choices test retention of one capability somewhere in the network. They say nothing about whether every population receives power, whether the site can rebuild industry or whether people survive.
 
-\begin{enumerate}
-  \item \textbf{At least two planetary nodes possess full self-sufficiency}---Energy, ecology, and manufacturing all operate independently.
-  \item \textbf{Cross-node knowledge synchronization mechanisms are established}---The knowledge base of any single node can be fully restored at other nodes.
-  \item \textbf{Inter-node energy and information transmission is independent of any single planet}---No reliance on the infrastructure of any one planet.
-\end{enumerate}
+\textbf{From a supply map to a probability.} All probabilities below condition on that disruption, the starting inventories and the specified test. We adapt fault-tree reasoning and enumeration of supply disruptions~\cite{Bobbio2001,SnyderDaskin2007}. Before a trial, list each site's indispensable inputs $D_i$. An input can be a compatible controller, a usable software image, or a repair procedure the crew can execute. A common defect in stored controllers can disable several sites even after deliveries have stopped. Treat qualified substitutes as available capacity. Count the delivery cutoff only once, as the condition defining the trial.
 
-For example, define success as restoring a specified power output within 30 days after resupply stops. Set the output target before the trial. Test each site with its local inventory and record any common dependencies, such as a spare part neither site can manufacture. The deadline is an illustrative design choice.
+Let $c_j$ be the probability that input $j$ is unusable when required. Let $a_i$ be the site's probability of missing the target with all its required inputs available. Assume independent binary input outages and independent local failures conditional on the input state. Other input states do not change $a_i$. An unavailable required input guarantees a miss. For the set $S$ of unavailable inputs among $m$ inputs, its probability is
 
-\textbf{Illustrative dependence calculation.} Suppose two settlements each have probability $p$ of failing the same recovery criterion over a fixed period, with $0<p<1$. Write $X$ and $Y$ for their binary failure indicators and $\rho$ for their correlation. Since both variances are $p(1-p)$, the probability of joint failure is $P(X=Y=1)=p^2+\rho p(1-p)$. At $p=0.10$, correlations of 0, 0.5 and 1 give joint risks of 1\%, 5.5\% and 10\%, respectively. A shared supplier can couple the failures. These inputs illustrate sensitivity and provide no estimate for any real settlement.
+\[ w(S)=\prod_{j\in S}c_j\prod_{j\notin S}(1-c_j). \]
+
+The conditional probability that all $n$ sites miss is
+
+\[ R_n=\sum_S w(S)\prod_{i:D_i\cap S=\varnothing}a_i. \]
+
+The sum covers all $2^m$ states. Sites already disabled contribute a factor of one. An empty product is one. Network success has probability $1-R_n$. If outages share an upstream cause, model that cause explicitly or supply joint state weights. Marginal outage rates alone do not specify those weights.
+
+\textbf{What does another settlement buy?} For two sites with equal individual miss probability $p$, binary miss indicators $X,Y$ and correlation $\rho$, the covariance identity gives $R_2=p^2+\rho p(1-p)$ for $0<p<1$. At $p=0.10$, correlations of 0, 0.5 and 1 give joint risks of 1\%, 5.5\% and 10\%, respectively. This identity alone cannot predict the effect of a third settlement.
+
+For an Earth site and a Mars site, let $E$ and $M$ denote their respective misses. If adding Mars leaves Earth's risk unchanged, the relative reduction in all-site risk is $1-P(E\cap M)/P(E)=P(M^c\mid E)$ for $P(E)>0$. The question is how often Mars still meets the target when Earth misses it. In the three two-site cases above the reductions are 90\%, 45\% and 0\%. This identity allows unequal site risks. It compares service continuity under the same disruption and cannot measure a change in extinction risk.
+
+Suppose each site has one required input with $c=1/19$ and local miss probability $a=1/20$. Then $p=c+(1-c)a=0.10$. Table~\ref{tab:recovery} compares designs. Independent inputs give $R_n=p^n$. With a single common input, $R_n=c+(1-c)a^n$. Adding a site without changing the existing ones reduces the latter risk by $(1-c)a^n(1-a)$, leaving a floor of $c$.
+
+\begin{table}[htbp]
+\caption{All sites miss the power target. Each site's marginal miss probability is 10\% in both designs.}
+\label{tab:recovery}
+\centering
+\small
+\begin{tabular}{rrr}
+\toprule
+Sites & Separate inputs & One shared input \\
+\midrule
+1 & 10\% & 10\% \\
+2 & 1\% & 5.5\% \\
+3 & 0.1\% & 5.275\% \\
+4 & 0.01\% & 5.26375\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Starting with two sites sharing an input, a third on that same input saves 0.225 percentage points. Giving the original two independent inputs of equal reliability saves 4.5 points. This comparison holds individual risk fixed and leaves costs open. Four sites in two independently supplied pairs give $R_4=(0.055)^2=0.3025\%$. At fixed $p=0.10$, varying the common outage rate from 1\% to 9\% and setting $a=(p-c)/(1-c)$ moves the four-site shared risk from 1.0068\% to 9.0000\% after rounding.
+
+\textbf{When pairwise data are insufficient.} Give each of three sites two indispensable inputs. Set every $c_j=1/25$ and $a_i=3/128$. In the first design, all three depend on G and each also has a private input. In the second, each pair shares a different input. Both designs in Fig.~\ref{fig:resilience} have six dependencies. The first uses four distinct inputs and the second uses three.
+
+\begin{figure*}[htbp]
+\centering
+\resizebox{0.94\textwidth}{!}{\input{resilience-figure.tex}}
+\caption{Circles represent sites. Squares represent required inputs. Every line marks a requirement. The values are hypothetical.}
+\label{fig:resilience}
+\end{figure*}
+
+In both designs, conditioning on the input shared by any pair leaves each member of that pair with miss probability $b=c+(1-c)a=1/16$ when the shared input works. Their remaining causes are independent. Thus each site misses with probability $c+(1-c)b=10\%$, each pair misses together with probability $c+(1-c)b^2=4.375\%$, and every pair has $\rho=0.375$.
+
+With G, the three-site risk is $c+(1-c)b^3=103/2560$, or \textbf{4.0234\%}. With only pairwise sharing, two or more input outages disable every site. With one outage the remaining site must also fail locally. With none, all three must fail locally. Adding these cases gives
+
+\[ R_3=3c^2(1-c)+c^3+3c(1-c)^2a+(1-c)^3a^3. \]
+
+This gives $149/20480$, or \textbf{0.7275\%}. Identical individual and pairwise statistics admit a more than fivefold difference in the probability of losing the service everywhere. The difference comes from which causes can reach all three sites. This example establishes no general ranking by cost or by number of suppliers.
+
+\textbf{What operational records can establish.} The International Space Station operated on one external cooling loop for 17 days in 2010. Restoring the other loop involved an onboard spare and three spacewalks~\cite{Bruckner2014}. In 2014 a different pump in the Japanese Experiment Module failed on January 14. On January 20 NASA reported no onboard spare and continued cooling on one loop~\cite{KeeterJan2014}. NASA documented replacement work on July 18 with a spare delivered by Orb-2~\cite{KeeterJul2014}. The 185 days between failure and replacement work measure elapsed calendar time. They do not measure interrupted cooling or the effect of resupply alone. These records separate component loss, service continuity and repair. Neither incident estimates the model probabilities.
+
+\textbf{How to test the model.} Register the disruption, target, site dependencies, substitutes and treatment of missing telemetry before testing. Use independent exercises or operating episodes to estimate input outages and local misses when inputs work. Record actual power histories, inventory, software versions and who can perform each repair. Keep each episode's sites together when dividing calibration and validation data. Flag incomplete observations as unknown and report bounds with unknown outcomes counted both ways.
+
+On held-out episodes compare predicted and observed all-site misses against a baseline that multiplies site marginals. Report counts and binomial intervals for comparable independent episodes. Recheck the dependency map if a site passes with a supposedly indispensable input missing. Persistent residual association after conditioning challenges local independence. With zero joint misses in 100 independent, equally exposed and fully observed episodes, the one-sided 95\% upper bound is still $1-0.05^{1/100}\approx 2.95\%$ after rounding. With the same assumptions and zero misses, at least 29,956 episodes would be needed to bring that bound below 0.01\%. This is a precision requirement for this particular outcome. No settlement trials were used here.
+
+\textit{Reproducibility.} Run \texttt{make resilience} in the paper repository to regenerate the diagram and the exact scenario results.
 
 \subsubsection{Structural Conclusion}\label{sec:structural-conclusion}
 
@@ -1853,7 +1902,7 @@ If advanced civilizations exist, and if their engineering converges with traject
   \item \textbf{Material adaptation to extreme environments}---High-entropy alloys and carbon-based nanomaterials could make deep-sea and polar construction more feasible.
   \item \textbf{Reduced electromagnetic and thermal signatures}---Metamaterials and superconducting shielding could lower detectable signatures below current detection thresholds in specific bands (Sec.~\ref{sec:material-limits}); waste heat cannot be eliminated, only redistributed.
   \item \textbf{Computation} --- Fault-tolerant quantum algorithms could accelerate particular simulation tasks. Any advantage depends on the problem and the total cost of correction and readout.
-  \item \textbf{Multiple settlements} --- A second site can reduce the risk of losing a service when failures are sufficiently independent and either site can restore it.
+  \item \textbf{Multiple settlements} --- A shared dependency can limit the benefit of a new site. In the three-site example, even knowing every pairwise failure probability leaves the risk of a network-wide miss undetermined.
   \item \textbf{Planetary relay (Very Low).} Early conditions on Venus remain contested~\cite{Constantinou2024,Turbet2021,Warren2023}. Even if the proposed surface relay were chronologically possible, distinguishing it from direct arrival or local origins would require independent, dated evidence of transmission.
 \end{enumerate}
 

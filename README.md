@@ -20,7 +20,17 @@ If two planets hosted life, what could distinguish independent origins, natural 
 | Manuscript | [Full text](./markdown/en/hypothesis-en.md) | [全文](./markdown/zh-TW/hypothesis-zh-TW.md) |
 | Reference & Fact Audit | [Selected checks](./markdown/en/VERIFICATION-REPORT.md) | [查核報告](./markdown/zh-TW/VERIFICATION-REPORT-zh-TW.md) |
 
-Read §9.2 for competing routes, §11 for the author's perspective on human settlement and §12 for observational limits. Credence labels describe the author's qualitative judgments. They cannot be multiplied to estimate the probability of a migration.
+Read §9.2 for competing routes, §11.3 for the recovery model and §12 for observational limits. Credence labels describe the author's qualitative judgments. They cannot be multiplied to estimate the probability of a migration.
+
+## How much does another settlement help?
+
+In §11.3, three sites each have a 10% chance of missing a power target after
+resupply stops. Even with the same failure probability for every pair, the
+three-site risk is **4.0234%** with one universal dependency and **0.7275%**
+with pairwise sharing. These are constructed examples. The outcome measures
+service recovery at one or more sites and cannot estimate extinction risk.
+
+[Compare the diagrams](./assets/resilience-en.svg) · [Reproduce the model](./BUILD.md#resilience-model) · [Inspect the scenarios](./verification/resilience.csv)
 
 ## Reference audit
 
@@ -28,10 +38,10 @@ The author-run checks compare metadata or test link access. A successful respons
 
 | Primary check | Entries |
 |---|---:|
-| DOI | 138 |
-| URL | 36 |
+| DOI | 140 |
+| URL | 39 |
 | arXiv | 2 |
-| **Total references** | **176** |
+| **Total references** | **181** |
 
 ## Reproduce the checks
 

@@ -15,7 +15,7 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional
-from urllib.parse import quote
+from urllib.parse import quote, urlsplit
 
 import bibtexparser
 import requests
@@ -274,6 +274,14 @@ def verify_doi(doi: str, checked_url: str, session: requests.Session, timeout: f
             }
 
 
+def public_redirect(url: str) -> str:
+    """Do not archive expiring signed storage links returned by NASA downloads."""
+    parsed = urlsplit(url)
+    if re.search(r"(?:^|&)(?:AWSAccessKeyId|X-Amz-Signature|Signature)=", parsed.query, re.I):
+        return parsed._replace(query="", fragment="").geturl()
+    return url
+
+
 def verify_url(checked_url: str, session: requests.Session, timeout: float) -> dict:
     try:
         response = session.get(checked_url, timeout=timeout, allow_redirects=True, stream=True)
@@ -294,7 +302,7 @@ def verify_url(checked_url: str, session: requests.Session, timeout: float) -> d
         result = {
             "verification_status": status,
             "http_status": status_code,
-            "resolved_url": response.url,
+            "resolved_url": public_redirect(response.url),
             "resolved_identifier": checked_url,
             "resolved_title": None,
             "notes": notes,

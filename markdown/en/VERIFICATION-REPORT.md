@@ -2,9 +2,9 @@
 
 [Working paper 4.0.0](./hypothesis-en.md) · 2026-12-14 · [正體中文](../zh-TW/VERIFICATION-REPORT-zh-TW.md)
 
-Total references: **176**
+Total references: **181**
 
-This author-run, AI-assisted audit records selected citation corrections, a numerical check and changes to the interpretation of evidence. The working paper has not undergone independent peer review. This audit neither tests the hypotheses nor establishes that every citation supports its associated claim. Version 4.0.0 identifies the working draft. It has not been released on Zenodo.
+This author-run, AI-assisted audit records selected citation corrections, numerical checks and changes to the interpretation of evidence. The working paper has not undergone independent peer review. This audit neither tests the hypotheses nor establishes that every citation supports its associated claim. Version 4.0.0 identifies the working draft. It has not been released on Zenodo.
 
 ## Integration summary — 2026-12-14
 
@@ -36,6 +36,14 @@ The interpolation in Gray [87] uses `K = (log₁₀ P − 6) / 10`, with power P
 
 The earlier result of 0.33 used an incorrect offset of 10. This check covers the arithmetic only. It takes the energy-use figure as an input.
 
+## Service recovery model in §11.3
+
+The reliability literature [177, 178] motivates the method. The disruption, 100 kW target, 30-day horizon and probabilities are illustrative. [The calculation](../../scripts/resilience.py) enumerates outages, while [the tests](../../tests/test_resilience.py) independently compute the complement of the union of site successes. For any subset of sites, multiply their local success probabilities and the availability of each distinct required input exactly once. Inclusion–exclusion combines these terms.
+
+Both methods agree for [16 scenario rows](../../verification/resilience.csv) and 64 additional dependency graphs. The three-site networks have identical marginal (10%) and pairwise (4.375%) miss probabilities, yet all-site risks of 103/2560 (4.0234%) and 149/20480 (0.7275%). Both figures follow from assumed inputs. The comparison holds neither input count nor cost fixed.
+
+The [2010 ISS incident](https://ntrs.nasa.gov/api/citations/20150004079/downloads/20150004079.pdf) [179] involved 17 days on one external cooling loop. The [January 2014 report](https://www.nasa.gov/blogs/stationreport/2014/01/20/iss-daily-summary-report-01-20-14/) [180] and [July 2014 report](https://www.nasa.gov/blogs/stationreport/2014/07/18/iss-daily-summary-report-07-18-14/) [181] put failure and replacement work on a different pump 185 days apart. The endpoints differ, and cooling continued in degraded configuration. Neither case measures the proposed power endpoint or supplies a denominator for estimating joint failure.
+
 ## Reading the automated results
 
 The [audit script](../../scripts/verify_references.py) compares declared totals with the BibTeX entry count. Online checks query Crossref for DOI records and compare titles and first-author surnames when available. URL, arXiv and fallback DOI requests can establish reachability alone. Offline checks skip network access.
@@ -44,7 +52,7 @@ See [verification.json](../../verification/verification.json) for status counts 
 
 ### Snapshot on 2026-12-14
 
-Of 138 DOI, 36 URL and 2 arXiv checks, 173 returned `verified`, 2 returned `restricted` and 1 returned `manual_review_required`. The last category remains visible even after a separate human-readable check.
+Of 140 DOI, 39 URL and 2 arXiv checks, 178 returned `verified`, 2 returned `restricted` and 1 returned `manual_review_required`. The last category remains visible even after a separate human-readable check.
 
 - **[93] ICNIRP.** Crossref omitted the group author. [PubMed](https://pubmed.ncbi.nlm.nih.gov/32167495/) lists the International Commission on Non-Ionizing Radiation Protection for the same DOI. The automated comparison remains incomplete.
 - **[120] and [122] AARO.** The two report URLs restricted automated access. The snapshot cannot confirm their contents.

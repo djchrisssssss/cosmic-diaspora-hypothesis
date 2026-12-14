@@ -1,18 +1,18 @@
 {
   "bib_path": "latex/references.bib",
-  "bib_sha256": "d74f484c6558414f4bb47c4bfcdd0a25dbfc4b957fd11a81f16cc7432e567e53",
+  "bib_sha256": "97d56e37e9723b6a5ca35f67ff2f43b89b19efcafed5b45a854e761d9745a7b5",
   "json_output": "verification/verification.json",
   "csv_output": "verification/verification.csv",
   "summary": {
-    "total_references": 176,
+    "total_references": 181,
     "offline": false,
     "source_counts": {
-      "doi": 138,
-      "url": 36,
+      "doi": 140,
+      "url": 39,
       "arxiv": 2
     },
     "status_counts": {
-      "verified": 173,
+      "verified": 178,
       "manual_review_required": 1,
       "restricted": 2
     },
@@ -24,22 +24,22 @@
       "checked_files": [
         {
           "path": "README.md",
-          "declared_count": 176,
+          "declared_count": 181,
           "matches_bib_count": true
         },
         {
           "path": "README-zh-TW.md",
-          "declared_count": 176,
+          "declared_count": 181,
           "matches_bib_count": true
         },
         {
           "path": "markdown/en/VERIFICATION-REPORT.md",
-          "declared_count": 176,
+          "declared_count": 181,
           "matches_bib_count": true
         },
         {
           "path": "markdown/zh-TW/VERIFICATION-REPORT-zh-TW.md",
-          "declared_count": 176,
+          "declared_count": 181,
           "matches_bib_count": true
         }
       ]
@@ -3527,6 +3527,103 @@
       "resolved_identifier": "10.1016/0019-1035(73)90112-7",
       "resolved_title": "On the detectivity of advanced galactic civilizations",
       "crossref_first_author": "Sagan",
+      "notes": null
+    },
+    {
+      "reference_number": 177,
+      "key": "Bobbio2001",
+      "entry_type": "article",
+      "title": "Improving the analysis of dependable systems by mapping fault trees into {Bayesian} networks",
+      "year": "2001",
+      "doi": "10.1016/S0951-8320(00)00077-6",
+      "url": null,
+      "eprint": null,
+      "archive_prefix": null,
+      "source_type": "doi",
+      "checked_url": "https://api.crossref.org/works/10.1016/S0951-8320%2800%2900077-6",
+      "verification_status": "verified",
+      "http_status": 200,
+      "resolved_url": "https://doi.org/10.1016/s0951-8320(00)00077-6",
+      "resolved_identifier": "10.1016/s0951-8320(00)00077-6",
+      "resolved_title": "Improving the analysis of dependable systems by mapping fault trees into Bayesian networks",
+      "crossref_first_author": "Bobbio",
+      "notes": null
+    },
+    {
+      "reference_number": 178,
+      "key": "SnyderDaskin2007",
+      "entry_type": "incollection",
+      "title": "Models for Reliable Supply Chain Network Design",
+      "year": "2007",
+      "doi": "10.1007/978-3-540-68056-7_13",
+      "url": null,
+      "eprint": null,
+      "archive_prefix": null,
+      "source_type": "doi",
+      "checked_url": "https://api.crossref.org/works/10.1007/978-3-540-68056-7_13",
+      "verification_status": "verified",
+      "http_status": 200,
+      "resolved_url": "https://doi.org/10.1007/978-3-540-68056-7_13",
+      "resolved_identifier": "10.1007/978-3-540-68056-7_13",
+      "resolved_title": "Models for Reliable Supply Chain Network Design",
+      "crossref_first_author": "Snyder",
+      "notes": null
+    },
+    {
+      "reference_number": 179,
+      "key": "Bruckner2014",
+      "entry_type": "inproceedings",
+      "title": "{ISS} Ammonia Pump Failure, Recovery, and Lesson Learned -- A Hydrodynamic Bearing Perspective",
+      "year": "2014",
+      "doi": null,
+      "url": "https://ntrs.nasa.gov/api/citations/20150004079/downloads/20150004079.pdf",
+      "eprint": null,
+      "archive_prefix": null,
+      "source_type": "url",
+      "checked_url": "https://ntrs.nasa.gov/api/citations/20150004079/downloads/20150004079.pdf",
+      "verification_status": "verified",
+      "http_status": 200,
+      "resolved_url": "https://sti-public.s3.us-gov-west-1.amazonaws.com/20150004079/20150004079.pdf",
+      "resolved_identifier": "https://ntrs.nasa.gov/api/citations/20150004079/downloads/20150004079.pdf",
+      "resolved_title": null,
+      "notes": null
+    },
+    {
+      "reference_number": 180,
+      "key": "KeeterJan2014",
+      "entry_type": "misc",
+      "title": "{ISS} Daily Summary Report -- 01/20/14",
+      "year": "2014",
+      "doi": null,
+      "url": "https://www.nasa.gov/blogs/stationreport/2014/01/20/iss-daily-summary-report-01-20-14/",
+      "eprint": null,
+      "archive_prefix": null,
+      "source_type": "url",
+      "checked_url": "https://www.nasa.gov/blogs/stationreport/2014/01/20/iss-daily-summary-report-01-20-14/",
+      "verification_status": "verified",
+      "http_status": 200,
+      "resolved_url": "https://www.nasa.gov/blogs/stationreport/2014/01/20/iss-daily-summary-report-01-20-14/",
+      "resolved_identifier": "https://www.nasa.gov/blogs/stationreport/2014/01/20/iss-daily-summary-report-01-20-14/",
+      "resolved_title": null,
+      "notes": null
+    },
+    {
+      "reference_number": 181,
+      "key": "KeeterJul2014",
+      "entry_type": "misc",
+      "title": "{ISS} Daily Summary Report -- 07/18/14",
+      "year": "2014",
+      "doi": null,
+      "url": "https://www.nasa.gov/blogs/stationreport/2014/07/18/iss-daily-summary-report-07-18-14/",
+      "eprint": null,
+      "archive_prefix": null,
+      "source_type": "url",
+      "checked_url": "https://www.nasa.gov/blogs/stationreport/2014/07/18/iss-daily-summary-report-07-18-14/",
+      "verification_status": "verified",
+      "http_status": 200,
+      "resolved_url": "https://www.nasa.gov/blogs/stationreport/2014/07/18/iss-daily-summary-report-07-18-14/",
+      "resolved_identifier": "https://www.nasa.gov/blogs/stationreport/2014/07/18/iss-daily-summary-report-07-18-14/",
+      "resolved_title": null,
       "notes": null
     }
   ]
