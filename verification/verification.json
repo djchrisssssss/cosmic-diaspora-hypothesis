@@ -1,18 +1,19 @@
 {
   "bib_path": "latex/references.bib",
-  "bib_sha256": "c437e8fc3058a6b367e6b67fbfc652a7ae5cad81ccaa146c48083cc349495bba",
+  "bib_sha256": "e32d8b57d59878281e6dcf4468583bf5f347d1e594067bcf7095f31cfad251b4",
   "json_output": "verification/verification.json",
   "csv_output": "verification/verification.csv",
   "summary": {
-    "total_references": 66,
+    "total_references": 67,
     "offline": false,
     "source_counts": {
-      "doi": 44,
+      "doi": 45,
       "url": 20,
       "arxiv": 2
     },
     "status_counts": {
-      "verified": 66
+      "verified": 63,
+      "failed": 4
     },
     "manual_review_keys": [],
     "document_count_consistency": {
@@ -20,22 +21,22 @@
       "checked_files": [
         {
           "path": "README.md",
-          "declared_count": 66,
+          "declared_count": 67,
           "matches_bib_count": true
         },
         {
           "path": "README-zh-TW.md",
-          "declared_count": 66,
+          "declared_count": 67,
           "matches_bib_count": true
         },
         {
           "path": "markdown/en/VERIFICATION-REPORT.md",
-          "declared_count": 66,
+          "declared_count": 67,
           "matches_bib_count": true
         },
         {
           "path": "markdown/zh-TW/VERIFICATION-REPORT-zh-TW.md",
-          "declared_count": 66,
+          "declared_count": 67,
           "matches_bib_count": true
         }
       ]
@@ -206,12 +207,12 @@
       "archive_prefix": null,
       "source_type": "url",
       "checked_url": "https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract",
-      "verification_status": "verified",
-      "http_status": 202,
+      "verification_status": "failed",
+      "http_status": 405,
       "resolved_url": "https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract",
       "resolved_identifier": "https://ui.adsabs.harvard.edu/abs/1964SvA.....8..217K/abstract",
       "resolved_title": null,
-      "notes": null
+      "notes": "Endpoint responded with 405."
     },
     {
       "reference_number": 10,
@@ -324,7 +325,7 @@
       "http_status": 200,
       "resolved_url": "https://doi.org/10.1103/revmodphys.82.3045",
       "resolved_identifier": "10.1103/revmodphys.82.3045",
-      "resolved_title": "<i>Colloquium</i>: Topological insulators",
+      "resolved_title": "<i>Colloquium</i>\n                    : Topological insulators",
       "notes": null
     },
     {
@@ -415,12 +416,12 @@
       "archive_prefix": null,
       "source_type": "url",
       "checked_url": "https://ui.adsabs.harvard.edu/abs/1980JBIS...33..251F/abstract",
-      "verification_status": "verified",
-      "http_status": 202,
+      "verification_status": "failed",
+      "http_status": 405,
       "resolved_url": "https://ui.adsabs.harvard.edu/abs/1980JBIS...33..251F/abstract",
       "resolved_identifier": "https://ui.adsabs.harvard.edu/abs/1980JBIS...33..251F/abstract",
       "resolved_title": null,
-      "notes": null
+      "notes": "Endpoint responded with 405."
     },
     {
       "reference_number": 21,
@@ -474,7 +475,7 @@
       "checked_url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-106D",
       "verification_status": "verified",
       "http_status": 200,
-      "resolved_url": "https://www.nasa.gov/nssdc/",
+      "resolved_url": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-106D",
       "resolved_identifier": "https://nssdc.gsfc.nasa.gov/nmc/spacecraft/display.action?id=1981-106D",
       "resolved_title": null,
       "notes": null
@@ -624,12 +625,12 @@
       "archive_prefix": null,
       "source_type": "url",
       "checked_url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
-      "verification_status": "verified",
-      "http_status": 200,
+      "verification_status": "failed",
+      "http_status": 404,
       "resolved_url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
       "resolved_identifier": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
       "resolved_title": null,
-      "notes": null
+      "notes": "Endpoint responded with 404."
     },
     {
       "reference_number": 32,
@@ -662,12 +663,12 @@
       "archive_prefix": null,
       "source_type": "url",
       "checked_url": "https://www.esa.int/Science_Exploration/Space_Science/Envision",
-      "verification_status": "verified",
-      "http_status": 200,
-      "resolved_url": "https://www.esa.int/Science_Exploration/Space_Science/Envision",
+      "verification_status": "failed",
+      "http_status": 404,
+      "resolved_url": "https://www.esa.int/about-us/directorates/science/envision",
       "resolved_identifier": "https://www.esa.int/Science_Exploration/Space_Science/Envision",
       "resolved_title": null,
-      "notes": null
+      "notes": "Endpoint responded with 404."
     },
     {
       "reference_number": 34,
@@ -930,7 +931,7 @@
       "checked_url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
       "verification_status": "verified",
       "http_status": 200,
-      "resolved_url": "https://www.nasa.gov/nssdc/",
+      "resolved_url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
       "resolved_identifier": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html",
       "resolved_title": null,
       "notes": null
@@ -1008,7 +1009,7 @@
       "http_status": 200,
       "resolved_url": "https://doi.org/10.1002/ajpa.10346",
       "resolved_identifier": "10.1002/ajpa.10346",
-      "resolved_title": "Brain size and encephalization in early to Mid‐Pleistocene <i>Homo</i>",
+      "resolved_title": "Brain size and encephalization in early to Mid‐Pleistocene\n                    <i>Homo</i>",
       "notes": null
     },
     {
@@ -1294,6 +1295,25 @@
       "resolved_url": "https://rubinobs.org/",
       "resolved_identifier": "https://rubinobs.org/",
       "resolved_title": null,
+      "notes": null
+    },
+    {
+      "reference_number": 67,
+      "key": "Sagan1973",
+      "entry_type": "article",
+      "title": "On the Detectivity of Advanced Galactic Civilizations",
+      "year": "1973",
+      "doi": "10.1016/0019-1035(73)90112-7",
+      "url": null,
+      "eprint": null,
+      "archive_prefix": null,
+      "source_type": "doi",
+      "checked_url": "https://api.crossref.org/works/10.1016/0019-1035%2873%2990112-7",
+      "verification_status": "verified",
+      "http_status": 200,
+      "resolved_url": "https://doi.org/10.1016/0019-1035(73)90112-7",
+      "resolved_identifier": "10.1016/0019-1035(73)90112-7",
+      "resolved_title": "On the detectivity of advanced galactic civilizations",
       "notes": null
     }
   ]
