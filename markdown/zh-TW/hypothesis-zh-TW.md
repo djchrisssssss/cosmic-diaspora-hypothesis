@@ -1394,7 +1394,9 @@ $$f_{95}=\min\left(1,\frac{1-0.05^{1/n}}{q}\right).$$
 
 **Kris Lai**，Aomi Labs · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · contact@aomilabs.com
 
-工作論文 4.0.0，修訂日 2026-12-14，採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。本文未經同行評審。引用本稿請註明確切的 Git 提交。[概念 DOI](https://doi.org/10.5281/zenodo.18965613) 代表整個典藏系列。修訂日可取得的[公開典藏](https://doi.org/10.5281/zenodo.18965614)為 1.0.0 版。
+工作論文 4.0.0，修訂日 2026-12-14，採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權。本文未經同儕審查。
+
+引用 Zenodo 典藏的英文版 PDF，請使用版本 DOI [10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374)。[概念 DOI](https://doi.org/10.5281/zenodo.18965613) 代表整個典藏系列，包含 [1.0.0 版](https://doi.org/10.5281/zenodo.18965614)。
 
 作者使用 GPT-5、Claude Opus 4、OpenClaw、Claude Code 及 Codex 協助撰稿與檢查。假說、判斷及結論由作者負責。[作者執行的查核](./VERIFICATION-REPORT-zh-TW.md)涵蓋文獻與部分計算，未檢驗假說本身。
 

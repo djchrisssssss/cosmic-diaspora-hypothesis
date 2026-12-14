@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena"
-message: "Cite this working paper with the exact Git commit. The concept DOI identifies the archived series."
+message: "Cite the Zenodo DOI for version 4.0.0 of the working paper. For other repository revisions, include the Git commit ID."
 authors:
   - family-names: "Lai"
     given-names: "Kris"
@@ -8,11 +8,18 @@ authors:
     orcid: "https://orcid.org/0009-0000-2223-4826"
     affiliation: "Aomi Labs"
 version: "4.0.0"
+date-released: "2026-12-14"
+doi: "10.5281/zenodo.25200374"
 license: CC-BY-4.0
+# Some citation tools export only the first DOI in this list.
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25200374"
+    description: "Zenodo DOI for version 4.0.0"
   - type: doi
     value: "10.5281/zenodo.18965613"
     description: "Zenodo concept DOI for the archived series only"
+url: "https://zenodo.org/records/25200374"
 repository-code: "https://github.com/djchrisssssss/cosmic-diaspora-hypothesis"
 keywords:
   - astrobiology
@@ -39,5 +46,7 @@ preferred-citation:
     name: "Aomi Labs"
   year: 2026
   version: "4.0.0"
-  url: "https://github.com/djchrisssssss/cosmic-diaspora-hypothesis"
-  notes: "Working paper, revised 2026-12-14. Include the exact Git commit when citing."
+  date-published: "2026-12-14"
+  doi: "10.5281/zenodo.25200374"
+  url: "https://zenodo.org/records/25200374"
+  notes: "Working paper archived on Zenodo."

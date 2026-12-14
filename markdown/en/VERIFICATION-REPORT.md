@@ -4,11 +4,11 @@
 
 Total references: **181**
 
-This author-run, AI-assisted audit records selected citation corrections, numerical checks and changes to the interpretation of evidence. The working paper has not undergone independent peer review. This audit neither tests the hypotheses nor establishes that every citation supports its associated claim. Version 4.0.0 identifies the working draft. It has not been released on Zenodo.
+This author-run, AI-assisted audit records selected citation corrections, numerical checks and changes to the interpretation of evidence. The working paper has not undergone independent peer review. This audit neither tests the hypotheses nor establishes that every citation supports its associated claim. Zenodo archives the [English PDF of version 4.0.0](https://doi.org/10.5281/zenodo.25200374).
 
 ## Integration summary — 2026-12-14
 
-The December draft incorporates the November AI-assisted review. Three revisions clarify what the evidence supports.
+Version 4.0.0 incorporates the November AI-assisted review. Three revisions clarify what the evidence supports.
 
 - **Origins, transfer and deployment.** Life could arise independently, spread naturally from another body or arrive through deliberate deployment. Evidence of rock transfer alone establishes neither the origin of life nor deliberate action.
 - **Routes and ratings.** A Mars → Venus → Earth relay depends on a habitable period on Venus. A direct Mars → Earth route does not. The qualitative ratings rank plausibility on an ordinal scale. They cannot be multiplied to estimate the probability of a route.
@@ -25,7 +25,7 @@ Numbers refer to the [current bibliography](../../latex/references.bib).
 | [58] | The citation now points to Sheikh et al. (2025), *The Astronomical Journal* 169, 118. The arXiv identifier is retained for the preprint. |
 | [62] | Jordan, Shorttle and Rimmer (2022) tested three proposed sulfur metabolisms against observations of Venus’s atmosphere. The previously cited Bains et al. (2021) paper addressed possible sources of phosphine. |
 | [63] | The original [DOI](https://doi.org/10.1089/ast.2023.0082) was correct. The first author is M. D. Seager, and the corrected title identifies a study of 20 amino acids in concentrated sulfuric acid. Molecular stability alone cannot establish cloud habitability. |
-| [67] | Licquia and Newman (2015) provide the Milky Way stellar mass estimate. The December draft used this number for Sagan (1973), now [176]. |
+| [67] | Licquia and Newman (2015) provide the Milky Way stellar mass estimate. An earlier December draft used this number for Sagan (1973), now [176]. |
 | [87], [176] | Gray (2020) [87] gives the interpolation used below. Sagan (1973) [176] provides historical context only. The audit did not check the formula against the full 1973 article. |
 
 ## Numerical check — Kardashev scale
