@@ -59,6 +59,14 @@ class BuildTests(unittest.TestCase):
             with self.subTest(xml=invalid), self.assertRaises(ValueError):
                 check_sync.check_text_bounds(invalid)
 
+    def test_poppler_math_delimiter(self):
+        xml = (b'<html><page width="612" height="792">'
+               b'<word xMin="422" yMin="669" xMax="430" yMax="675">\x12</word>'
+               b'</page></html>')
+        check_sync.check_text_bounds(xml)
+        with self.assertRaisesRegex(ValueError, "page edge"):
+            check_sync.check_text_bounds(xml.replace(b"675", b"805"))
+
     def test_compiled_mapping(self):
         check_sync.check_pdf(self.directory, {"A": 1})
         for wrong in ({"A": 2}, {"B": 1}, {"A": 1, "B": 2}):

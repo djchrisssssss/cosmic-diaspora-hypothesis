@@ -1824,7 +1824,7 @@ The three examples above illustrate the range of natural explanations. Radiolyti
 
 \textbf{A null-result test.} Define a signature and the survey population before classifying objects. Let $f$ be the population fraction with the signature and $q$ the probability of recovering it when present. Under independent sampling, common sensitivity and no false positives, the probability of zero detections in $n$ trials is $(1-fq)^n$. For $q>0$ the one-sided 95\% upper confidence bound is
 
-\[ f_{95}=\min\left(1,\frac{1-0.05^{1/n}}{q}\right). \]
+\[ f_{95}=\min(1,\,(1-0.05^{1/n})/q). \]
 
 For 100 hypothetical null results, $q=0.90$ gives 3.28\%, $q=0.10$ gives 29.51\%, and $q=0.01$ gives no useful upper limit. These examples use hypothetical data. Estimate recovery using blinded signal injection in real survey data. Account for varying sensitivity and selection before applying a bound. It constrains the specified signature within that population. An anomaly alone cannot identify its origin.
 

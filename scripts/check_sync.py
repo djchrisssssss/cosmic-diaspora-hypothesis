@@ -120,6 +120,11 @@ def check_sources(root, raw, numbers):
 
 def check_text_bounds(xml):
     """Inspect Poppler's word boxes for clipping at the page edges."""
+    # Poppler can emit C0 characters for TeX extensible delimiters. Replace
+    # only disallowed control characters in text, preserving all word boxes.
+    if isinstance(xml, bytes):
+        xml = xml.decode("utf-8")
+    xml = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "\ufffd", xml)
     pages = ET.fromstring(xml).findall(".//{*}page")
     if not pages:
         raise ValueError("PDF contains no pages")
