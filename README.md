@@ -44,7 +44,7 @@ Citations and quoted figures have been checked with computational tools and publ
 | Category | Verified | Method |
 |----------|----------|--------|
 | Astrophysical claims | 13/13 | `astropy` (Planck18 cosmology) |
-| Biological claims | 9 (7 verified + 2 qualified) | PubMed / NCBI literature review |
+| Biological claims | 9 (6 verified + 3 qualified) | PubMed / NCBI literature review |
 | Physics & engineering claims | 11/11 | Peer-reviewed literature |
 | DOI references | 45/45 | CrossRef REST API |
 | URL-only references | 20 | Institutional source catalog |
