@@ -1392,9 +1392,9 @@ Recognizing that "alien" is a semantic compression concept, not a definitive spe
 
 **Kris Lai**, Aomi Labs · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · contact@aomilabs.com
 
-Working paper 4.0.0 · 2026-12-14 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This manuscript has not undergone peer review.
+Working paper 4.0.1 · 2026-12-15 · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This manuscript has not undergone peer review.
 
-Cite the English PDF archived on Zenodo using DOI [10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374). The [concept DOI](https://doi.org/10.5281/zenodo.18965613) identifies all versions, including [version 1.0.0](https://doi.org/10.5281/zenodo.18965614).
+Cite the English PDF archived on Zenodo using DOI [10.5281/zenodo.25203434](https://doi.org/10.5281/zenodo.25203434). The [concept DOI](https://doi.org/10.5281/zenodo.18965613) identifies all versions, including [version 4.0.0](https://doi.org/10.5281/zenodo.25200374) and [version 1.0.0](https://doi.org/10.5281/zenodo.18965614). Version 4.0.1 updates only the AI-assistance statement.
 
 The author used GPT models (GPT-5, GPT-6.3 Astra) and Claude models (Opus, Fable), through Codex, Claude Code and OpenClaw, to help prepare and check the text. The author is responsible for the hypotheses, judgments and conclusions. The [author-run audit](./VERIFICATION-REPORT.md) covers references and selected calculations. It does not test the hypotheses.
 

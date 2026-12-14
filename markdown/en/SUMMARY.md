@@ -1,6 +1,6 @@
 # Cosmic Diaspora Hypothesis · One-page summary
 
-Kris Lai · Aomi Labs · Working paper 4.0.0 · 2026-12-14 · [正體中文](../zh-TW/SUMMARY-zh-TW.md)
+Kris Lai · Aomi Labs · Working paper 4.0.1 · 2026-12-15 · [正體中文](../zh-TW/SUMMARY-zh-TW.md)
 
 **Even a universe full of life could have no migration at all.** Imagine every suitable planet developing life independently. Counting suitable planets would still tell us little about how often life moves between them.
 

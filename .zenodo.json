@@ -1,6 +1,6 @@
 {
   "title": "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "<p>This working paper compares independent origins of life, natural transfer and deliberate deployment. It examines competing routes between Mars, Venus and Earth and shows how detection efficiency affects inference. An illustrative multi-site recovery model compares supply networks with identical individual and pairwise failure probabilities but different risks of service loss at all sites. The qualitative ratings express author judgments. The paper reports no detection of extraterrestrial technology or migration.</p><p>The author-run audit covers 181 references. It checks metadata or link access. The working paper has not undergone peer review.</p><p>English and Traditional Chinese (正體中文). The author used GPT models (GPT-5, GPT-6.3 Astra) and Claude models (Opus, Fable), through Codex, Claude Code and OpenClaw, to assist drafting and verification.</p>",
   "upload_type": "publication",
   "publication_type": "workingpaper",
@@ -30,5 +30,5 @@
     }
   ],
   "language": "eng",
-  "notes": "Working paper 4.0.0, revised 2026-12-14. The author takes responsibility for all hypotheses, ratings and conclusions."
+  "notes": "Working paper 4.0.1, revised 2026-12-15. Version 4.0.1 updates only the AI-assistance statement. The author takes responsibility for all hypotheses, ratings and conclusions."
 }

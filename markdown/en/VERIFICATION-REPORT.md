@@ -1,10 +1,14 @@
 # Reference & Fact Audit — Cosmic Diaspora Hypothesis
 
-[Working paper 4.0.0](./hypothesis-en.md) · 2026-12-14 · [正體中文](../zh-TW/VERIFICATION-REPORT-zh-TW.md)
+[Working paper 4.0.1](./hypothesis-en.md) · 2026-12-15 · [正體中文](../zh-TW/VERIFICATION-REPORT-zh-TW.md)
 
 Total references: **181**
 
-This author-run, AI-assisted audit records selected citation corrections, numerical checks and changes to the interpretation of evidence. The working paper has not undergone independent peer review. This audit neither tests the hypotheses nor establishes that every citation supports its associated claim. Zenodo archives the [English PDF of version 4.0.0](https://doi.org/10.5281/zenodo.25200374).
+This author-run, AI-assisted audit records selected citation corrections, numerical checks and changes to the interpretation of evidence. The working paper has not undergone independent peer review. This audit neither tests the hypotheses nor establishes that every citation supports its associated claim. Zenodo archives the [English PDF of version 4.0.1](https://doi.org/10.5281/zenodo.25203434).
+
+## Revision 4.0.1 — 2026-12-15
+
+Version 4.0.1 updates the AI-assistance statement to the models the author now uses. The text, calculations, references and figures are otherwise unchanged from 4.0.0, and the reference audit snapshot is the one recorded on 2026-12-14.
 
 ## Integration summary — 2026-12-14
 
