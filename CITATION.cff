@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+type: dataset
+title: "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena"
+message: "If you reference this work, please cite it using the metadata from this file."
+authors:
+  - family-names: "Lai"
+    given-names: "Kris"
+    email: "contact@aomilabs.com"
+    orcid: "https://orcid.org/0009-0000-2223-4826"
+    affiliation: "Aomi Labs"
+date-released: "2026-12-14"
+version: "4.0.0"
+license: CC-BY-4.0
+doi: "10.5281/zenodo.18965613"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.18965613"
+    description: "Zenodo concept DOI (all versions)"
+repository-code: "https://github.com/djchrisssssss/cosmic-diaspora-hypothesis"
+keywords:
+  - astrobiology
+  - panspermia
+  - Kardashev scale
+  - technosignatures
+  - Fermi paradox
+  - hypothesis framework
+  - falsifiability
+  - 宇宙播遷
+  - 泛種論
+  - 技術標記
+abstract: >-
+  A structural hypothesis framework on cosmic life diffusion, civilization
+  evolution, and extraterrestrial phenomena. It does not presuppose that
+  extraterrestrial civilizations exist; it derives plausible physical and
+  engineering characteristics under the conditional assumption of existence,
+  sorts alien-related phenomena into independent source categories, rates each
+  scenario qualitatively, and proposes falsifiable observation pathways.

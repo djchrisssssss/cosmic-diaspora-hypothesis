@@ -1,0 +1,34 @@
+{
+  "title": "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena",
+  "version": "4.0.0",
+  "description": "<p>A structured hypothesis framework on cosmic life diffusion, civilization evolution, and extraterrestrial phenomena. It does not presuppose that extraterrestrial civilizations exist. It derives plausible physical and engineering characteristics under the conditional assumption of existence, sorts alien-related phenomena into independent source categories, rates each scenario qualitatively (most are rated Low or Very Low), and proposes falsifiable observation pathways.</p><p><strong>Reference &amp; Fact Audit:</strong> 67 references were checked by the author's own pipeline (not a third party). The audit checks citations and quoted figures; it does not test the hypotheses.</p><p><strong>AI assistance:</strong> Drafted with the assistance of GPT-5 (OpenAI), Claude Opus 4 and Claude Code (Anthropic), and the OpenClaw agent runtime. The hypotheses, ratings, and conclusions are the author's.</p><p><strong>Bilingual:</strong> English and Traditional Chinese (繁體中文).</p>",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "creators": [
+    {
+      "name": "Lai, Kris",
+      "orcid": "0009-0000-2223-4826",
+      "affiliation": "Aomi Labs"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "astrobiology",
+    "panspermia",
+    "Kardashev scale",
+    "technosignatures",
+    "Fermi paradox",
+    "falsifiability",
+    "hypothesis framework"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/djchrisssssss/cosmic-diaspora-hypothesis",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "language": "eng",
+  "notes": "Version 4.0.0. Bilingual (English / Traditional Chinese). AI-assisted; all hypotheses, ratings and conclusions by the human author."
+}
