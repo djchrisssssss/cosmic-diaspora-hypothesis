@@ -39,8 +39,13 @@ venv/
 
 # Local LaTeX build products
 latex/main.pdf
+latex/mainNotes.bib
 /cosmic_diaspora_hypothesis.pdf
 
 # Local offline verification outputs
 verification/verification-offline.json
 verification/verification-offline.csv
+
+# Independent CI or local live checks
+verification/verification-live.json
+verification/verification-live.csv
