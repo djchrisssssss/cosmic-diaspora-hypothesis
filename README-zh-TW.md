@@ -2,7 +2,7 @@
 
 # 宇宙播遷假說 · Cosmic Diaspora Hypothesis
 
-**工作論文 4.0.0 · 2026-12-14 · 尚未經同儕審查**
+**[工作論文 4.0.0](https://doi.org/10.5281/zenodo.25200374) · 2026-12-14 · 尚未經同儕審查**
 
 **Kris Lai** · [Aomi Labs](https://aomilabs.com/) · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · contact@aomilabs.com
 
@@ -49,9 +49,13 @@ make test verify-references-offline check-sync
 make pdf
 ```
 
-## 引用本稿
+## 引用本論文
 
-請註明 Kris Lai，《宇宙播遷假說》，Aomi Labs，工作論文 4.0.0（2026-12-14），並附上實際引用的 Git 提交識別碼。詳見 [CITATION.cff](./CITATION.cff)。[Zenodo 概念 DOI](https://doi.org/10.5281/zenodo.18965613) 指向整個典藏系列。[已典藏的 1.0.0 版](https://doi.org/10.5281/zenodo.18965614) 發布於 2026-03-12。本稿尚無專屬的版本 DOI。
+Lai, K. (2026). *Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena* (Version 4.0.0) [Working paper]. Zenodo. [https://doi.org/10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374)
+
+Zenodo 於 2026-12-14 典藏英文版 PDF。書目資料見 [CITATION.cff](./CITATION.cff)，編譯該 PDF 所用的原始檔見 [Git 提交 `a1eac66`](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis/tree/a1eac662dbd22e6fc40e7c9082116efffc075db1)。若引用其他修訂稿，請附上該稿的 Git 提交識別碼。
+
+[概念 DOI](https://doi.org/10.5281/zenodo.18965613) 代表整個典藏系列。[1.0.0 版](https://doi.org/10.5281/zenodo.18965614) 於 2026-03-12 發布。
 
 作者使用 GPT-5、Claude Opus 4、OpenClaw、Claude Code 與 Codex 協助起草和查核，並對假說、信度判斷及結論負責。
 
