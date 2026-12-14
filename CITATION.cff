@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena"
-message: "Cite this working paper with the exact Git commit. The concept DOI identifies the archived series."
+message: "Cite this working paper with the exact Git commit. Version 4.0.0 has its own DOI. The concept DOI identifies the archived series."
 authors:
   - family-names: "Lai"
     given-names: "Kris"
@@ -8,6 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0000-2223-4826"
     affiliation: "Aomi Labs"
 version: "4.0.0"
+doi: "10.5281/zenodo.25200374"
 license: CC-BY-4.0
 identifiers:
   - type: doi
@@ -39,5 +40,6 @@ preferred-citation:
     name: "Aomi Labs"
   year: 2026
   version: "4.0.0"
+  doi: "10.5281/zenodo.25200374"
   url: "https://github.com/djchrisssssss/cosmic-diaspora-hypothesis"
   notes: "Working paper, revised 2026-12-14. Include the exact Git commit when citing."

@@ -55,7 +55,7 @@ make pdf
 
 ## Cite this draft
 
-Cite Kris Lai, *Cosmic Diaspora Hypothesis*, Aomi Labs, working paper 4.0.0 (2026-12-14) and include the exact Git commit. See [CITATION.cff](./CITATION.cff). The [Zenodo concept DOI](https://doi.org/10.5281/zenodo.18965613) identifies the archived series. The [archived version 1.0.0](https://doi.org/10.5281/zenodo.18965614) dates to 2026-03-12. This draft has no version DOI.
+Cite Kris Lai, *Cosmic Diaspora Hypothesis*, Aomi Labs, working paper 4.0.0 (2026-12-14) and include the exact Git commit. See [CITATION.cff](./CITATION.cff). The [Zenodo concept DOI](https://doi.org/10.5281/zenodo.18965613) identifies the archived series. The [archived version 1.0.0](https://doi.org/10.5281/zenodo.18965614) dates to 2026-03-12. Version 4.0.0 has its own DOI, [10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374), deposited on 2026-12-14.
 
 The author used GPT-5, Claude Opus 4, OpenClaw, Claude Code and Codex to help draft and check the text. The author takes responsibility for the hypotheses, ratings and conclusions.
 

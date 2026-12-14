@@ -51,7 +51,7 @@ make pdf
 
 ## 引用本稿
 
-請註明 Kris Lai，《宇宙播遷假說》，Aomi Labs，工作論文 4.0.0（2026-12-14），並附上實際引用的 Git 提交識別碼。詳見 [CITATION.cff](./CITATION.cff)。[Zenodo 概念 DOI](https://doi.org/10.5281/zenodo.18965613) 指向整個典藏系列。[已典藏的 1.0.0 版](https://doi.org/10.5281/zenodo.18965614) 發布於 2026-03-12。本稿尚無專屬的版本 DOI。
+請註明 Kris Lai，《宇宙播遷假說》，Aomi Labs，工作論文 4.0.0（2026-12-14），並附上實際引用的 Git 提交識別碼。詳見 [CITATION.cff](./CITATION.cff)。[Zenodo 概念 DOI](https://doi.org/10.5281/zenodo.18965613) 指向整個典藏系列。[已典藏的 1.0.0 版](https://doi.org/10.5281/zenodo.18965614) 發布於 2026-03-12。4.0.0 版有專屬的版本 DOI：[10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374)，於 2026-12-14 典藏。
 
 作者使用 GPT-5、Claude Opus 4、OpenClaw、Claude Code 與 Codex 協助起草和查核，並對假說、信度判斷及結論負責。
 
