@@ -5,6 +5,9 @@ import argparse
 import hashlib
 import json
 import re
+import shutil
+import subprocess
+import xml.etree.ElementTree as ET
 from itertools import zip_longest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -115,6 +118,23 @@ def check_sources(root, raw, numbers):
     print("Verified the bibliography checksum, document totals, audit rows and summary.")
 
 
+def check_text_bounds(xml):
+    """Inspect Poppler's word boxes for clipping at the page edges."""
+    pages = ET.fromstring(xml).findall(".//{*}page")
+    if not pages:
+        raise ValueError("PDF contains no pages")
+    for index, page in enumerate(pages, 1):
+        width, height = float(page.attrib["width"]), float(page.attrib["height"])
+        words = page.findall(".//{*}word")
+        if not words:
+            raise ValueError(f"No extractable text on page {index}")
+        for word in words:
+            x0, y0, x1, y1 = (float(word.attrib[k]) for k in ("xMin", "yMin", "xMax", "yMax"))
+            if not (12 <= x0 <= x1 <= width - 12 and 12 <= y0 <= y1 <= height - 12):
+                raise ValueError(f"Text near page edge on page {index}: {word.text!r}")
+    print(f"Verified text boundaries on {len(pages)} PDF pages.")
+
+
 def check_pdf(directory, numbers):
     with (directory / "main.pdf").open("rb") as pdf:
         if pdf.read(5) != b"%PDF-":
@@ -148,6 +168,11 @@ def main():
     numbers = bibliography(raw)
     if args.pdf:
         check_pdf(ROOT / "latex", numbers)
+        if shutil.which("pdftotext"):
+            xml = subprocess.check_output(["pdftotext", "-bbox", str(ROOT / "latex/main.pdf"), "-"])
+            check_text_bounds(xml)
+        else:
+            print("Skipping page boundaries. Install Poppler to enable this check.")
     else:
         check_sources(ROOT, raw, numbers)
 
@@ -155,5 +180,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except (OSError, KeyError, ValueError) as exc:
+    except (OSError, KeyError, ValueError, ET.ParseError, subprocess.CalledProcessError) as exc:
         raise SystemExit(f"Sync check failed: {exc}")

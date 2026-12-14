@@ -49,6 +49,16 @@ class BuildTests(unittest.TestCase):
         self.log = self.directory / "main.log"
         self.log.write_text(r"Overfull \hbox (3.0pt too wide)", encoding="utf-8")
 
+    def test_page_bounds(self):
+        word = '<word xMin="21" yMin="35" xMax="140" yMax="790">result</word>'
+        page = '<page width="612" height="820">' + word + '</page>'
+        xml = '<html xmlns="http://www.w3.org/1999/xhtml">' + page + '</html>'
+        check_sync.check_text_bounds(xml)
+        for invalid in (xml.replace("790", "824"), xml.replace("21", "1"),
+                        xml.replace(word, ""), xml.replace(page, "")):
+            with self.subTest(xml=invalid), self.assertRaises(ValueError):
+                check_sync.check_text_bounds(invalid)
+
     def test_compiled_mapping(self):
         check_sync.check_pdf(self.directory, {"A": 1})
         for wrong in ({"A": 2}, {"B": 1}, {"A": 1, "B": 2}):

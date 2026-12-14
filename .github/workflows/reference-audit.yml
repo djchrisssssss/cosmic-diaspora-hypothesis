@@ -37,7 +37,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends latexmk texlive-publishers \
-            texlive-science texlive-latex-extra texlive-fonts-recommended
+            texlive-science texlive-latex-extra texlive-fonts-recommended poppler-utils
       - name: Compile and check the manuscript
         run: make pdf
       - name: Upload PDF and build diagnostics

@@ -76,7 +76,7 @@ following packages provide the CI toolchain.
 ```bash
 sudo apt-get update
 sudo apt-get install -y --no-install-recommends latexmk texlive-publishers \
-  texlive-science texlive-latex-extra texlive-fonts-recommended
+  texlive-science texlive-latex-extra texlive-fonts-recommended poppler-utils
 ```
 
 The target runs `python3 scripts/check_sync.py --pdf` before copying the result
@@ -85,6 +85,11 @@ logs and compares the compiled `\bibcite` numbers in `latex/main.aux` with the
 BibTeX order. Missing glyphs, unresolved citations or references, oversized or
 lost floats, vertical overflow and horizontal overflow above 3 pt fail the
 build. Run `make clean` before switching engines to clear intermediate files.
+
+When Poppler is available, the PDF check also runs `pdftotext -bbox`.
+It checks that every page has extractable text and that the words stay
+at least 12 pt from the page edges. CI installs Poppler. Inspect the
+rendered tables separately for legibility and correct row breaks.
 
 ## Continuous integration
 
