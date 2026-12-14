@@ -1,57 +1,22 @@
-# Cosmic Diaspora Hypothesis: One-Page Summary
+# Cosmic Diaspora Hypothesis · One-page summary
 
-*Revised 2026-12-14 (v4). Full text: [hypothesis-en.md](./hypothesis-en.md). Cite via DOI [10.5281/zenodo.18965613](https://doi.org/10.5281/zenodo.18965613).*
+Kris Lai · Aomi Labs · Working paper 4.0.0 · 2026-12-14 · [正體中文](../zh-TW/SUMMARY-zh-TW.md)
 
-## What this is
+**Even a universe full of life could have no migration at all.** Imagine every suitable planet developing life independently. Counting suitable planets would still tell us little about how often life moves between them.
 
-A structured thought experiment. It asks: if life is common in the universe, and some civilizations became technologically advanced, what physical and engineering traces would they leave, and where could we look for them?
+## What would distinguish the routes?
 
-It is not a claim that such civilizations exist. It has not been peer reviewed (stated in the paper's About This Document).
+Finding life on two planets would leave at least three possibilities open. Life could have arisen twice, traveled naturally in material exchanged between worlds, or arrived through deliberate deployment. Evidence of a shared origin could narrow the choice, but would still leave the mechanism and direction in doubt.
 
-## What it does
+Consider a departure from Mars about 3.5 billion years ago. Earth was already a possible destination. A surface stop on Venus would require a temperate environment at that time. Some climate simulations allow it under favorable assumptions. Other studies suggest Venus may never have had a surface ocean. That would rule out the proposed ocean-dependent stop while leaving a direct journey possible. Overlapping dates alone cannot identify a route.
 
-- **Life.** It argues that whether life spreads across the universe depends mostly on one unknown: how easily life starts in the first place. If that probability is not extremely low, wide spread is statistically likely. If it is extremely low, the argument does not hold.
-- **"Alien" as several sources, not one story.** It sorts explanations for alien-related phenomena into separate categories: military misjudgment, sensor artifacts, observers from outside the solar system, outposts inside it, remnants of ancient civilizations on Mars, Venus or Earth, and automated probes.
-- **What each would need.** For each category it works out, using known physics, what energy, materials and stealth would be required.
-- **How to test it.** For many of the categories it lists observations that would weaken it: subsurface imaging, deep-sea scanning, gravitational monitoring, interstellar-object spectra, and Mars and Venus exploration.
+The author assigns **high** confidence to locally habitable environments on ancient Mars, **low to moderate** confidence to a past Martian biosphere and **very low** confidence to an ancient Martian civilization or the proposed relay. These are qualitative judgments. No extraterrestrial technology or migration has been established.
 
-## What it does not claim
+## What can we test?
 
-- It also explores, as a Very Low plausibility scenario, a long-period interstellar deployment and civilization-reset cycle (Sections IX–XI of the full text). It is kept so that it can be tested, not because it is expected to hold.
-- No evidence for an ancient civilization on Mars, Venus or Earth is presented. Those scenarios are rated Very Low.
-- The Mars → Venus → Earth migration chain multiplies several Very Low ratings. It is kept so that it can be tested, not because it is expected to hold.
-- Section 11 (Human Mission Positioning) is the author's own perspective, not a derivation.
-- Distributed, non-material civilizations cannot be tested at all, so the document marks them as outside science.
+- **What does an empty search mean?** Suppose 100 independent targets yield no detections, with equal sensitivity and no false positives. At a 90% chance of finding a specified signature when present, its one-sided 95% upper prevalence bound is **3.28%**. At 10% sensitivity the bound rises to **29.51%**. At 1% the survey provides no useful upper bound. A claim about observers that leave no trace lies outside this test.
+- **When does a second settlement help?** Suppose each settlement has a 10% chance of missing the same recovery deadline. Independent failures give a **1%** chance that both fail. With a failure correlation of 0.5 the risk is **5.5%**, rising to **10%** for perfectly correlated failures. Both settlements could depend on one supplier.
 
-## How confident, by topic
+These numbers illustrate assumptions. Actual estimates would require survey calibration or operational data. The argument for building independent settlements is the author's view. This working paper has not undergone peer review.
 
-| Topic | Plausibility |
-|-------|--------------|
-| Military misjudgment, sensor artifacts | High |
-| Mars was habitable early on | Moderate |
-| Venus was habitable early on | Low–Moderate |
-| Observers from outside the solar system | Low–Moderate |
-| Automated interstellar probes | Low |
-| Ancient civilization on Mars, Venus or Earth | Very Low |
-| Mars → Venus → Earth directed migration | Very Low |
-| Distributed non-material civilizations | Not assessable |
-
-These are the author's qualitative ratings, not calculated probabilities.
-
-## What would weaken it
-
-- High-resolution subsurface imaging finds no anomalous structures: underground-base models weaken.
-- Deep-sea scanning finds no artificial features: ocean-base models are eliminated.
-- Gravitational monitoring finds no non-natural pattern: the base energy models need revision.
-- Room-temperature superconductivity is shown to be infeasible: the related technology derivations need adjustment.
-- Mars sample return shows no biosignatures at several sites, or an all-sky technosignature survey returns nothing.
-
-## Checks and limits
-
-- The 67 references were checked by the author's own pipeline, not by a third party (45 DOIs resolved through CrossRef). This checks citations and quoted figures. It does not test the hypotheses.
-- The abiogenesis probability is unknown (estimates range from about 1 to 10⁻⁴⁰). The whole diffusion argument is conditional on it.
-- Drafted with AI assistance. The ratings and conclusions are the author's.
-
-## Read more
-
-[Full text (EN)](./hypothesis-en.md) · [全文（繁中）](../zh-TW/hypothesis-zh-TW.md) · [Reference & Fact Audit](./VERIFICATION-REPORT.md) · [GitHub](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis)
+[Full text](./hypothesis-en.md) · [Reference & Fact Audit](./VERIFICATION-REPORT.md) · [How to cite](../../CITATION.cff) · contact@aomilabs.com

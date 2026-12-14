@@ -1,23 +1,7 @@
 # Build and Verification
 
-This repository has two reproducible workflows:
-
-- reference verification for machine-readable audit outputs
-- optional local document build for a non-tracked PDF artifact
-
-## Prerequisites
-
-Required:
-
-- `python3` 3.9+
-- `pip`
-
-Optional but recommended:
-
-- `make`
-- TeX toolchain for PDF builds
-  - `latexmk`, or
-  - `pdflatex` + `bibtex`
+Run commands from the repository root. Python 3.9+ and pip are required for
+reference checks. PDF generation also requires a TeX toolchain.
 
 ## Python Setup
 
@@ -27,22 +11,34 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-If you want the wider scientific stack mentioned in the Reference & Fact Audit:
+`make setup` performs the same installation. Make targets use `.venv/bin/python`
+when present. For the optional scientific stack mentioned in the Reference &
+Fact Audit, run `pip install -r requirements-full.txt`.
+
+## Offline checks
 
 ```bash
-pip install -r requirements-full.txt
+make test
+make check-sync
 ```
 
-## Reference Verification
+Without Make, use `python3 -m unittest discover -s tests` and
+`python3 scripts/check_sync.py`. These commands leave the tracked audit intact.
 
-Quick online audit:
+The sync check derives the reference order from `latex/references.bib`. Each
+entry needs a unique key and a sequential `% [n]` line immediately above it.
+In both Markdown reference lists, keep each numbered entry on one line with
+its DOI link or source URL. In the body, use adjacent numbers such as `[1][2]`
+for grouped citations. Keep the leading LaTeX `\nocite` block in bibliography
+order. The checker compares the sequence of body citations across all three
+manuscripts and requires each reference to be cited.
 
-```bash
-python3 scripts/verify_references.py
-```
+It also checks the totals in both READMEs and both verification reports, the
+bibliography checksum, the recorded source fields, the JSON summary and the
+CSV export. These checks cannot establish whether a source supports a claim.
 
-Quick offline audit that only checks identifier presence and document-count
-consistency:
+To export an offline identifier inventory, use `make verify-references-offline`
+or run
 
 ```bash
 python3 scripts/verify_references.py --offline \
@@ -50,49 +46,50 @@ python3 scripts/verify_references.py --offline \
   --csv-output verification/verification-offline.csv
 ```
 
-Generated files:
+## Reference Verification
 
-- `verification/verification.json`
-- `verification/verification.csv`
+To refresh the tracked online audit, run `make verify-references` or
+`python3 scripts/verify_references.py`. This updates
+`verification/verification.json` and `verification/verification.csv`.
+Review the changes, check any manual review items and run `make check-sync`
+before committing.
 
-The script reads `latex/references.bib`, verifies DOI entries against Crossref,
-checks URL and arXiv entries over HTTP, and reports any entries that still need
-manual review.
-
-## Convenience Commands
-
-If `make` is available:
+The verifier queries Crossref for DOI metadata and checks URL and arXiv
+endpoints over HTTP. Rate limits, redirects and access restrictions can change
+between runs. To compare current results without overwriting the snapshot, use
 
 ```bash
-make setup
-make verify-references
-make verify-references-offline
+make verify-references VERIFY_JSON=verification/verification-live.json \
+  VERIFY_CSV=verification/verification-live.csv
 ```
 
 ## PDF Build
 
-The repository does not track compiled PDFs in git. The primary PDF workflow for
-this project is to maintain `latex/main.tex` in the repository, sync it to
-Overleaf, collaborate there as needed, and export the PDF from Overleaf.
+The Overleaf workflow remains available. Sync the files under `latex/` to
+Overleaf, compile `main.tex` and export the PDF. Compiled PDFs stay out of Git.
 
-If you still want a local fallback build, install MacTeX or TeX Live first,
-then run:
+For a local build, run `make pdf`. The target prefers `latexmk` with pdfLaTeX,
+then uses pdfLaTeX and BibTeX directly, then tries Tectonic in untrusted mode.
+Install MacTeX, TeX Live with REVTeX 4.2, or Tectonic. On Ubuntu 24.04 the
+following packages provide the CI toolchain.
 
 ```bash
-make pdf
+sudo apt-get update
+sudo apt-get install -y --no-install-recommends latexmk texlive-publishers \
+  texlive-science texlive-latex-extra texlive-fonts-recommended
 ```
 
-The optional `pdf` target will:
+The target runs `python3 scripts/check_sync.py --pdf` before copying the result
+to `cosmic_diaspora_hypothesis.pdf`. This check reads the final TeX and BibTeX
+logs and compares the compiled `\bibcite` numbers in `latex/main.aux` with the
+BibTeX order. Missing glyphs, unresolved citations or references, oversized or
+lost floats, vertical overflow and horizontal overflow above 3 pt fail the
+build. Run `make clean` before switching engines to clear intermediate files.
 
-- prefer `latexmk` when available
-- fall back to `pdflatex` + `bibtex`
-- copy the resulting PDF to `cosmic_diaspora_hypothesis.pdf`
+## Continuous integration
 
-## Troubleshooting
-
-- If URL checks fail intermittently, rerun the script. Some institutional sites
-  rate-limit or redirect aggressively.
-- If a reference has no DOI, URL, or arXiv identifier, it will be marked as
-  `manual_review_required` until better metadata is added.
-- If PDF build fails locally, confirm that `pdflatex` and `bibtex` are on your
-  `PATH`.
+Pull requests and manual runs of **Reference Audit** execute the offline checks
+and PDF build in separate jobs. Download the `reference-audit` and `manuscript`
+artifacts to inspect the offline inventory and build diagnostics. A separate,
+non-blocking job publishes current network results as `reference-audit-live`
+when available. Review differences against the tracked audit before refreshing it.

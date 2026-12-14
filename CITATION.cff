@@ -1,21 +1,18 @@
 cff-version: 1.2.0
-type: dataset
 title: "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena"
-message: "If you reference this work, please cite it using the metadata from this file."
+message: "Cite this working paper with the exact Git commit. The concept DOI identifies the archived series."
 authors:
   - family-names: "Lai"
     given-names: "Kris"
     email: "contact@aomilabs.com"
     orcid: "https://orcid.org/0009-0000-2223-4826"
     affiliation: "Aomi Labs"
-date-released: "2026-12-14"
 version: "4.0.0"
 license: CC-BY-4.0
-doi: "10.5281/zenodo.18965613"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.18965613"
-    description: "Zenodo concept DOI (all versions)"
+    description: "Zenodo concept DOI for the archived series only"
 repository-code: "https://github.com/djchrisssssss/cosmic-diaspora-hypothesis"
 keywords:
   - astrobiology
@@ -29,9 +26,18 @@ keywords:
   - 泛種論
   - 技術標記
 abstract: >-
-  A structural hypothesis framework on cosmic life diffusion, civilization
-  evolution, and extraterrestrial phenomena. It does not presuppose that
-  extraterrestrial civilizations exist; it derives plausible physical and
-  engineering characteristics under the conditional assumption of existence,
-  sorts alien-related phenomena into independent source categories, rates each
-  scenario qualitatively, and proposes falsifiable observation pathways.
+  This working paper compares independent origins of life, natural transfer and deliberate deployment. It examines competing routes between Mars, Venus and Earth and illustrates how detection efficiency and correlated failures affect inference. The qualitative ratings express author judgments. The paper reports no detection of extraterrestrial technology or migration.
+preferred-citation:
+  type: report
+  title: "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena"
+  authors:
+    - family-names: "Lai"
+      given-names: "Kris"
+      orcid: "https://orcid.org/0009-0000-2223-4826"
+      affiliation: "Aomi Labs"
+  institution:
+    name: "Aomi Labs"
+  year: 2026
+  version: "4.0.0"
+  url: "https://github.com/djchrisssssss/cosmic-diaspora-hypothesis"
+  notes: "Working paper, revised 2026-12-14. Include the exact Git commit when citing."
