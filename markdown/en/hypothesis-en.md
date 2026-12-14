@@ -16,6 +16,23 @@ This paper does not presuppose the existence of extraterrestrial civilizations. 
 
 ---
 
+## How to Read This Document
+
+Length is not confidence. This document is long because it follows each scenario through to the end of its own logic, not because every scenario is equally likely. Read it in three layers:
+
+| Layer | Where | What it is |
+|-------|-------|-----------|
+| Background | Parts I–II | Literature-based statistics and extensions of known physics. Citations are audited in the [Reference & Fact Audit](./VERIFICATION-REPORT.md). One exception, marked in its heading: 3.6 (non-material forms, not assessable). |
+| Conditional derivations | Parts III, V, VII | "If such a civilization or phenomenon exists, what would it look like, and how could it be tested?" The derivations assume existence; they do not argue for it. Part III also contains the ancient-civilization sub-models 4.5–4.6, which are rated Very Low in their headings. |
+| Speculative scenarios | Parts IV, VI | Ancient-civilization models, deployment and reset cycles. Each scenario is rated in the Qualitative Plausibility Assessment (Part IV); many are rated Low or Very Low, and the rating is repeated in the heading of each section. |
+
+Two further points:
+
+- The directed-migration chain (Mars → Venus → Earth) multiplies several Very Low ratings, so its combined plausibility is the lowest in this document. It is kept for structural completeness and so that it can be tested, not because it is expected to hold.
+- Section 11 (Human Mission Positioning) is the author's own extension of the preceding scenarios. It is not a derivation.
+
+---
+
 ## 0. Methodology & Scope
 
 ### 0.1 Problem Definition
@@ -184,6 +201,8 @@ A civilization's technological level is directly correlated with its energy mast
 | Type I | ~10¹⁶–10¹⁷ W | Harnessing entire planetary energy output |
 | Type II | ~10²⁶ W | Harnessing entire stellar energy output |
 | Type III | ~10³⁶ W | Harnessing entire galactic energy output |
+
+The fractional "Type 0.7" uses the logarithmic interpolation commonly attributed to Sagan, K = (log₁₀P − 6) / 10 with P in watts [67]. For P = 1.9 × 10¹³ W this gives K ≈ 0.73.
 
 Key observation: Every energy-level transition is accompanied by a fundamental breakthrough in materials science. Increasing energy density is not merely a physics problem — it is a materials engineering problem.
 
@@ -435,7 +454,7 @@ If both energy and information can be transmitted losslessly to biological bodie
 
 If the highly speculative technologies above hold, they would offer one in-framework interpretation of certain UAP report observations where "biological entities appear to carry no equipment" (equipment integrated within the body, or no external equipment needed) — but this interpretation rests on the most speculative assumptions in this section and should not be treated as a substantive explanation of UAP phenomena.
 
-### 3.6 Distributed Civilization Architecture
+### 3.6 Distributed Civilization Architecture · Plausibility: non-material forms not assessable (§0.5)
 
 If all technological thresholds are achieved, advanced civilizations would not need centralized urban structures. Possible organizational forms:
 
@@ -473,7 +492,7 @@ This is entirely opposite to humanity's urbanization trend, but offers overwhelm
 
 If the existence of highly intelligent civilizations is assumed, then contemporary Earth-related extraterrestrial narratives can be decomposed into the following independent models. Each model has different technological prerequisites and observable characteristics.
 
-### 4.1 Military Misjudgment & Human Technology
+### 4.1 Military Misjudgment & Human Technology · Plausibility: High
 
 The most probable source of a large proportion of UFO/UAP reports:
 
@@ -483,7 +502,7 @@ The most probable source of a large proportion of UFO/UAP reports:
 
 This model requires no extraterrestrial assumptions and should serve as the baseline (null hypothesis) for all analysis.
 
-### 4.2 Sensor Anomalies & Physical Phenomena
+### 4.2 Sensor Anomalies & Physical Phenomena · Plausibility: High
 
 Some UAP reports can be attributed to known but rare physical phenomena:
 
@@ -491,11 +510,11 @@ Some UAP reports can be attributed to known but rare physical phenomena:
 - **Gravitational lensing micro-effects** — Light bending under extreme atmospheric conditions.
 - **Sensor crosstalk** — Signal interference and misidentification between multi-sensor systems.
 
-### 4.3 Extra-Solar System Observer Model
+### 4.3 Extra-Solar System Observer Model · Plausibility: Low–Moderate
 
 Assuming civilizations originating from outside the solar system, their interaction with Earth may be extremely indirect. See Part IV, Chapter V for details.
 
-### 4.4 Intra-Solar System Observation Station & Outpost Model
+### 4.4 Intra-Solar System Observation Station & Outpost Model · Plausibility: not separately rated
 
 Assuming a civilization has established outposts within the solar system. Potential locations with natural shielding conditions include:
 
@@ -543,11 +562,11 @@ It is worth noting that all the above sources represent **directed migration** p
 - **Asteroid belt** — L0–L1. Ideal deployment zone for distributed sensor networks; facilities within a single asteroid are virtually undetectable.
 - **Outer planet moons (Europa, Titan)** — L1–L3. Resources such as water ice or liquid hydrocarbons enable long-term self-sustaining outposts.
 
-### 4.5 Ancient Martian Civilization Remnant Model
+### 4.5 Ancient Martian Civilization Remnant Model · Plausibility: Very Low
 
 Assuming Mars produced a civilization during its early habitable window, which was subsequently destroyed or migrated due to environmental catastrophe. See Part IV, Chapter VI for details.
 
-### 4.5b Ancient Venus Civilization Remnant Model
+### 4.5b Ancient Venus Civilization Remnant Model · Plausibility: Very Low
 
 Assuming Venus produced life or even civilization during its early habitable window, which was subsequently destroyed or forced to migrate due to a runaway greenhouse effect. Venus's habitable window may have lasted over 2 billion years (approximately 700 million to 3 billion years ago), far exceeding Mars's 500 million to 1 billion years, giving it a unique position in the statistical probability of civilization formation.
 
@@ -555,11 +574,11 @@ Key difference from the Mars model: Venus's runaway greenhouse effect rendered i
 
 See Part IV, Chapter VI-b for details.
 
-### 4.6 Ancient Earth Civilization Underground Continuation Model
+### 4.6 Ancient Earth Civilization Underground Continuation Model · Plausibility: Very Low
 
 Assuming an advanced civilization existed on Earth before human civilization and transitioned underground following climate catastrophe or asteroid impact. See Part IV, Chapter VII for details.
 
-### 4.7 Non-Biological Intelligence Probe Model
+### 4.7 Non-Biological Intelligence Probe Model · Plausibility: Low
 
 Assuming observed phenomena are not direct actions of biological civilizations, but rather:
 
@@ -573,9 +592,9 @@ Key characteristic of this model: No assumption of continuous biological entity 
 
 # Part IV — Civilization Existence Models
 
-### Bayesian Prior Assessment of Sub-Models
+### Qualitative Plausibility Assessment of Sub-Models
 
-Before detailing each existence model, the following table summarizes the prior plausibility, supporting evidence class, primary falsification pathway, and false-positive risk for each sub-model. Priors are qualitative assessments conditioned on current evidence and are subject to revision as new data become available.
+Before detailing each existence model, the following table summarizes the qualitative plausibility, supporting evidence class, primary falsification pathway, and false-positive risk for each sub-model. These ratings are qualitative assessments conditioned on current evidence and are subject to revision as new data become available.
 
 | Sub-Model | Prior Plausibility | Supporting Evidence Class | Primary Falsification Pathway | False-Positive Risk |
 |-----------|-------------------|--------------------------|-------------------------------|-------------------|
@@ -587,12 +606,12 @@ Before detailing each existence model, the following table summarizes the prior 
 | Ancient Venus civilization / aerial biosphere (§6b) | **Very Low** | Speculative; phosphine claim unconfirmed [60][61]; metabolic models challenged [62] | In-situ atmospheric chemistry analysis; cloud-deck sampling | High — multiple unfavorable constraints since 2020 |
 | Ancient Earth underground civilization (§7) | **Very Low** | Silurian hypothesis framework [26]; no direct evidence | Global subsurface imaging + deep-sea floor survey | Moderate — geological record destruction limits testability |
 | Non-biological intelligence probes (§4.7) | **Low** | Physical feasibility of self-replicating probes [20] | Interstellar object spectral/compositional analysis | Moderate — natural object misidentification |
-| Directed migration (Mars→Venus→Earth relay) (§10–11) | **Very Low** | Temporal ordering of habitability windows; panspermia feasibility | Multi-body biosignature comparison; genetic analysis of any extraterrestrial biology found | High — chain of low-prior assumptions multiplied together |
+| Directed migration (Mars→Venus→Earth relay) (§9–10) | **Very Low** | Temporal ordering of habitability windows; panspermia feasibility | Multi-body biosignature comparison; genetic analysis of any extraterrestrial biology found | High — chain of low-prior assumptions multiplied together |
 | Distributed non-material civilization (§0.5) | **Not assessable** | None; unfalsifiable by design | No empirical pathway exists | N/A — outside scope of falsifiable science |
 
-**Reading note:** "Very Low" prior does not mean "impossible" — it means the claim requires substantially more evidence than currently available before it can compete with simpler explanations. In particular, the directed-migration relay (Mars → Venus → Earth) is a product of several individually "Very Low" priors, so its compound posterior is the lowest of any branch — it should be read as a logical possibility retained for structural completeness and falsifiability, not as a credible scenario. The reference numbers in brackets (e.g., [55]) correspond to newly added references in this revision; see References section.
+**Reading note:** "Very Low" rating does not mean "impossible" — it means the claim requires substantially more evidence than currently available before it can compete with simpler explanations. In particular, the directed-migration relay (Mars → Venus → Earth) is a product of several individually "Very Low" ratings, so its compound plausibility is the lowest of any branch — it should be read as a logical possibility retained for structural completeness and falsifiability, not as a credible scenario. The reference numbers in brackets (e.g., [55]) correspond to newly added references in this revision; see References section.
 
-## V. Extra-Solar System Observer Model
+## V. Extra-Solar System Observer Model · Plausibility: Low–Moderate
 
 ### 5.1 Long-Range Observation Civilizations
 
@@ -640,7 +659,7 @@ Observation stations within the solar system would require:
 
 ---
 
-## VI. Ancient Martian Civilization Hypothesis
+## VI. Ancient Martian Civilization Hypothesis · Plausibility: habitable environment Moderate; civilization Very Low
 
 ### 6.1 Early Mars Habitability
 
@@ -694,7 +713,7 @@ The migration time window may have been approximately 3–3.5 billion years ago,
 
 ---
 
-## VI-b. Ancient Venus Civilization Hypothesis
+## VI-b. Ancient Venus Civilization Hypothesis · Plausibility: habitable environment Low–Moderate; civilization Very Low
 
 ### 6b.1 Early Venus Habitability
 
@@ -720,7 +739,7 @@ Some plausible parameter combinations could shorten the habitable window to a fe
 
 **Post-2024 Observational Constraints:** Since the original Venus habitability models were published, several lines of evidence have tightened the constraints on Venus's habitable past:
 
-- **Dry interior constraint**: Modeling of Venus's interior evolution indicates that Venus's mantle is significantly drier than Earth's, consistent with a long-term arid surface history. This reduces the prior probability that Venus sustained liquid water oceans for billions of years [59].
+- **Dry interior constraint**: Modeling of Venus's interior evolution indicates that Venus's mantle is significantly drier than Earth's, consistent with a long-term arid surface history. This lowers the plausibility that Venus sustained liquid water oceans for billions of years [59].
 - **Phosphine re-analysis**: Independent re-analysis of the original ALMA data found no statistically significant phosphine detection (Snellen et al., 2020 [60]). SOFIA observations provided a strict upper limit well below the originally claimed abundance (Cordiner et al., 2022 [61]).
 - **Metabolic model challenges**: Proposed biochemical metabolic pathways for a Venus cloud-layer biosphere have been shown to be inconsistent with observed atmospheric chemistry — the predicted chemical signatures do not match what is actually measured [62].
 - **Concentrated sulfuric acid & water activity**: The cloud-layer environment presents extreme challenges for known biochemistry due to concentrated sulfuric acid and extremely low water activity. However, recent work has shown that certain amino acid backbones exhibit higher-than-expected stability in concentrated sulfuric acid (Petkowski et al., 2024 [63]), and dipeptide bonds show partial stability under these conditions, indicating that Venus chemistry has not been definitively closed for all organic chemistry [64].
@@ -823,7 +842,7 @@ However, the following observation pathways remain viable:
 
 ---
 
-## VII. Ancient Earth Civilization Hypothesis
+## VII. Ancient Earth Civilization Hypothesis · Plausibility: Very Low
 
 ### 7.1 Geological Timescale Masking Effect
 
@@ -892,6 +911,8 @@ Technical requirements:
 
 ## VIII. Base Engineering & Stealth Matrix
 
+> **Conditional on Parts III–IV.** This part describes what the bases of the Part IV scenarios would need to look like if they existed. It is not independent evidence for them.
+
 ### 8.1 Geographic Site Selection
 
 Synthesizing all models, the most probable base site selections follow these principles:
@@ -952,11 +973,11 @@ This framework makes base derivation dependent not only on geographic conditions
 
 ---
 
-# Part VI — Cross-Galactic Mission Architecture & Human Positioning
+# Part VI — Interstellar Mission Architecture & Human Positioning
 
-## IX. Cross-Galactic Civilization Deployment Logic
+## IX. Interstellar Civilization Deployment Logic · Plausibility: Very Low (relay chain)
 
-### 10.1 Civilization as Higher-Order Information Structure
+### 9.1 Civilization as Higher-Order Information Structure
 
 Building upon all preceding derivations, a more expansive framework can be proposed: **The essence of civilization is not buildings, cities, or nations, but a higher-order information structure.**
 
@@ -968,7 +989,7 @@ The persistence of civilization depends on three core conditions:
 
 When any one of these three conditions is destroyed, civilization does not merely "decline" — it undergoes **structural reset to zero**.
 
-### 10.2 Long-Period Model for Cross-Galactic Deployment
+### 9.2 Long-Period Model for Interstellar Deployment
 
 On astronomical timescales, the formation, destruction, and reconstitution of stars and planets are normative processes. The habitability windows of planets within the solar system exhibit a temporal sequence:
 
@@ -980,20 +1001,20 @@ On astronomical timescales, the formation, destruction, and reconstitution of st
 
 This temporal sequence implies a **planetary relay deployment logic**: civilization (or life) can deploy or migrate sequentially among solar system planets as habitability windows shift. Mars lost habitability first, Venus second, and Earth is currently the only node still within its habitable window.
 
-If civilization is understood as a cross-galactic deployment project, its construction timeline spans tens of thousands to millions of years. This is not a single-generation plan but a long-term project encompassing an entire species.
+If civilization is understood as an interstellar deployment project, its construction timeline spans tens of thousands to millions of years. This is not a single-generation plan but a long-term project encompassing an entire species.
 
-Staged model for cross-galactic deployment:
+Staged model for interstellar deployment:
 
 | Stage | Timescale | Core Objective | Risk Level |
 |-------|-----------|---------------|------------|
 | Single-planet civilization | 0–10⁴ years | Establish planetary-scale energy control | Extremely high (single point of failure) |
 | Interplanetary expansion | 10⁴–10⁶ years | Establish adjacent planetary nodes | High (fragile supply chain) |
 | Intra-stellar-system network | 10⁶–10⁷ years | Complete multi-node redundancy within the stellar system | Medium (partial node self-sufficiency) |
-| Cross-galactic diffusion | 10⁷–10⁹ years | Deploy to neighboring stellar systems | Low (multi-system redundancy) |
+| Interstellar diffusion | 10⁷–10⁹ years | Deploy to neighboring stellar systems | Low (multi-system redundancy) |
 
 During the interplanetary expansion stage — the phase that Martian and Earth civilizations may have experienced within this hypothesis — any planetary-scale natural catastrophe could sever the entire supply chain.
 
-### 10.3 Natural Panspermia & Directed Migration Dual-Track Model
+### 9.3 Natural Panspermia & Directed Migration Dual-Track Model
 
 The diffusion of life across the universe proceeds along two parallel tracks:
 
@@ -1015,7 +1036,7 @@ If early Mars possessed a habitable environment, life may have exchanged natural
 
 This implies that life on Earth may possess two simultaneous layers of origin:
 - **Biological level**: A product of natural panspermia.
-- **Civilizational level**: A node within a cross-galactic deployment project.
+- **Civilizational level**: A node within an interstellar deployment project.
 
 **Distinction Criteria for the Two Tracks:**
 
@@ -1031,11 +1052,11 @@ If biology or biological fossils are discovered on Mars, Venus, or other celesti
 
 This criteria table is only a preliminary framework; actual distinction may require cross-comparison of multiple criteria. No single criterion is sufficient to definitively distinguish between the two pathways.
 
-## X. Planetary-Level Severance & Civilization Reset Cycles
+## X. Planetary-Level Severance & Civilization Reset Cycles · Plausibility: Very Low (as a civilization-reset scenario)
 
-### 11.1 Cosmic-Scale Severance Mechanisms
+### 10.1 Cosmic-Scale Severance Mechanisms
 
-When cross-galactic deployment remains incomplete, the following cosmic-scale events can trigger total collapse of the civilization network:
+When interstellar deployment remains incomplete, the following cosmic-scale events can trigger total collapse of the civilization network:
 
 | Severance Type | Mechanism | Impact Radius | Historical Evidence |
 |----------------|-----------|--------------|-------------------|
@@ -1047,7 +1068,7 @@ When cross-galactic deployment remains incomplete, the following cosmic-scale ev
 
 The common characteristic of these events: **destruction of the ecological supply chain and information carriers.**
 
-### 11.2 Structural Model of Civilization Reset
+### 10.2 Structural Model of Civilization Reset
 
 When a planetary-scale catastrophe occurs, civilizational collapse follows a specific sequence:
 
@@ -1057,9 +1078,9 @@ When a planetary-scale catastrophe occurs, civilizational collapse follows a spe
 4. **Fourth-layer collapse: Knowledge transmission rupture** — High-dimensional knowledge loses its carriers; only oral fragments persist.
 5. **Terminal outcome: Civilization reverts to a low-complexity state** — Only genetic-level continuity and mythological memory remain.
 
-**This cycle of "repeatedly being knocked back to the primitive state" is a predictable phenomenon on cosmic timescales.**
+**If the reset scenario holds, this cycle of "repeatedly being knocked back to the primitive state" would recur on cosmic timescales.**
 
-### 11.3 Supply Chain Severance & Memory Compression
+### 10.3 Supply Chain Severance & Memory Compression
 
 After civilizational severance, information survival follows a hierarchical structure:
 
@@ -1084,9 +1105,9 @@ Human DNA also contains incompletely understood "genetic bottleneck" events (e.g
 
 The above hypotheses carry equal prior weight at the current level of evidence. This framework proposes the fourth hypothesis as a supplement, not a replacement for the first three. Distinguishing among these hypotheses requires evidence independent of mythology itself (e.g., contemporaneous anomalies in the geological record, non-natural genetic markers in ancient DNA, etc.). It must be emphasized that, of the four, the fourth hypothesis (civilizational-rupture encoding) has the weakest evidential basis and is the most speculative: no evidence independent of mythology currently supports it, placing it below the first three — which are each backed by cognitive science, geology, or anthropology. It is offered to enumerate the possibility space, not to claim parity of credibility with the first three.
 
-### 11.4 Mars Phase: Possible Early Deployment Node
+### 10.4 Mars Phase: Possible Early Deployment Node
 
-Re-examining the Mars civilization hypothesis from Part IV, Chapter VI within the cross-galactic deployment framework:
+Re-examining the Mars civilization hypothesis from Part IV, Chapter VI within the interstellar deployment framework:
 
 - **The Martian habitability window (3.5–4.0 billion years ago) may represent the first deployment attempt.**
 - The choices facing Martian civilization (if it existed) in the face of environmental upheaval:
@@ -1095,11 +1116,11 @@ Re-examining the Mars civilization hypothesis from Part IV, Chapter VI within th
   - Establishing multi-node redundancy backups
 - **Earth may have served as the backup node following the failure of the Mars node.**
 
-However, if cross-galactic communication and energy networks were severed during the deployment process, the Earth node may never have completed initialization — leaving behind only biological-level seeding rather than a complete civilizational transfer.
+However, if interstellar communication and energy networks were severed during the deployment process, the Earth node may never have completed initialization — leaving behind only biological-level seeding rather than a complete civilizational transfer.
 
-### 11.4b Venus Phase: Possible Mid-Period Deployment Node
+### 10.4b Venus Phase: Possible Mid-Period Deployment Node
 
-Re-examining the Venus civilization hypothesis from Part IV, Chapter VI-b within the cross-galactic deployment framework:
+Re-examining the Venus civilization hypothesis from Part IV, Chapter VI-b within the interstellar deployment framework:
 
 - **Venus's habitable window (700 million to 3 billion years ago) falls chronologically after Mars (3.5–4 billion years ago) but before the emergence of Earth civilization.** This positions Venus as a potential relay node between Mars and Earth.
 - The choices facing Venus civilization (if it existed) in the face of the runaway greenhouse effect:
@@ -1114,26 +1135,28 @@ The Venus phase adds a key derivation to the deployment framework:
 - When Venus's habitable window also closed, civilization faced a secondary migration, ultimately directed toward Earth.
 - This forms a **Mars → Venus → Earth** three-stage deployment pathway, or alternatively a **dual-source convergence model** where Mars and Venus each migrated to Earth independently.
 
-### 11.5 Earth Phase: Biological Continuity & Civilization Rebuild
+### 10.5 Earth Phase: Biological Continuity & Civilization Rebuild
 
-If Earth is indeed a receiving node from a cross-galactic deployment, then human history may not be an evolutionary story "starting from zero" but rather **a reboot following one (or multiple) incomplete deployments**.
+If Earth is indeed a receiving node from an interstellar deployment, then human history may not be an evolutionary story "starting from zero" but rather **a reboot following one (or multiple) incomplete deployments**.
 
 Observations supporting this inference:
 
 - **The anomalous acceleration of human civilization**: From the agricultural revolution to space travel in approximately 12,000 years — on cosmic timescales, this is virtually explosive.
 - **Genetic bottleneck events**: Multiple episodes in human history where the population crashed to extremely small numbers.
 - **Structural similarities in cross-cultural mythology**: Themes of "lost civilizations," "departing gods," and "great floods" appear independently across the globe.
-- **Rapid stepwise expansion of cognitive capacity**: Human brain volume approximately tripled over ~2 million years [51] (*Homo habilis* → *Homo sapiens*). Mainstream evolutionary explanations (social intelligence hypothesis, language co-evolution, cultural ratchet effect, etc.) already provide multi-factor models. However, within the cross-galactic deployment framework, an additional non-mutually-exclusive speculation is: if Earth received external biological seeding, the introduced genetic material may have already contained gene combinations with high cognitive potential, making the substrate of natural selection more favorable for rapid cognitive expansion. This speculation does not replace evolutionary explanations but is superimposed upon them.
+- **Rapid stepwise expansion of cognitive capacity**: Human brain volume approximately tripled over ~2 million years [51] (*Homo habilis* → *Homo sapiens*). Mainstream evolutionary explanations (social intelligence hypothesis, language co-evolution, cultural ratchet effect, etc.) already provide multi-factor models. However, within the interstellar deployment framework, an additional non-mutually-exclusive speculation is: if Earth received external biological seeding, the introduced genetic material may have already contained gene combinations with high cognitive potential, making the substrate of natural selection more favorable for rapid cognitive expansion. This speculation does not replace evolutionary explanations but is superimposed upon them.
 
-## XI. Human Mission Positioning
+## XI. Human Mission Positioning · Author's perspective
 
-### 12.1 Paradigm Shift from Contingency to Necessity
+> **Author's perspective, not a derivation.** This section extends the scenarios of Parts IV and VI, which are rated Low or Very Low. Everything below holds only if that scenario chain holds. The practical goals in §11.2 (multi-planet survival, risk resilience, knowledge preservation) are justified on their own grounds and do not depend on it.
 
-In the conventional narrative, human civilization is a contingent product of Earth. Within the cross-galactic deployment framework, the emergence of human civilization may represent **the natural continuation of an incomplete engineering project**.
+### 11.1 Paradigm Shift from Contingency to Necessity
+
+In the conventional narrative, human civilization is a contingent product of Earth. If, and only if, the interstellar deployment scenario above were true, the emergence of human civilization would represent **the natural continuation of an incomplete engineering project**.
 
 If so, the core mission of the current phase is not merely economic development or national competition, but a structurally significant civilizational leap:
 
-### 12.2 Multi-Node Civilization Building
+### 11.2 Multi-Node Civilization Building
 
 | Mission | Objective | Current Progress |
 |---------|-----------|-----------------|
@@ -1142,7 +1165,7 @@ If so, the core mission of the current phase is not merely economic development 
 | Establish cross-generational information preservation systems | Knowledge storage on ten-thousand-year timescales | Construction phase (Long Now Foundation's 10,000-Year Clock [40] under physical construction in Texas) |
 | Transition civilization from single-point to multi-node | Distributed civilization architecture | Theoretical phase |
 
-### 12.3 Critical Conditions for Civilization Survival
+### 11.3 Critical Conditions for Civilization Survival
 
 When civilization achieves the following conditions, planetary-scale catastrophe will no longer equate to civilizational reset:
 
@@ -1152,17 +1175,17 @@ When civilization achieves the following conditions, planetary-scale catastrophe
 
 Prior to achieving these conditions, human civilization remains a **high-risk single-point system**.
 
-### 12.4 Structural Conclusion
+### 11.4 Structural Conclusion
 
 From the cosmic-scale perspective:
 
-- **Single-planet civilization is a transitional phase** — Not a steady state, but a countdown awaiting the next reset.
+- **Single-planet civilization is a transitional phase** — Under the reset scenario, not a steady state but a countdown awaiting the next reset.
 - **Multi-node civilization possesses long-term stability** — Redundant design ensures that the loss of any single node is non-fatal.
-- **Cross-galactic civilization is the natural outcome given sufficient time** — Not a miracle, but the inevitable product of survivorship bias.
+- **Interstellar civilization is the natural outcome given sufficient time** — Under this scenario, not a miracle but the product of survivorship bias (the author's reading, not a derived result).
 
 Whether humanity has ever completed this step cannot be verified. But if the goal is to avoid being reset once more, the only viable path forward is:
 
-**To evolve from an Earth-bound civilization into a cross-galactic civilization.**
+**To evolve from an Earth-bound civilization into an interstellar civilization.**
 
 The mission is clear. The window of opportunity is finite.
 
@@ -1174,7 +1197,7 @@ The mission is clear. The window of opportunity is finite.
 
 The value of this hypothesis lies in its falsifiability. The following are specific observation and experimental pathways.
 
-### 13.0 Instrument Resolution & Detection Thresholds
+### 12.0 Instrument Resolution & Detection Thresholds
 
 Before evaluating specific observation pathways, it is essential to establish the current detection floor for each method. The table below maps each sub-model's minimum detectable signature against the resolution limits of existing instruments. This determines whether a negative result constitutes a meaningful constraint or merely reflects insufficient instrument sensitivity.
 
@@ -1191,7 +1214,7 @@ Before evaluating specific observation pathways, it is essential to establish th
 
 **Key implication:** The claim "if we find nothing, the sub-model is weakened" must be qualified by instrument capability. For sub-models where current instruments lack the resolution to detect the predicted signature, a null result is uninformative rather than constraining. This table should be updated as new missions become operational.
 
-### 13.1 Subsurface Imaging
+### 12.1 Subsurface Imaging
 
 - **High-resolution seismic wave tomography** — Using natural earthquakes and artificial sources to build 3D crustal density maps.
 - **Muon Tomography** [29] — Leveraging the rock-penetrating properties of cosmic ray muons to detect underground cavities.
@@ -1199,7 +1222,7 @@ Before evaluating specific observation pathways, it is essential to establish th
 
 **Determination criterion**: If high-resolution subsurface imaging fails to detect artificial structural features in candidate regions, then relevant underground base models can be weakened.
 
-### 13.2 Deep-Sea Scanning
+### 12.2 Deep-Sea Scanning
 
 - **Comprehensive ocean floor topographic scanning** — As of 2025, global high-resolution seabed mapping coverage is approximately 27% (Seabed 2030 project [25] data), with over 70% of the ocean floor remaining unmapped.
 - **Deep-sea sonar anomaly analysis** — Searching for non-natural echo patterns.
@@ -1207,7 +1230,7 @@ Before evaluating specific observation pathways, it is essential to establish th
 
 The ongoing Seabed 2030 project [25] will continue to expand global seabed mapping coverage. **Determination criterion**: If comprehensive deep-sea scanning reveals no artificial structural features, then oceanic base models can be eliminated.
 
-### 13.3 Gravitational Anomaly Monitoring
+### 12.3 Gravitational Anomaly Monitoring
 
 - **High-precision local gravity measurements** — Deploying high-sensitivity gravimeters in candidate regions.
 - **Gravitational tidal residual analysis** — Searching for gravitational variations unexplainable by natural geological models.
@@ -1215,7 +1238,7 @@ The ongoing Seabed 2030 project [25] will continue to expand global seabed mappi
 
 **Determination criterion**: If gravitational anomaly monitoring fails over the long term to identify non-natural distribution patterns, then base energy models require revision.
 
-### 13.4 Electromagnetic Spectrum Monitoring
+### 12.4 Electromagnetic Spectrum Monitoring
 
 - **Extremely Low Frequency (ELF) monitoring** — Searching for artificial electromagnetic signals originating from underground or undersea sources.
 - **Non-natural spectral pattern searches** — Analyzing electromagnetic background noise for artificial modulation signatures.
@@ -1223,13 +1246,13 @@ The ongoing Seabed 2030 project [25] will continue to expand global seabed mappi
 
 **Detectability context:** Sheikh et al. (2025) [58] demonstrated that Earth-level technosignatures span 13 orders of magnitude in detectability depending on the emission mode, with certain radio-frequency modes being far more conspicuous than non-radio signatures. This implies that the hypothesis of universal deliberate concealment (directed encrypted communication resolving the Fermi Paradox) requires a more rigorous selection model than intuition alone: even a single civilization choosing broadcast mode would be potentially detectable across significant interstellar distances. The AND-condition requirement acknowledged in Part III is therefore a necessary but possibly insufficient constraint.
 
-### 13.5 Anomalous Material Sample Search
+### 12.5 Anomalous Material Sample Search
 
 - **Anomalous isotope ratios in meteorite and geological samples** — Searching for products of non-natural nucleosynthesis processes.
 - **Anomalous alloys or material structures** — Searching geological records for material combinations that should not exist naturally.
 - **Nanostructure anomalies** — Searching for nanoscale structures with artificially designed features.
 
-### 13.6 Mars & Lunar Subsurface Exploration
+### 12.6 Mars & Lunar Subsurface Exploration
 
 - **Mars subsurface radar detection** (e.g., SHARAD [30], MARSIS [31]) — Searching for artificial cavities or structures beneath the Martian surface.
 - **Lunar lava tube detection** — Using lunar orbiter radar and gravity data to search for anomalous cavities.
@@ -1237,7 +1260,7 @@ The ongoing Seabed 2030 project [25] will continue to expand global seabed mappi
 
 **Determination criterion**: If Mars and lunar subsurface exploration reveals no artificial structures, then relevant base models can be weakened.
 
-### 13.7 Interstellar Object Observation
+### 12.7 Interstellar Object Observation
 
 - **Interstellar object spectral and orbital analysis** — Conducting spectral, orbital, and non-gravitational acceleration analysis of interstellar objects entering the solar system. Three confirmed interstellar objects have been observed to date: 1I/'Oumuamua (2017) [44], 2I/Borisov (2019) [49], and 3I/ATLAS (discovered 2025-07-01) [65]. 3I/ATLAS, confirmed by NASA as the third known interstellar object to traverse our solar system, provides additional data points for characterizing the population of interstellar visitors.
 - **Vera Rubin Observatory** [45] — The Rubin Observatory has begun scientific operations, issuing its first batch of scientific alerts on 2026-02-25 [66]. Its Legacy Survey of Space and Time (LSST) is expected to detect dozens of interstellar objects per year, dramatically expanding the sample size and enabling statistical characterization of the interstellar object population.
@@ -1245,9 +1268,9 @@ The ongoing Seabed 2030 project [25] will continue to expand global seabed mappi
 
 The growing sample of interstellar objects — from a single anomalous case (1I/'Oumuamua) to a population of three with distinct characteristics — strengthens the empirical foundation for distinguishing natural panspermia vehicles from potential artificial probes. Population-level statistical analysis becomes feasible as the sample grows.
 
-**Determination criterion**: If large samples of interstellar objects all exhibit spectral and orbital characteristics consistent with natural bodies, then the prior probability of the Von Neumann probe model (Section 4.7) should be adjusted downward. Conversely, if any interstellar object exhibits features unexplainable by natural processes (anomalous albedo, non-gravitational acceleration without cometary activity, anomalous shape, etc.), further investigation is warranted.
+**Determination criterion**: If large samples of interstellar objects all exhibit spectral and orbital characteristics consistent with natural bodies, then the plausibility of the Von Neumann probe model (Section 4.7) should be adjusted downward. Conversely, if any interstellar object exhibits features unexplainable by natural processes (anomalous albedo, non-gravitational acceleration without cometary activity, anomalous shape, etc.), further investigation is warranted.
 
-### 13.8 Venus Atmospheric & Surface Exploration
+### 12.8 Venus Atmospheric & Surface Exploration
 
 - **Venus atmospheric chemical anomaly analysis** — Searching for non-equilibrium chemical species in the atmosphere, particularly molecules that should not stably exist under Venus atmospheric conditions (e.g., phosphine, Greaves et al., 2020 [24]).
 - **Long-term Venus upper atmosphere monitoring** — Using orbiters to search for anomalous structures, regular movement patterns, or non-natural reflective features at 50–60 km altitude.
@@ -1267,8 +1290,8 @@ If advanced civilizations exist, their key technological breakthroughs will conc
 3. **Complete material adaptation to extreme environments** — High-entropy alloys and carbon-based nanomaterials make deep-sea and polar construction feasible.
 4. **Controllable electromagnetic and thermal signatures** — Metamaterials and superconducting shielding achieve physical-level stealth.
 5. **Computing capability transcending classical limits** — Topological quantum computation makes complex system simulation and optimization possible.
-6. **Cross-galactic deployment architecture** — Transitioning civilization from a single-point system to multi-node redundancy, ensuring that planetary-scale catastrophe no longer equates to civilizational reset.
-7. **Planetary relay deployment** — The temporal sequence of habitability windows among solar system planets (Mars → Venus → Earth) provides civilization with a natural relay pathway for interplanetary migration; Venus's extended habitable window and atmospheric habitation potential expand the diversity of civilization survival forms.
+6. **Interstellar deployment architecture** — Transitioning civilization from a single-point system to multi-node redundancy, ensuring that planetary-scale catastrophe no longer equates to civilizational reset. This is a Very Low plausibility scenario (Part IV table), kept so that it can be tested.
+7. **Planetary relay deployment** — The temporal sequence of habitability windows among solar system planets (Mars → Venus → Earth) would provide civilization with a natural relay pathway (a Very Low plausibility scenario) for interplanetary migration; Venus's extended habitable window and atmospheric habitation potential expand the diversity of civilization survival forms.
 
 These derivations are built upon extensions of known physical theories, not violations of fundamental laws.
 
@@ -1340,6 +1363,17 @@ Recognizing that "alien" is a semantic compression concept, not a definitive spe
 
 ---
 
+## About This Document
+
+- **Author:** Kris Lai, Aomi Labs · ORCID [0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826)
+- **Version:** v4, revised 2026-12-14. Cite via the concept DOI [10.5281/zenodo.18965613](https://doi.org/10.5281/zenodo.18965613), which always resolves to the latest release; each release also has its own version DOI.
+- **Review status:** Not peer reviewed.
+- **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- **AI assistance:** Drafted and revised with the assistance of AI models (GPT-5 by OpenAI; Claude Opus 4 and Claude Code by Anthropic) and the OpenClaw agent runtime. The hypotheses, plausibility ratings, and conclusions are the author's.
+- **Audit scope:** The [Reference & Fact Audit](./VERIFICATION-REPORT.md) checks citations and quoted figures. It was run by the author's own pipeline, not a third party, and it does not test the hypotheses themselves.
+
+---
+
 ## References
 
 [1] Chomiuk, L. & Povich, M. S. (2011). "Toward a Unification of Star Formation Rate Determinations in the Milky Way and Other Galaxies." *The Astronomical Journal*, 142(6), 197. https://doi.org/10.1088/0004-6256/142/6/197
@@ -1402,11 +1436,11 @@ Recognizing that "alien" is a semantic compression concept, not a definitive spe
 
 [30] NASA MRO SHARAD (Shallow Radar). https://mars.nasa.gov/mro/mission/instruments/sharad/
 
-[31] ESA Mars Express MARSIS (Mars Advanced Radar for Subsurface and Ionosphere Sounding). https://www.esa.int/Science_Exploration/Space_Science/Mars_Express
+[31] ESA Mars Express MARSIS (Mars Advanced Radar for Subsurface and Ionosphere Sounding). https://www.esa.int/articles/about-us/directorates/science/mars-express/mars-express-orbiter-instruments
 
 [32] NASA VERITAS (Venus Emissivity, Radio science, InSAR, Topography, And Spectroscopy). https://science.nasa.gov/mission/veritas/
 
-[33] ESA EnVision Mission. https://www.esa.int/Science_Exploration/Space_Science/Envision
+[33] ESA EnVision Mission. https://www.esa.int/articles/about-us/directorates/science/envision-factsheet
 
 [34] Cliver, E. W. & Dietrich, W. F. (2013). "The 1859 space weather event revisited: limits of extreme activity." *Journal of Space Weather and Space Climate*, 3, A31. https://doi.org/10.1051/swsc/2013053
 
@@ -1475,3 +1509,7 @@ Recognizing that "alien" is a semantic compression concept, not a definitive spe
 [65] NASA Science. "Comet 3I/ATLAS Facts and FAQs." https://science.nasa.gov/solar-system/comets/3i-atlas/3i-atlas-facts-and-faqs/ (Third confirmed interstellar object, discovered 2025-07-01.)
 
 [66] Vera C. Rubin Observatory. "Rubin Observatory Issues First Scientific Alerts." (2026). First batch of LSST scientific alerts issued 2026-02-25.
+
+**— Reference added in v4 —**
+
+[67] Sagan, C. (1973). "On the detectivity of advanced galactic civilizations." *Icarus*, 19(3), 350–352. https://doi.org/10.1016/0019-1035(73)90112-7

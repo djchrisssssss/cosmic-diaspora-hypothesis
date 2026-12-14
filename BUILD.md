@@ -27,7 +27,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-If you want the wider scientific stack mentioned in the verification report:
+If you want the wider scientific stack mentioned in the Reference & Fact Audit:
 
 ```bash
 pip install -r requirements-full.txt

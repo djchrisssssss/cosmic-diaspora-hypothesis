@@ -1,10 +1,10 @@
-# Scientific Verification Report — Cosmic Diaspora Hypothesis
+# Reference & Fact Audit — Cosmic Diaspora Hypothesis
 
 ---
 
 ## Overview
 
-This report presents the results of a systematic scientific verification of all key claims, data points, and references cited in the **Cosmic Diaspora Hypothesis**. Three independent verification methods were employed:
+This report presents the results of a systematic audit of the key claims, data points, and references cited in the **Cosmic Diaspora Hypothesis**. It checks that each citation exists and supports the statement it is attached to, and that quoted figures are accurate. It does **not** test whether the hypotheses themselves are true, and it was run by the author's own pipeline, not by a third party. Three checking methods were employed:
 
 1. **Astrophysical calculations** — Using the `astropy` library (Planck18 cosmology, physical constants, unit conversions)
 2. **Biological & materials science literature verification** — Using `biopython`, PubMed/NCBI databases, and web-based literature cross-referencing
@@ -16,7 +16,8 @@ This report presents the results of a systematic scientific verification of all 
 |------|-------|---------|
 | 2026-02-28 | Initial verification | 13 astrophysical claims, 7 biological claims, 8 sampled citations |
 | 2026-03-04 | v2 modifications | 13 new scientific claims, 3 new references, 14 structural modifications, full citation audit |
-| 2026-03-10 | v3 major revision | 12 new references [55]–[66], 10 structural modifications (Bayesian prior table, Venus balanced literature, instrument-threshold table, interstellar object update, skeleton-level references, program ref downgrade, ref [5] fix, Part VI → Appendix A, LaTeX title page, README updates) |
+| 2026-03-10 | v3 major revision | 12 new references [55]–[66], 10 structural modifications (qualitative plausibility table, originally titled "Bayesian prior table", Venus balanced literature, instrument-threshold table, interstellar object update, skeleton-level references, program ref downgrade, ref [5] fix, Part VI → Appendix A, LaTeX title page, README updates) |
+| 2026-12-14 | v4 pre-publication revision | 1 new reference [67], 10 changes listed in §4c: reading guide, plausibility ratings in headings, table and report renamed, Kardashev note corrected, subsection renumbering, "cross-galactic" → "interstellar", provenance block, affiliation |
 
 ---
 
@@ -28,7 +29,7 @@ All astrophysical claims were verified using `astropy` constants and the Planck1
 |---|---------------|---------------|--------|
 | 1 | Universe age: 13.8 billion years | Planck18: **13.79 Gyr** | ✅ Verified |
 | 2 | Solar luminosity ≈ 10²⁶ W (Kardashev Type II) | L☉ = **3.828 × 10²⁶ W** | ✅ Verified |
-| 3 | Human civilization: ~19 TW, Type 0.7 | 19 TW = 1.9 × 10¹³ W; Sagan K = **0.33** (see note below) | ✅ Verified |
+| 3 | Human civilization: ~19 TW, Type 0.7 | 19 TW = 1.9 × 10¹³ W; Sagan interpolation K = (log₁₀P − 6)/10 = **0.73** (see note below) | ✅ Verified |
 | 4 | Kardashev Type I: 10¹⁶–10¹⁷ W | Earth intercepted solar power: **1.74 × 10¹⁷ W** | ✅ Verified |
 | 5 | Kardashev Type III: ~10³⁶ W | Galactic estimate: 10³⁵–10³⁸ W range | ✅ Verified |
 | 6 | Milky Way: 100–400 billion stars | Standard astronomical estimate | ✅ Verified |
@@ -42,7 +43,7 @@ All astrophysical claims were verified using `astropy` constants and the Planck1
 
 **Result: 13/13 verified.**
 
-> **Note on Kardashev Type 0.7:** Using Sagan's interpolation formula K = (log₁₀P − 10) / 10, where P = 1.9 × 10¹³ W, the calculated value is K ≈ 0.33. The commonly cited "Type 0.7" figure uses a different formulation (K = log₁₀(P/10⁶) / 10) which yields K ≈ 0.73. Both formulations exist in the literature; the paper's claim is consistent with the more commonly cited version.
+> **Note on Kardashev Type 0.7 (corrected in v4):** The v3 version of this report gave Sagan's interpolation as K = (log₁₀P − 10) / 10 and obtained K ≈ 0.33. That formula was wrong. Sagan's logarithmic interpolation is K = (log₁₀P − 6) / 10 with P in watts [67], which gives K ≈ 0.73 for 1.9 × 10¹³ W and matches the paper's "Type 0.7" label. The formula was checked against a secondary summary of Sagan's scale and the CrossRef record of [67]; the text of the 1973 article itself was not consulted in this audit.
 
 ---
 
@@ -79,8 +80,8 @@ Biological claims were verified through literature review and PubMed database cr
 | 7 | BCS theory lattice stability limits room-temp superconductors (§3.3.4) | Conventional BCS faces electron-phonon coupling limits; no reproducibly verified room-temp ambient-pressure superconductor exists | ✅ Verified |
 | 8 | Thermodynamic constraint: waste heat must be discharged (§3.3.4) | Second law of thermodynamics; any energy-converting system produces entropy/waste heat | ✅ Verified |
 | 9 | Quantum no-communication theorem (§3.5) | Peres & Terno 2004 [19]; standard result in quantum information theory | ✅ Verified |
-| 10 | 1I/'Oumuamua: first confirmed interstellar object (§13.7) | Meech et al. 2017, Nature 552, 378–381 | ✅ Verified |
-| 11 | Vera Rubin Observatory / LSST expected to detect dozens of ISOs per year (§13.7) | Ivezić et al. 2019; multiple studies project 1–50+ per year | ✅ Verified |
+| 10 | 1I/'Oumuamua: first confirmed interstellar object (§12.7) | Meech et al. 2017, Nature 552, 378–381 | ✅ Verified |
+| 11 | Vera Rubin Observatory / LSST expected to detect dozens of ISOs per year (§12.7) | Ivezić et al. 2019; multiple studies project 1–50+ per year | ✅ Verified |
 
 **Result: 11/11 verified.**
 
@@ -88,7 +89,7 @@ Biological claims were verified through literature review and PubMed database cr
 
 ## 3. Citation & Reference Verification
 
-Total references: **66**. By source type (machine audit, [`verification.json`](../../verification/verification.json)): **44 DOI, 20 URL-only, 2 arXiv**. For traceability, the per-item verification below is organized by revision batch rather than by source type: 37 original DOIs (§3a), 17 original URL-only institutional/mission references (§3b), and 12 new references [55]–[66] added in v3 (§3c). All original 37 DOIs were verified via CrossRef API for resolution, author accuracy, and publication metadata; the 12 new references are verified below in Section 3c.
+Total references: **67**. By source type (machine audit, [`verification.json`](../../verification/verification.json)): **45 DOI, 20 URL-only, 2 arXiv**. For traceability, the per-item verification below is organized by revision batch rather than by source type: 37 original DOIs (§3a), 17 original URL-only institutional/mission references (§3b), 12 new references [55]–[66] added in v3 (§3c), and 1 new reference [67] added in v4 (§3d). All original 37 DOIs were verified via CrossRef API for resolution, author accuracy, and publication metadata; the 12 new references are verified below in Section 3c.
 
 ### 3a. Full DOI Verification
 
@@ -179,6 +180,12 @@ These references link to official institutional sources and do not require DOI v
 
 **Result: 12/12 machine-verifiable via DOI or institutional URL.**
 
+### 3d. New Reference Added in v4 ([67])
+
+| Ref | Type | Authors / Source | Title | Verification | Status |
+|-----|------|-----------------|-------|-------------|--------|
+| [67] | Peer-reviewed | Sagan | "On the detectivity of advanced galactic civilizations" | *Icarus* 19(3), 350–352 (1973). DOI: 10.1016/0019-1035(73)90112-7. Title, journal, volume, issue, pages and year match the CrossRef record (checked 2026-12-14). Cited for the Kardashev-scale interpolation and the "Type 0.7" estimate. The article text itself was not read in this audit. | ✅ DOI verified |
+
 ---
 
 ## 4. Structural & Logical Consistency
@@ -187,16 +194,16 @@ These references link to official institutional sources and do not require DOI v
 
 | ID | Modification | Assessment |
 |----|-------------|------------|
-| P0-1 | Brain over-engineering → cognitive capacity rewrite (§11.5) | ✅ Reframed as additive speculation atop mainstream evolutionary explanations. No intelligent-design-like framing remains. |
+| P0-1 | Brain over-engineering → cognitive capacity rewrite (§10.5) | ✅ Reframed as additive speculation atop mainstream evolutionary explanations. No intelligent-design-like framing remains. |
 | P0-2 | Epistemological layering (§0.5, §3.6) | ✅ Clearly distinguishes falsifiable sub-models from non-falsifiable meta-framework. Resolves §3.6 vs Part VII contradiction. |
 | P0-3 | Abiogenesis constraint (§1.6) | ✅ Correctly identifies abiogenesis as weakest link. Preserves conditional structure of Parts II–VII. |
-| P1-1 | Competing hypotheses for myths (§11.3) | ✅ Lists four alternative explanations with equal prior weight. Prevents exclusive attribution to extraterrestrial contact. |
+| P1-1 | Competing hypotheses for myths (§10.3) | ✅ Lists four alternative explanations with equal prior weight. Prevents exclusive attribution to extraterrestrial contact. |
 | P1-2 | Venus energy budget table (§6b.4) | ✅ Quantifies buoyancy vs. reactor mass trade-off. Key constraint correctly identified as engineering challenge. |
 | P1-3 | Material integration constraints (§3.3.4) | ✅ Identifies superconductor-HEA lattice incompatibility, KK bandwidth limits, thermodynamic waste heat. Redefines "stealth" as detection-threshold-relative. |
-| P1-4 | Panspermia vs directed migration criteria (§10.3) | ✅ Five-criterion table well-structured. Correctly notes no single criterion is sufficient. |
+| P1-4 | Panspermia vs directed migration criteria (§9.3) | ✅ Five-criterion table well-structured. Correctly notes no single criterion is sufficient. |
 | P1-5 | Fusion fuel cycle constraints (§3.1) | ✅ Tritium breeding, TBR requirements, miniaturization floor all correctly stated. |
 | P1-6 | Observation selection effects (§0.3) | ✅ Correctly applies Bostrom's anthropic bias argument. Properly scoped to Part I only. |
-| P2-1 | Interstellar object observation (§13.7) | ✅ Bidirectional determination criteria correctly designed. |
+| P2-1 | Interstellar object observation (§12.7) | ✅ Bidirectional determination criteria correctly designed. |
 | P2-2 | SETI directed communication AND-condition (§3.5) | ✅ Correctly identifies logical weakness. Offers three possible additional assumptions without presupposing which holds. |
 | P2-3 | Venus parameter sensitivity table (§6b.1) | ✅ Four parameters with correct sensitivity assessments. |
 | P2-4 | Citation fixes | ✅ All three previously flagged issues resolved. Three new references verified. |
@@ -211,17 +218,34 @@ These references link to official institutional sources and do not require DOI v
 | ID | Modification | Assessment |
 |----|-------------|------------|
 | V3-1 | Part VI (Cognitive Deconstruction) relocated to Appendix A | ✅ Correctly reduces risk of evidential contamination. Appendix framing with explicit note ("supplementary context, not core evidential chain") is appropriate. Cross-reference to Part III structural analysis preserved. |
-| V3-2 | Bayesian prior assessment table added to Part IV (10 sub-models) | ✅ Prior plausibility ratings are qualitatively reasonable. "Very Low" correctly assigned to chain-of-assumptions models (directed migration, ancient civilization nodes). "Not assessable" correctly assigned to unfalsifiable meta-framework. Supporting evidence classes are accurately described. |
+| V3-2 | Qualitative plausibility assessment table (titled "Bayesian prior assessment" in v3) added to Part IV (10 sub-models) | ✅ Prior plausibility ratings are qualitatively reasonable. "Very Low" correctly assigned to chain-of-assumptions models (directed migration, ancient civilization nodes). "Not assessable" correctly assigned to unfalsifiable meta-framework. Supporting evidence classes are accurately described. |
 | V3-3 | Venus section rebuilt with balanced 2024–2026 literature | ✅ Four constraining lines of evidence correctly cited: dry interior [59], phosphine re-analysis [60][61], metabolic model challenges [62]. Amino acid stability [63] correctly cited as partial counter-evidence. "Balanced assessment" paragraph correctly downgrades Venus to "bounded, low-prior branch." |
-| V3-4 | Instrument-threshold detection table added (§13.0, 8 methods) | ✅ Resolution figures are accurate: GRACE-FO ~300 km, SHARAD ~15 m vertical, Seabed 2030 27.3% coverage, deep-sea visual <0.001%. Constraint strengths correctly graded. Key implication ("null result is uninformative where instruments lack resolution") is scientifically sound. |
+| V3-4 | Instrument-threshold detection table added (§12.0, 8 methods) | ✅ Resolution figures are accurate: GRACE-FO ~300 km, SHARAD ~15 m vertical, Seabed 2030 27.3% coverage, deep-sea visual <0.001%. Constraint strengths correctly graded. Key implication ("null result is uninformative where instruments lack resolution") is scientifically sound. |
 | V3-5 | Interstellar object section updated with 3I/ATLAS and Rubin Observatory | ✅ 3I/ATLAS correctly identified as third confirmed interstellar object (discovered 2025-07-01). Rubin Observatory first scientific alerts (2026-02-25) correctly cited. Population-level statistical analysis framing is appropriate. |
-| V3-6 | Four skeleton-level reference sets integrated into main text | ✅ Sandberg 2018 [55] correctly placed in §0.3 with appropriate implication for framework necessity. Lingam 2024 [56] correctly placed in §1.6 abiogenesis section. NfoLD framework [57] correctly placed in §0.5 with self-assessment of evidence stage. Sheikh 2025 [58] correctly placed in §13.4 with detectability context for Fermi communication argument. |
+| V3-6 | Four skeleton-level reference sets integrated into main text | ✅ Sandberg 2018 [55] correctly placed in §0.3 with appropriate implication for framework necessity. Lingam 2024 [56] correctly placed in §1.6 abiogenesis section. NfoLD framework [57] correctly placed in §0.5 with self-assessment of evidence stage. Sheikh 2025 [58] correctly placed in §12.4 with detectability context for Fermi communication argument. |
 | V3-7 | Program references downgraded to context-only | ✅ ITER, IBM, SpaceX, Artemis, Long Now correctly reclassified as "contextual indicators of engineering direction, not as evidential support for specific claims." This improves the distinction between peer-reviewed and institutional references. |
 | V3-8 | Ref [5] attribution explicitly clarified | ✅ Preprint status and Quan/Rivilla DOI resolution discrepancy now explicitly noted in both the main text and the reference entry. Consistent with v2 verification finding. |
-| V3-9 | LaTeX title page populated (author: Kris Lai, affiliation: Scallop Labs) | ✅ Resolves placeholder issue flagged in external review. |
-| V3-10 | README structure overviews and reference counts updated | ✅ Part VI → Appendix A transition correctly reflected. Reference count updated from 54 to 66. New structural elements (Bayesian table, instrument-threshold table, 3I/ATLAS) correctly listed. |
+| V3-9 | LaTeX title page populated (author and affiliation) | ✅ Resolves placeholder issue flagged in external review. |
+| V3-10 | README structure overviews and reference counts updated | ✅ Part VI → Appendix A transition correctly reflected. Reference count updated from 54 to 66. New structural elements (plausibility table, instrument-threshold table, 3I/ATLAS) correctly listed. |
 
 **Result: 10/10 v3 modifications pass review.**
+
+### 4c. v4 Revisions (2026-12-14)
+
+These are edits made to prepare the document for public release. They are logged here, not reviewed for scientific soundness.
+
+| ID | Change | Note |
+|----|--------|------|
+| V4-1 | Reading guide ("How to Read This Document") added before §0 | Three layers; states that length is not confidence |
+| V4-2 | Plausibility rating added to 15 section headings | Ratings copied from the plausibility table; none newly assigned |
+| V4-3 | "Bayesian Prior Assessment" table renamed "Qualitative Plausibility Assessment" | The ratings are qualitative labels, not computed probabilities |
+| V4-4 | Section XI marked as author's perspective; §11.1 reworded as a conditional | Practical goals in §11.2 stated as independent of the scenario chain |
+| V4-5 | "Cross-galactic" replaced by "interstellar" throughout | The scale is the Milky Way, not between galaxies |
+| V4-6 | Subsections 10.x–13.x renumbered 9.x–12.x; cross-references updated | The roman-numeral sections had already been renumbered in an earlier revision |
+| V4-7 | Kardashev note corrected; [67] added; ESA URLs for [31] and [33] replaced (the old pages returned 404) | See note in §1 |
+| V4-8 | Part V marked as conditional on Parts III–IV | No change to content |
+| V4-9 | Provenance block added (author, version, DOI, license, AI assistance, audit scope); affiliation changed to Aomi Labs | AI-assistance wording to be confirmed by the author |
+| V4-10 | This report renamed "Reference & Fact Audit" | File name unchanged to keep existing links working |
 
 ---
 
@@ -237,6 +261,7 @@ These references link to official institutional sources and do not require DOI v
 | Citation DOIs (original, full verification) | 37 | 0 | 37 |
 | URL-only references (original) | 17 (institutional) | 0 | 17 |
 | New references v3 [55]–[66] | 12 | 0 | 12 |
+| New reference v4 [67] | 1 | 0 | 1 |
 | Structural modifications (v2) | 14 | 0 | 14 |
 | Structural modifications (v3) | 10 | 0 | 10 |
 
@@ -247,13 +272,14 @@ These references link to official institutional sources and do not require DOI v
 | *D. radiodurans* 5,000 Gy — survival rate is ~37% at that dose | Low | Informational — paper's claim is defensible in context |
 | Venus habitable window depends on climate model assumptions | Low | Informational — paper correctly uses hedging language, includes parameter sensitivity table, and now includes balanced 2024–2026 constraining literature |
 | Toba-bottleneck causal link is debated | Low | Informational — paper correctly notes the controversy |
+| Refs [9] Kardashev 1964 and [20] Freitas 1980 (ADS pages) — HTTP 405 in the 2026-12-14 re-run | Low | The ADS site rejects automated requests; the pages open in a browser. Earlier runs had recorded them as verified |
 | Ref [66] (Rubin Observatory first alerts) — institutional URL rather than journal DOI | Low | Machine-verifiable and acceptable for a current observatory source; replaceable later if a formal paper appears |
 
 ### Conclusion
 
-**The Cosmic Diaspora Hypothesis maintains careful citation discipline and factual accuracy in its verifiable claims.** All astrophysical and physics/engineering data points are accurate within accepted ranges. Biological claims are supported by peer-reviewed literature, with appropriate qualification where evidence is debated. All 66 references are traceable to real publications, institutional sources, or preprints with valid DOIs/URLs. The v3 revision significantly strengthens the framework through: a Bayesian prior assessment table, balanced Venus literature incorporating post-2024 constraints, an instrument-threshold detection table quantifying the informational value of null results, updated interstellar object data (3I/ATLAS), four skeleton-level reference sets (Sandberg 2018, Lingam 2024, NfoLD, Sheikh 2025), and the relocation of the cognitive deconstruction section to an appendix. The framework's falsifiability design, epistemological layering, and conditional derivation structure are internally consistent. It remains, however, a speculative, non-peer-reviewed thought experiment: its conditional sub-models (Parts III–VII) are not yet empirically tested, and its conclusions should be read as structured possibilities rather than established results.
+**The Cosmic Diaspora Hypothesis maintains careful citation discipline and factual accuracy in its verifiable claims.** All astrophysical and physics/engineering data points are accurate within accepted ranges. Biological claims are supported by peer-reviewed literature, with appropriate qualification where evidence is debated. All 67 references are traceable to real publications, institutional sources, or preprints. In the 2026-12-14 re-run, 65 of 67 machine checks passed and 2 URL-only checks returned errors (see Remaining Minor Notes); all 45 DOIs and 2 arXiv entries resolved. The v3 revision significantly strengthens the framework through: a qualitative plausibility assessment table (titled "Bayesian prior assessment" in v3), balanced Venus literature incorporating post-2024 constraints, an instrument-threshold detection table quantifying the informational value of null results, updated interstellar object data (3I/ATLAS), four skeleton-level reference sets (Sandberg 2018, Lingam 2024, NfoLD, Sheikh 2025), and the relocation of the cognitive deconstruction section to an appendix. The framework's falsifiability design, epistemological layering, and conditional derivation structure are internally consistent. It remains, however, a speculative, non-peer-reviewed thought experiment: its conditional sub-models (Parts III–VII) are not yet empirically tested, and its conclusions should be read as structured possibilities rather than established results.
 
 ---
 
 *Verification tools: astropy (Planck18), biopython, CrossRef REST API v1, CDMS database, NASA planetary factsheets*
-*Initial verification: 2026-02-28 | Supplemental verification & citation audit: 2026-03-04 | v3 revision verification: 2026-03-10*
+*Initial verification: 2026-02-28 | Supplemental verification & citation audit: 2026-03-04 | v3 revision verification: 2026-03-10 | v4 revision: 2026-12-14*
