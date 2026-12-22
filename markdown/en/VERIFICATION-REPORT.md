@@ -1,16 +1,16 @@
 # Reference & Fact Audit — Cosmic Diaspora Hypothesis
 
-[Working paper 4.0.1](./hypothesis-en.md) · 2026-12-15 · [正體中文](../zh-TW/VERIFICATION-REPORT-zh-TW.md)
+[Working paper 4.1.0](./hypothesis-en.md) · 2026-12-22 · [正體中文](../zh-TW/VERIFICATION-REPORT-zh-TW.md)
 
 Total references: **196**
 
-This author-run, AI-assisted audit records selected citation corrections, numerical checks and changes to the interpretation of evidence. The working paper has not undergone independent peer review. This audit neither tests the hypotheses nor establishes that every citation supports its associated claim. Zenodo archives the [English PDF of version 4.0.1](https://doi.org/10.5281/zenodo.25203434).
+This author-run, AI-assisted audit records selected citation corrections, numerical checks and changes to the interpretation of evidence. The working paper has not undergone independent peer review. This audit neither tests the hypotheses nor establishes that every citation supports its associated claim. Zenodo archives the [English PDF of version 4.1.0](https://doi.org/10.5281/zenodo.25514215).
 
-## Unreleased revision: related work — 2026-12-22
+## Revision 4.1.0 — 2026-12-22
 
-This draft follows version 4.0.1 and is not part of the PDF archived on Zenodo. It adds references [182]–[196] and a related-work section (§0.6), and restores the paper's three claims to the abstract and one-page summary. The credence ratings and the numerical models are unchanged.
+Version 4.1.0 adds references [182]–[196] and a related-work section (§0.6), and restores the paper's three claims to the abstract and one-page summary. The credence ratings and the numerical models are unchanged.
 
-The draft also states that no order of migration between planets is assumed (§9.2). Mars → Venus → Earth is an example. One-way, return, dispersed and multiple-origin migration are all treated as possible. The existing Very Low rating applies to the example only.
+This version also states that no order of migration between planets is assumed (§9.2). Mars → Venus → Earth is an example. One-way, return, dispersed and multiple-origin migration are all treated as possible. The existing Very Low rating applies to the example only.
 
 - **Transfer of life [182]–[185].** Natural transfer within the solar system and the Galaxy, and earlier proposals for deliberate seeding.
 - **Prior civilizations and artifacts [186], [187], [192]–[194].** Earlier work on technological species, probes and artifact searches in the solar system.
