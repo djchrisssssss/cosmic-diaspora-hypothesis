@@ -1,6 +1,6 @@
 # Cosmic Diaspora Hypothesis · One-page summary
 
-Kris Lai · Aomi Labs · Working paper 4.0.1 · 2026-12-15 · [正體中文](../zh-TW/SUMMARY-zh-TW.md)
+Kris Lai · Aomi Labs · Working paper 4.1.0 · 2026-12-22 · [正體中文](../zh-TW/SUMMARY-zh-TW.md)
 
 **Unless the probability of abiogenesis is extremely low, the diffusion of life through the universe is a statistically likely outcome.** Diffusion here has two layers. Life can appear on many worlds, and it can spread between them. The first depends on the origin rate and the number of suitable planets. The second also depends on transfer and survival.
 

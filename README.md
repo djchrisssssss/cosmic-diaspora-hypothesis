@@ -2,7 +2,7 @@
 
 # Cosmic Diaspora Hypothesis · 宇宙播遷假說
 
-**[Working paper 4.0.1](https://doi.org/10.5281/zenodo.25203434) · 2026-12-15 · Has not undergone peer review**
+**[Working paper 4.1.0](https://doi.org/10.5281/zenodo.25514215) · 2026-12-22 · Has not undergone peer review**
 
 **Kris Lai** · [Aomi Labs](https://aomilabs.com/) · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · contact@aomilabs.com
 
@@ -55,9 +55,9 @@ make pdf
 
 ## Cite this paper
 
-Lai, K. (2026). *Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena* (Version 4.0.1) [Working paper]. Zenodo. [https://doi.org/10.5281/zenodo.25203434](https://doi.org/10.5281/zenodo.25203434)
+Lai, K. (2026). *Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena* (Version 4.1.0) [Working paper]. Zenodo. [https://doi.org/10.5281/zenodo.25514215](https://doi.org/10.5281/zenodo.25514215)
 
-Zenodo archived the English PDF on 2026-12-15. Version 4.0.1 updates only the AI-assistance statement; version 4.0.0 is [10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374). See [CITATION.cff](./CITATION.cff) for citation metadata and [tag `v4.0.1`](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis/tree/v4.0.1) for the source files used to build it. If you cite a different revision of the repository, include its commit ID.
+Zenodo archived the English PDF on 2026-12-22. Version 4.1.0 adds a related-work section with 15 references, restores the three claims to the abstract and states that no order of migration between planets is assumed. Version 4.0.1 is [10.5281/zenodo.25203434](https://doi.org/10.5281/zenodo.25203434) and version 4.0.0 is [10.5281/zenodo.25200374](https://doi.org/10.5281/zenodo.25200374). See [CITATION.cff](./CITATION.cff) for citation metadata and [tag `v4.1.0`](https://github.com/djchrisssssss/cosmic-diaspora-hypothesis/tree/v4.1.0) for the source files used to build it. If you cite a different revision of the repository, include its commit ID.
 
 The [concept DOI](https://doi.org/10.5281/zenodo.18965613) identifies all versions. [Version 1.0.0](https://doi.org/10.5281/zenodo.18965614) was published on 2026-03-12.
 

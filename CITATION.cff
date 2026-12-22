@@ -1,25 +1,25 @@
 cff-version: 1.2.0
 title: "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena"
-message: "Cite the Zenodo DOI for version 4.0.1 of the working paper. For other repository revisions, include the Git commit ID."
+message: "Cite the Zenodo DOI for version 4.1.0 of the working paper. For other repository revisions, include the Git commit ID."
 authors:
   - family-names: "Lai"
     given-names: "Kris"
     email: "contact@aomilabs.com"
     orcid: "https://orcid.org/0009-0000-2223-4826"
     affiliation: "Aomi Labs"
-version: "4.0.1"
-date-released: "2026-12-15"
-doi: "10.5281/zenodo.25203434"
+version: "4.1.0"
+date-released: "2026-12-22"
+doi: "10.5281/zenodo.25514215"
 license: CC-BY-4.0
 # Some citation tools export only the first DOI in this list.
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25203434"
-    description: "Zenodo DOI for version 4.0.1"
+    value: "10.5281/zenodo.25514215"
+    description: "Zenodo DOI for version 4.1.0"
   - type: doi
     value: "10.5281/zenodo.18965613"
     description: "Zenodo concept DOI for the archived series only"
-url: "https://zenodo.org/records/25203434"
+url: "https://zenodo.org/records/25514215"
 repository-code: "https://github.com/djchrisssssss/cosmic-diaspora-hypothesis"
 keywords:
   - astrobiology
@@ -33,7 +33,7 @@ keywords:
   - 泛種論
   - 技術標記
 abstract: >-
-  This working paper compares independent origins of life, natural transfer and deliberate deployment. It examines competing routes between Mars, Venus and Earth and shows how detection efficiency affects inference. An illustrative multi-site recovery model compares supply networks with identical individual and pairwise failure probabilities but different risks of service loss at all sites. The qualitative ratings express author judgments. The paper reports no detection of extraterrestrial technology or migration.
+  This working paper compares independent origins of life, natural transfer and deliberate deployment. It assumes no order of migration between Mars, Venus and Earth, compares competing routes and shows how detection efficiency affects inference. An illustrative multi-site recovery model compares supply networks with identical individual and pairwise failure probabilities but different risks of service loss at all sites. The qualitative ratings express author judgments. The paper reports no detection of extraterrestrial technology or migration.
 preferred-citation:
   type: report
   title: "Cosmic Diaspora Hypothesis: A Structural Analysis Framework on Cosmic Life Diffusion, Civilization Evolution, and Extraterrestrial Phenomena"
@@ -45,8 +45,8 @@ preferred-citation:
   institution:
     name: "Aomi Labs"
   year: 2026
-  version: "4.0.1"
-  date-published: "2026-12-15"
-  doi: "10.5281/zenodo.25203434"
-  url: "https://zenodo.org/records/25203434"
+  version: "4.1.0"
+  date-published: "2026-12-22"
+  doi: "10.5281/zenodo.25514215"
+  url: "https://zenodo.org/records/25514215"
   notes: "Working paper archived on Zenodo."
