@@ -6,7 +6,7 @@
 
 **Kris Lai** · [Aomi Labs](https://aomilabs.com/) · [ORCID 0009-0000-2223-4826](https://orcid.org/0009-0000-2223-4826) · contact@aomilabs.com
 
-If two planets hosted life, what could distinguish independent origins, natural transfer and deliberate deployment? The paper compares a direct route from Mars to Earth with a speculative relay through Venus. It also asks what an unsuccessful search can tell us when detection is difficult. It reports no discovery of extraterrestrial technology or migration.
+If two planets hosted life, what could distinguish independent origins, natural transfer and deliberate deployment? The paper assumes no order of migration between planets and allows for return journeys and dispersal. As an example, it compares a direct route from Mars to Earth with a speculative relay through Venus. It also asks what an unsuccessful search can tell us when detection is difficult. It reports no discovery of extraterrestrial technology or migration.
 
 **[Start with the one-page summary](./markdown/en/SUMMARY.md)** · [Read the paper](./markdown/en/hypothesis-en.md) · [Inspect the audit](./markdown/en/VERIFICATION-REPORT.md)
 

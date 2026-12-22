@@ -10,9 +10,11 @@ The paper makes two further claims. "Alien" phenomena can be read as the collect
 
 Finding life on two planets would leave at least three possibilities open. Life could have arisen twice, traveled naturally in material exchanged between worlds, or arrived through deliberate deployment. Evidence of a shared origin could narrow the choice, but would still leave the mechanism and direction in doubt.
 
+No order of migration between planets is assumed. Any of them could be a starting point, and migration could go back and forth or disperse to several places. What follows is one example.
+
 Consider a departure from Mars about 3.5 billion years ago. Earth was already a possible destination. A surface stop on Venus would require a temperate environment at that time. Some climate simulations allow it under favorable assumptions. Other studies suggest Venus may never have had a surface ocean. That would rule out the proposed ocean-dependent stop while leaving a direct journey possible. Overlapping dates alone cannot identify a route.
 
-The author assigns **high** confidence to locally habitable environments on ancient Mars, **low to moderate** confidence to a past Martian biosphere and **very low** confidence to an ancient Martian civilization or the proposed relay. These are qualitative judgments. No extraterrestrial technology or migration has been established.
+The author assigns **high** confidence to locally habitable environments on ancient Mars, **low to moderate** confidence to a past Martian biosphere and **very low** confidence to an ancient Martian civilization or the relay in this example. These are qualitative judgments. No extraterrestrial technology or migration has been established.
 
 ## What can we test?
 

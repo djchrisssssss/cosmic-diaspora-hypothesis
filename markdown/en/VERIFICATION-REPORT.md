@@ -10,6 +10,8 @@ This author-run, AI-assisted audit records selected citation corrections, numeri
 
 This draft follows version 4.0.1 and is not part of the PDF archived on Zenodo. It adds references [182]–[196] and a related-work section (§0.6), and restores the paper's three claims to the abstract and one-page summary. The credence ratings and the numerical models are unchanged.
 
+The draft also states that no order of migration between planets is assumed (§9.2). Mars → Venus → Earth is an example. One-way, return, dispersed and multiple-origin migration are all treated as possible. The existing Very Low rating applies to the example only.
+
 - **Transfer of life [182]–[185].** Natural transfer within the solar system and the Galaxy, and earlier proposals for deliberate seeding.
 - **Prior civilizations and artifacts [186], [187], [192]–[194].** Earlier work on technological species, probes and artifact searches in the solar system.
 - **Fermi Paradox [188]–[191].** The Hart and Tipler arguments are cited together with published replies.
