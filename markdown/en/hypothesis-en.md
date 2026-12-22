@@ -159,7 +159,7 @@ Panspermia does not violate known physical laws, but its efficiency depends stro
 
 - Within a planetary system, exchange of impact ejecta is frequent among the terrestrial planets, while delivery to outer-planet moons is possible but rare [42]. An estimate that includes survival finds viable transfer from Mars to Earth highly probable if Mars ever hosted microbes. Transfer from Earth to Mars is also possible but much less frequent [182].
 - Between stellar systems in today's Galactic field, transfer is overwhelmingly unlikely because stellar densities are low and relative velocities high [83]; exchange becomes plausible mainly within a star's birth cluster during its first ~10⁸ years [84][81].
-- On these estimates, interstellar life diffusion is concentrated in early cluster environments rather than accumulating steadily over 10¹⁰ years. A model that counts captures across the whole Galaxy, including fast ejecta, is more optimistic: if organisms survive long enough, biological material could be exchanged throughout the Milky Way [183]. The difference comes mainly from the assumed survival times and speeds.
+- On these estimates, interstellar life diffusion is concentrated in early cluster environments rather than accumulating steadily over 10¹⁰ years. A model that counts captures across the whole Galaxy, including fast ejecta, is more optimistic: if organisms survive long enough, biological material could be exchanged throughout the Milky Way [183]. That model counts captured objects, which is an upper bound on successful transfer, and the result depends on the assumed survival time and object speed.
 
 ### 1.6 The Unresolved Constraint of Abiogenesis Probability (Abiogenesis Constraint)
 
@@ -825,8 +825,8 @@ If Venus civilization possessed interplanetary travel capabilities, Earth is the
 Potential interweaving of Venus and Mars migration theories:
 
 - If both Mars and Venus produced civilizations at different epochs, Earth may serve as a common receiving node for two independent migration paths.
-- The direction could also be reversed, and migration could go back and forth or disperse among the three planets (Section 9.2).
 - This further strengthens the Appendix A derivation of "multi-source model ensembles" — "alien" phenomena on Earth may contain remnants of different planetary origins.
+- The direction could also be reversed, and migration could go back and forth or disperse among the three planets (Section 9.2).
 
 ### 6b.6 Falsifiability & Observational Constraints
 
