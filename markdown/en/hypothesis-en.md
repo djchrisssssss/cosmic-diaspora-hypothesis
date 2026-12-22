@@ -6,7 +6,7 @@
 
 ## Abstract
 
-This paper distinguishes three hypotheses about life on different worlds: independent origins, natural transfer and deliberate deployment by a technological civilization. The number of opportunities for life to arise constrains none of the transfer rates by itself. We compare a direct Mars-to-Earth route with a hypothetical relay through Venus. The relay requires an early temperate Venus in one class of climate models. Even under that assumption, overlapping habitable intervals leave the route undetermined. We also separate the origin, location and physical form of a proposed source from errors in observing it. For each search, the relevant question is which predicted signatures a survey could recover. We examine how detection efficiency changes the interpretation of a null result. We also model recovery of a critical service after resupply stops. Two hypothetical three-site networks with the same individual and pairwise failure probabilities have different risks of missing the target everywhere (4.0234% and 0.7275%). This difference depends on which inputs the sites share. This working paper reports no detection of extraterrestrial technology or past migration.
+This paper advances three claims. First, unless the probability of abiogenesis is extremely low, the diffusion of life through the universe is a statistically likely outcome. Diffusion here has two layers: life appearing on many worlds and life spreading between them. The first depends on the origin rate and the number of suitable planets. The second also depends on transfer and survival. Second, "alien" phenomena can be read as the collective projection of several kinds of source. Third, if advanced civilizations exist, their choice of sites, concealment and energy needs would leave derivable physical and engineering signatures. The paper distinguishes three hypotheses about life on different worlds: independent origins, natural transfer and deliberate deployment by a technological civilization. The number of opportunities for life to arise constrains none of the transfer rates by itself. No order of migration between planets is assumed: any of them could be a starting point, and migration could go back and forth or disperse to several places. As a worked example, we compare a direct Mars-to-Earth route with a hypothetical relay through Venus. The relay requires an early temperate Venus in one class of climate models. Even under that assumption, overlapping habitable intervals leave the route undetermined. We also separate the origin, location and physical form of a proposed source from errors in observing it. For each search, the relevant question is which predicted signatures a survey could recover. We examine how detection efficiency changes the interpretation of a null result. We also model recovery of a critical service after resupply stops. Two hypothetical three-site networks with the same individual and pairwise failure probabilities have different risks of missing the target everywhere (4.0234% and 0.7275%). This difference depends on which inputs the sites share. This working paper reports no detection of extraterrestrial technology or past migration.
 
 ## How to read this document
 
@@ -82,6 +82,16 @@ This hypothesis does not claim "aliens exist" — it provides an analytical tool
 
 The observation pathways in Part VII apply only to falsifiable sub-models. If all falsifiable sub-models are excluded by empirical evidence, the distributed non-material civilization hypothesis may still exist as a logical possibility, but its scientific status will be equivalent to a non-falsifiable metaphysical proposition.
 
+### 0.6 Related Work & Position of This Paper
+
+**Life between worlds.** Mileikowsky et al. (2000) [182] concluded that if Mars ever hosted microbes, viable transfer to Earth is highly probable as well as possible. Adams & Spergel (2005) [84] studied exchange within birth clusters. Ginsburg et al. (2018) [183] extended the question to the whole Galaxy, where the answer depends on survival time and object speed. Civilizations might also seed life on purpose. Shklovskii & Sagan (1966) [184] noted that an advanced civilization could do so to back up the genetic heritage of its home planet, and Crick & Orgel (1973) [185] proposed directed panspermia. This paper then asks what evidence could separate independent origins, natural transfer and deliberate deployment (Section 9.3).
+
+**Prior civilizations in the solar system.** Wright (2018) [186] considered whether an earlier technological species could have arisen on ancient Earth, a pre-greenhouse Venus or a wet Mars, and where its traces might survive. Haqq-Misra & Kopparapu (2012) [187] pointed out that searches of the solar system remain incomplete and that small uncrewed probes would probably have gone unnoticed. This paper then asks what different evidence would be left by different orders of migration, return journeys and dispersal if one or more of these planets once hosted a civilization (Sections 9.2 and 9.3), and whether current instruments could detect the thermal, gravitational and electromagnetic signatures of a base (Section 12.0).
+
+**Alien phenomena and the Fermi Paradox.** Hart (1975) [188] argued from the absence of extraterrestrials on Earth that the Galaxy has no other advanced civilizations. Tipler (1980) [189] strengthened the argument with self-replicating probes. Sagan & Newman (1983) [190] replied that expansion would take far longer and that missing evidence does not prove absence. Models by Carroll-Nellenback et al. (2019) [191] show that Earth's present circumstances can be consistent with a Galaxy settled elsewhere. Bracewell (1960) [192] imagined a probe already waiting in the solar system to make contact, and Ball (1973) [48] imagined observers who choose not to interfere. This paper then asks how to record origin, location, physical form and measurement error separately when one set of reports may mix several sources (Part III).
+
+**Scope of this paper.** Most of these ideas have precedents. This paper brings them into one framework, states the engineering constraints, observable signatures and weakening results for each, and adds a recovery model for multiple sites (Section 11.3). For the example of a relay from Mars through Venus to Earth, we found no precedent in the literature consulted. Other orders and return journeys were not searched one by one. The search was not a systematic review.
+
 ---
 
 # Part I — Foundations of Cosmic Life Diffusion
@@ -147,9 +157,9 @@ The physical mechanisms of **lithopanspermia** (rock-borne panspermia) [42]:
 
 Panspermia does not violate known physical laws, but its efficiency depends strongly on scale:
 
-- Within a planetary system, exchange of impact ejecta is frequent among the terrestrial planets, while delivery to outer-planet moons is possible but rare [42].
+- Within a planetary system, exchange of impact ejecta is frequent among the terrestrial planets, while delivery to outer-planet moons is possible but rare [42]. An estimate that includes survival finds viable transfer from Mars to Earth highly probable if Mars ever hosted microbes. Transfer from Earth to Mars is also possible but much less frequent [182].
 - Between stellar systems in today's Galactic field, transfer is overwhelmingly unlikely because stellar densities are low and relative velocities high [83]; exchange becomes plausible mainly within a star's birth cluster during its first ~10⁸ years [84][81].
-- Interstellar life diffusion, if it occurs at all, is therefore expected to be concentrated in early cluster environments rather than to accumulate steadily over 10¹⁰ years.
+- On these estimates, interstellar life diffusion is concentrated in early cluster environments rather than accumulating steadily over 10¹⁰ years. A model that counts captures across the whole Galaxy, including fast ejecta, is more optimistic: if organisms survive long enough, biological material could be exchanged throughout the Milky Way [183]. The difference comes mainly from the assumed survival times and speeds.
 
 ### 1.6 The Unresolved Constraint of Abiogenesis Probability (Abiogenesis Constraint)
 
@@ -164,7 +174,7 @@ Specifically:
 - Earth is the only known data point for the origin of life (N=1), so statistical inferences about the abiogenesis probability are weak and dominated by the choice of prior. Spiegel & Turner (2012) [85] showed that life's early emergence on Earth is consistent with an arbitrarily low intrinsic abiogenesis rate under plausible uninformative priors; Kipping (2020) [86], applying an objective-Bayesian treatment to the same chronology, finds only modest odds (>3:1) favouring rapid abiogenesis. Lingam et al. (2024) [56] show that the inferred probability per conducive site scales roughly inversely with the assumed number of such sites on early Earth (explored from ~10 to ~10³¹), itself unknown. Published priors on *f*<sub>l</sub> (the fraction of suitable planets on which life arises, distinct from the per-site probability) accordingly span from ~1 down to many tens of orders of magnitude below 1 — Sandberg et al. [55] adopt a log-normal prior on the abiogenesis rate with a standard deviation of 50 orders of magnitude.
 - Panspermia (Section 1.5) does not resolve this problem; it merely relocates the site of abiogenesis to another celestial body.
 
-**What follows from the origin rate?** If the probability per planet is much smaller than $1/N$, the expected number of independent origins among $N$ other comparable planets is small. In the opposite limit, many planets could develop life locally even with zero exchange between them. Estimating how often a new world becomes inhabited through transfer requires a separate model of transport and establishment.
+**What follows from the origin rate?** If the probability per planet is much smaller than $1/N$, the expected number of independent origins among $N$ other comparable planets is small. In the opposite limit, many planets could develop life locally even with zero exchange between them. Estimating how often a new world becomes inhabited through transfer requires a separate model of transport and establishment. The diffusion claimed in this paper therefore holds in two layers. For life to be widespread, the origin rate must be high enough that $Np \gg 1$. For life to spread between worlds, transfer and survival must also be frequent enough, and theoretical support is currently strongest within the solar system (Section 1.5).
 
 A local opportunity, a planet and a planetary system are different sampling units. Comparing rates requires specifying both the unit and the time interval.
 
@@ -422,7 +432,7 @@ Combining superconductor, quantum-secured communication, and brain-computer inte
 | Information (classical) | Metamaterial waveguide directed transmission | Very low (non-broadcast) | Metamaterial research |
 | Information (quantum-secured) | Quantum key distribution + highly directional photon channels | Very low (narrow-beam directional). Key secrecy is guaranteed in principle, but device side channels have been exploited in practice [118] | Quantum no-cloning theorem |
 
-**Key derivation**: It must be noted that the no-communication theorem [19] of quantum mechanics rigorously proves that quantum entanglement alone cannot transmit information — entanglement measurement outcomes appear completely random from the receiver's perspective, requiring a classical channel to complete information transfer. However, if an advanced civilization employs highly directional photon quantum channels (narrow beam, low power, non-broadcast), such communications would be practically difficult for third parties to detect (because of directionality) and, if secured by quantum key distribution, to decode — **this provides a communication technology explanation for the Fermi Paradox**: it is not that no civilizations are communicating, but that their communication modality possesses extreme directionality and encryption, making it practically difficult for humanity's SETI program to intercept. Note that repeaterless QKD over interstellar distances is effectively impossible. The secret-key rate is bounded by ≈1.44η bits per mode [119], and with 10 m apertures at 1 μm over 10 light-years η ≈ 10⁻¹⁸. Interstellar secrecy would therefore have to rely on classical cryptography or quantum repeaters.
+**Key derivation**: It must be noted that the no-communication theorem [19] of quantum mechanics rigorously proves that quantum entanglement alone cannot transmit information — entanglement measurement outcomes appear completely random from the receiver's perspective, requiring a classical channel to complete information transfer. However, if an advanced civilization employs highly directional photon quantum channels (narrow beam, low power, non-broadcast), such communications would be practically difficult for third parties to detect (because of directionality) and, if secured by quantum key distribution, to decode — **this provides a communication technology explanation for the Fermi Paradox** (for the classic argument see Hart [188]): it is not that no civilizations are communicating, but that their communication modality possesses extreme directionality and encryption, making it practically difficult for humanity's SETI program to intercept. Note that repeaterless QKD over interstellar distances is effectively impossible. The secret-key rate is bounded by ≈1.44η bits per mode [119], and with 10 m apertures at 1 μm over 10 light-years η ≈ 10⁻¹⁸. Interstellar secrecy would therefore have to rely on classical cryptography or quantum repeaters.
 
 **Limitations of this explanation:** The directed communication hypothesis requires that all civilizations in the universe that have achieved communication capability choose directional rather than broadcast communication — this is an AND condition. Only one civilization need choose to broadcast (whether for exploration, display, or carelessness) for SETI programs to theoretically be able to detect it. Therefore, the directed communication hypothesis as a complete explanation for the Fermi Paradox requires at least one additional assumption: (a) some form of interstellar convention or normative pressure drives all civilizations toward concealment; (b) civilizations that choose to broadcast face higher survival risks ("Dark Forest" game-theoretic pressure); or (c) the number of civilizations is extremely small, making the AND condition easier to satisfy. This framework does not presuppose which of the above holds, but merely notes that the directed communication hypothesis as a standalone explanation is incomplete.
 
@@ -503,7 +513,7 @@ Assuming a civilization has established outposts within the solar system. Potent
 
 - **Lunar lava tubes** — Natural cave structures, closest to Earth.
 - **Martian subsurface** — Confirmed presence of water ice and suspected lava tube entrances.
-- **Asteroid belt** — Vast in number, dispersed, and difficult to survey individually.
+- **Asteroid belt** — Vast in number, dispersed, and difficult to survey individually. Searches of the solar system remain incomplete, and small uncrewed probes would probably have gone unnoticed [187].
 - **Outer planet moons** (Europa, Titan) — Resources such as water ice or liquid hydrocarbons available.
 
 However, these locations share a common characteristic: **environmental conditions are extremely unsuitable for large-scale permanent civilization habitation** — no or extremely thin atmospheres, extreme temperatures, high radiation, and lack of stable ecosystems.
@@ -540,14 +550,14 @@ It is worth noting that all the above sources represent **directed migration** p
 
 #### Possible Locations & Corresponding Levels
 
-- **Lunar lava tubes** — L0–L2. Closest to Earth, ideal for real-time observation of terrestrial activity. Natural caves provide shielding from radiation and micrometeorites.
+- **Lunar lava tubes** — L0–L2. Closest to Earth, ideal for real-time observation of terrestrial activity. Natural caves provide shielding from radiation and micrometeorites. Davies & Wagner [193] suggested looking for artifacts in lava tubes for the same reason and noted that objects left there could endure.
 - **Martian subsurface** — L1–L3. May represent remnant facilities of ancient Martian civilization, or relay stations established by external civilizations utilizing existing subsurface structures.
 - **Asteroid belt** — L0–L1. Ideal deployment zone for distributed sensor networks; facilities within a single asteroid are virtually undetectable.
 - **Outer planet moons (Europa, Titan)** — L0–L1 at the surface (Europa's surface radiation and Titan's ~94 K make crewed presence implausible); higher levels only in sub-ice settings, where resources such as water ice or liquid hydrocarbons could support long-term automated operation.
 
 ### 4.5 Ancient Martian Civilization Remnant Model · Credence: Very Low
 
-Assuming Mars produced a civilization during its early habitable window, which was subsequently destroyed or migrated due to environmental catastrophe. See Part IV, Chapter VI for details.
+Assuming Mars produced a civilization during its early habitable window, which was subsequently destroyed or migrated due to environmental catastrophe. Wright [186] considered Mars perhaps the most likely host of a prior technological species after Earth. This paper then asks what sequence of evidence a migration would leave. See Part IV, Chapter VI for details.
 
 ### 4.5b Ancient Venus Civilization Remnant Model · Credence: Very Low
 
@@ -557,9 +567,11 @@ Key difference from the Mars model: Venus's runaway greenhouse effect left a sur
 
 See Part IV, Chapter VI-b for details.
 
+Wright [186] also listed a pre-greenhouse Venus as a possible home world and noted that the greenhouse and resurfacing may have erased surface evidence.
+
 ### 4.6 Ancient Earth Civilization Underground Continuation Model · Credence: Very Low
 
-Assuming an advanced civilization existed on Earth before human civilization and transitioned underground following climate catastrophe or asteroid impact. See Part IV, Chapter VII for details.
+Assuming an advanced civilization existed on Earth before human civilization and transitioned underground following climate catastrophe or asteroid impact. Wright [186] also discussed a prior technological species on ancient Earth, without assuming that it survives today. See Part IV, Chapter VII for details.
 
 ### 4.7 Non-Biological Intelligence Probe Model · Credence: Low
 
@@ -567,7 +579,7 @@ Assuming observed phenomena are not direct actions of biological civilizations, 
 
 - **Self-replicating probes (Von Neumann Probes)** [20] — Automated interstellar exploration systems.
 - **AI-driven observation networks** — Long-term monitoring systems without biological operators.
-- **Dormant sentinel systems** — Pre-positioned devices that activate under specific trigger conditions.
+- **Dormant sentinel systems** — Pre-positioned devices that activate under specific trigger conditions. Bracewell [192] had already imagined probes waiting in nearby planetary systems in 1960. His would try to make contact, whereas those considered here may stay dormant.
 
 Key characteristic of this model: No assumption of continuous biological entity presence is required.
 
@@ -591,10 +603,10 @@ Before detailing each existence model, the following table records the author's 
 | Ancient Venus civilization (§6b) | **Very Low** (bounded above by the Venus-habitability row) | None direct; conditional on a habitable era [21][22], itself disfavored [59][126][127] | Evidence that Venus never condensed oceans (e.g., DAVINCI atmospheric noble-gas measurements; tessera composition mapping) | High — inferential gap from habitability to technosphere |
 | Ancient Earth underground civilization (§7) | **Very Low** | None; Silurian-hypothesis methodology [26] defines tests (δ¹³C, nitrogen, synthetic compounds, transuranics) whose authors "strongly doubt" a prior industrial civilization | (i) extinct phase: targeted geochemical tests in post-Devonian sediments [26]; (ii) continuing phase: present-day heat-flow, seismic and geochemical anomaly surveys | Moderate — natural hyperthermals mimic industrial δ¹³C signals [26] (false-negative risk high for the extinct phase owing to record loss) |
 | Non-biological intelligence probes (§4.7) | **Low** | Physical feasibility of self-replicating probes [20] | Interstellar object spectral/compositional analysis (macroscopic probes only; micro-probes are not testable with current instruments, §5.3) | Moderate — natural object misidentification |
-| Directed migration (Mars → Venus → Earth, §9–10) | **Very Low** | No direct evidence. Requires both a source and a viable intermediate environment. | Compare the chronology and inherited features of independently dated traces against a direct route. | High — timing alone allows multiple routes. |
+| Directed migration (example: Mars → Venus → Earth, §9–10) | **Very Low** | No direct evidence. Requires both a source and a viable intermediate environment. | Compare the chronology and inherited features of independently dated traces against a direct route. | High — timing alone allows multiple routes. |
 | Distributed non-material civilization (§3.6; see §0.5) | **Not assessable** | None; unfalsifiable by design | No empirical pathway exists | N/A — outside scope of falsifiable science |
 
-**Reading the ratings.** The labels are ordinal. Multiplying them cannot yield a posterior probability. Let $R$ denote the proposed relay, $M$ the existence of a source civilization on Mars and $V$ a viable intermediate habitat on Venus. Since $R$ requires both, $P(R) \leq P(M \cap V) \leq \min(P(M),P(V))$. This bound allows equality and assumes no independence. A direct route from Mars to Earth does not require $V$.
+**Reading the ratings.** The labels are ordinal. Multiplying them cannot yield a posterior probability. Let $R$ denote the proposed relay, $M$ the existence of a source civilization on Mars and $V$ a viable intermediate habitat on Venus. Since $R$ requires both, $P(R) \leq P(M \cap V) \leq \min(P(M),P(V))$. This bound allows equality and assumes no independence. A direct route from Mars to Earth does not require $V$. The rating and the bound apply to this example only. Other orders, return journeys and dispersal are not rated separately (Section 9.2).
 
 ## V. Extra-Solar System Observer Model · Credence: Low
 
@@ -612,7 +624,7 @@ Such civilizations may already know that life exists on Earth but have not yet i
 
 If a civilization decides to conduct close-range observation, it may establish observation stations at the following locations:
 
-- **Lagrange points** (L4, L5) — Stable orbits with low long-term maintenance costs.
+- **Lagrange points** (L4, L5) — Stable orbits with low long-term maintenance costs. Freitas & Valdes [194] searched near the Earth–Moon libration points and found no discrete objects down to about 14th magnitude.
 - **High orbits** — Stable orbits far from Earth's detection range.
 - **Asteroid camouflage** — Disguising observation stations as natural asteroids.
 
@@ -620,9 +632,10 @@ If a civilization decides to conduct close-range observation, it may establish o
 
 **Von Neumann Probe** [20] model:
 
-- Self-replicating micro-probes can diffuse exponentially across an entire galaxy.
+- Self-replicating probes can diffuse exponentially across an entire galaxy. The machine Freitas designed is large, about 10⁷ tonnes when fuelled [20]. Miniaturization is an additional assumption of this paper.
 - Assuming cruise speeds of 0.01–0.1c, ~10-light-year hops and ~1,000-year replication cycles, covering the Milky Way requires roughly 10⁷ years (~0.5–2 × 10⁷ yr, depending on the starting point).
-- This is virtually instantaneous on cosmic timescales.
+- Under these assumptions the spread is virtually instantaneous on cosmic timescales. Earlier estimates vary widely, from about 4 to 300 million years in Tipler [189] to about one billion years in Sagan & Newman [190].
+- Tipler inferred that no other intelligent beings exist [189]. More recent models show that Earth's present circumstances can arise even in a Galaxy settled elsewhere [191]. Not having seen a probe is therefore insufficient to show that none exist.
 
 If such probes have already reached the solar system, their size may be too small to be detected by current technology — in which case the micro-probe variant is not testable with current instruments (cf. the probe row of the credence table in Part IV, whose falsifier applies only to macroscopic probes).
 
@@ -696,6 +709,8 @@ If Martian civilization possessed interplanetary travel capabilities, Earth is t
 - Advanced civilization propulsion technology could drastically reduce this travel time.
 
 The migration time window may have been approximately 3–3.5 billion years ago, when Earth already had primitive life but had not yet produced complex organisms. This would require Martian intelligence to have arisen within ~0.5–1 billion years of habitability onset — far faster than on Earth (see 6.2) — and the arriving migrants would have found an anoxic Archean Earth without free atmospheric oxygen.
+
+This derivation covers only the direction from Mars to Earth. Migration could also run from Earth to Mars, pass through other bodies or go back and forth (Section 9.2).
 
 ---
 
@@ -777,14 +792,14 @@ This environmental band represents the only **non-solid-surface civilization sur
 
 If a civilization possesses:
 
-- **Buoyant structure engineering** — Exploiting the density difference between Venus's atmospheric composition (primarily CO₂) and breathable gases (N₂/O₂); a nitrogen-oxygen gas mixture is naturally buoyant in Venus's atmosphere. If hydrogen (H₂) or helium (He) is used as the lifting gas instead, buoyancy per unit volume increases by approximately 2.7× (helium) to 2.9× (hydrogen) relative to breathable N₂/O₂ (computed from Venus's mean molecular weight of 43.45 [47]), but hydrogen introduces explosion risk (in oxygen-containing gas mixtures), while helium faces resource acquisition constraints. Practical designs must trade off between buoyancy gain and safety.
+- **Buoyant structure engineering** — Exploiting the density difference between Venus's atmospheric composition (primarily CO₂) and breathable gases (N₂/O₂); a nitrogen-oxygen gas mixture is naturally buoyant in Venus's atmosphere [195]. If hydrogen (H₂) or helium (He) is used as the lifting gas instead, buoyancy per unit volume increases by approximately 2.7× (helium) to 2.9× (hydrogen) relative to breathable N₂/O₂ (computed from Venus's mean molecular weight of 43.45 [47]), but hydrogen introduces explosion risk (in oxygen-containing gas mixtures), while helium faces resource acquisition constraints. Practical designs must trade off between buoyancy gain and safety.
 - **Sulfuric acid-resistant materials** — Venus's cloud layer contains concentrated sulfuric acid droplets, requiring highly corrosion-resistant hull materials.
 - **Closed-loop ecological systems** — Maintaining complete life support cycles within buoyant structures.
 - **Atmospheric chemical energy harvesting** — Utilizing chemical gradients in Venus's atmosphere as an energy source.
 
 Then permanent atmospheric habitation does not violate known physical laws.
 
-The unique derivation value of this model: it provides a civilization survival form that neither the Mars nor Earth hypotheses can cover — a **floating civilization**. In this form, a civilization leaves no solid surface remnants whatsoever, rendering it completely invisible in the archaeological sense.
+The unique derivation value of this model: it provides a civilization survival form that neither the Mars nor Earth hypotheses can cover — a **floating civilization**. In this form, a civilization leaves no solid surface remnants whatsoever, rendering it completely invisible in the archaeological sense. Landis [195] had already proposed floating human habitats in the atmosphere of Venus. This paper extends the idea to the survival of an ancient civilization.
 
 **Open Questions on Energy Feasibility:**
 
@@ -810,6 +825,7 @@ If Venus civilization possessed interplanetary travel capabilities, Earth is the
 Potential interweaving of Venus and Mars migration theories:
 
 - If both Mars and Venus produced civilizations at different epochs, Earth may serve as a common receiving node for two independent migration paths.
+- The direction could also be reversed, and migration could go back and forth or disperse among the three planets (Section 9.2).
 - This further strengthens the Appendix A derivation of "multi-source model ensembles" — "alien" phenomena on Earth may contain remnants of different planetary origins.
 
 ### 6b.6 Falsifiability & Observational Constraints
@@ -841,7 +857,7 @@ Key question: **If an industrial civilization existed and perished 50 million ye
 - Large-scale nuclear activity could leave isotope ratio anomalies.
 - Abrupt carbon-isotope excursions such as the PETM [41] share qualitative features with an industrial signal, but the known events coincide with large-scale volcanism, and present-day carbon release is about an order of magnitude faster than the PETM's [139]; they are therefore not sufficient evidence of industrial activity [26].
 
-This question is known as the **"Silurian Hypothesis"**, posed as a formal test in 2018 by NASA climate scientist Gavin Schmidt and astrophysicist Adam Frank, who themselves "strongly doubt" that any earlier industrial civilization existed [26]. They note that the oldest extant large-scale land surface is only ~1.8 million years old and that, because ocean crust is recycled, ocean-sediment evidence survives only for periods after the Jurassic (~170 million years ago) [26].
+This question is known as the **"Silurian Hypothesis"**, posed as a formal test in 2018 by NASA climate scientist Gavin Schmidt and astrophysicist Adam Frank, who themselves "strongly doubt" that any earlier industrial civilization existed [26]. They note that the oldest extant large-scale land surface is only ~1.8 million years old and that, because ocean crust is recycled, ocean-sediment evidence survives only for periods after the Jurassic (~170 million years ago) [26]. Wright [186] extended this kind of question to Venus, Mars and other bodies.
 
 Furthermore, Panspermia (see Section 1.5) provides a third possible framework for the origin of terrestrial life: life on Earth may not have arisen entirely from independent local chemistry, but may incorporate biological components delivered from Mars, Venus, or other bodies via natural meteoritic transfer. If this pathway holds, there exists a deeper biochemical connection between the Martian (VI) and Venus (VI-b) civilization hypotheses discussed in preceding chapters and Earth's own biological history — life on different planets may share a common ancient ancestor encoded in the same genetic language.
 
@@ -989,7 +1005,16 @@ The intervals below are scenarios for surface conditions. Local liquid water, lo
 | Venus | ~4.2–0.7 billion years ago (optimistic GCM scenarios only [21][22]; disfavored by [59][126][127]) | Possibly ~2B+ years in optimistic GCM scenarios; possibly none [59][126][127] | Large-igneous-province CO₂ outgassing overwhelming carbonate–silicate sequestration → water-vapor (moist/runaway) greenhouse and water loss [22] |
 | Earth | ≥4.0B years ago (liquid water possibly by ~4.4B years ago [146]) to present | ≥4B years (ongoing) | Future solar luminosity increase will terminate habitability |
 
-**Competing routes.** At the proposed departure time about 3.5 billion years ago, Earth was already a possible destination. The relay requires the optimistic Venus climate scenario. If Venus never had the required surface environment, that rules out this surface relay while leaving direct transfer to Earth open. Overlapping windows alone cannot establish a direction of travel.
+**No order of migration is assumed.** The sequence Mars, Venus, Earth is only an example used here to show how a route could be tested. If civilizations ever migrated within the solar system, the starting point could have been Mars, Venus or Earth, and migrants could also have come from outside the solar system. Possible forms include:
+
+- **One-way migration** — from any body directly to another, or through a third, in any order.
+- **Return migration** — going back to the place of origin, or travelling repeatedly between two places.
+- **Dispersal** — groups from one civilization leave for several bodies and develop separately. They may later regain contact or lose it for good.
+- **Multiple origins** — civilizations arise on different bodies and migrate between them or meet on a third.
+
+These forms can coexist or alternate over time. All of them are treated here as open possibilities, which does not mean that they are equally probable. When each body was habitable, when a source civilization arose and what dated evidence shows all limit which orders could have occurred.
+
+**Example: competing routes.** Suppose migration began on Mars. At the proposed departure time about 3.5 billion years ago, Earth was already a possible destination. The relay requires the optimistic Venus climate scenario. If Venus never had the required surface environment, that rules out this surface relay while leaving direct transfer to Earth open. Overlapping windows alone cannot establish a direction of travel. Other starting points and orders need to be tested against their own time windows.
 
 The durations illustrate one possible sequence. A more dispersed network can still depend on a single input. The last column identifies what to test at each stage.
 
@@ -1012,10 +1037,10 @@ Consider two mechanisms of transfer alongside a third possibility, independent l
 - Microorganisms could migrate between planets inside impact ejecta (lithopanspermia).
 - Requires no technology and no intent.
 - Depends on the statistical probability of impact events.
-- Within a planetary system, exchange of ejecta is well established (Martian meteorites reach Earth) and microbial survival during transfer is plausible but undemonstrated [42]; between stellar systems, viable transfer is many orders of magnitude less probable [83].
+- Within a planetary system, exchange of ejecta is well established (Martian meteorites reach Earth) [42]. Estimates find microbial survival on the way from Mars to Earth highly probable [182], but it has not been demonstrated. Between stellar systems, rock transfer in the field is many orders of magnitude less probable [83], while a Galaxy-wide model finds better prospects if organisms survive long enough [183].
 
 **Track Two: Directed Migration**
-- Advanced species actively establish cross-planetary nodes.
+- Advanced species actively establish cross-planetary nodes. Directed panspermia [185] sends only microorganisms. This paper also considers the migration of a civilization itself.
 - Depends on energy control, closed ecological systems, and manufacturing capability.
 - Requires thousands to millions of years of sustained construction.
 - Extremely vulnerable prior to construction completion.
@@ -1030,7 +1055,7 @@ The following claims require separate evidence even if both are entertained for 
 
 **Distinction Criteria for the Two Tracks:**
 
-If biology or biological fossils are discovered on Mars, Venus, or other celestial bodies in the future, distinguishing natural panspermia from directed migration will become a core scientific question. Possible criteria include:
+If biology or biological fossils are discovered on Mars, Venus, or other celestial bodies in the future, distinguishing natural panspermia from directed migration will become a core scientific question. Ginsburg et al. [183] also expected the distinction to be challenging. Possible criteria include:
 
 | Observable | Natural transfer or local alternatives | Question for a directed-transfer model |
 |-----------|---------------------------|---------------------------|
@@ -1040,7 +1065,9 @@ If biology or biological fossils are discovered on Mars, Venus, or other celesti
 | Spatial pattern | Impact trajectories and habitat selection | Does clustering persist after accounting for survey coverage? |
 | Associated material | Mineral structures and recent contamination | Is there independently dated evidence of manufacture? |
 
-**A discriminating prediction.** A relay that transmits a manufacturing tradition through Venus predicts a dated sequence of related artifacts. A distinctive change first documented on Venus should recur in later terrestrial examples and be absent from sufficiently sampled earlier Martian examples. Test this against convergence, preservation bias, contamination and a direct route. A secure terrestrial occurrence predating the proposed Venus innovation would reject that particular sequence. No such series is reported here.
+**A discriminating prediction.** Take the example of Mars through Venus to Earth. A relay that transmits a manufacturing tradition through Venus predicts a dated sequence of related artifacts. A distinctive change first documented on Venus should recur in later terrestrial examples and be absent from sufficiently sampled earlier Martian examples. Test this against convergence, preservation bias, contamination and a direct route. A secure terrestrial occurrence predating the proposed Venus innovation would reject that particular sequence without excluding other orders.
+
+Other forms of migration would leave different traces. Migration in the opposite direction should reverse the order of inheritance. After a return journey, a change that arose abroad should later appear at the place of origin. Dispersal should produce several branches of similar age that share early features and then diverge. No series of any of these kinds is reported here.
 
 ## X. Planetary-Level Severance & Civilization Reset Cycles · Credence: Very Low for the reset scenario
 
@@ -1091,39 +1118,39 @@ Human DNA also records population bottlenecks whose causes are incompletely unde
 
 The first three hypotheses are not mutually exclusive, and each is supported by independent lines of evidence. This framework proposes the fourth hypothesis as a supplement, not a replacement for the first three. Distinguishing among these hypotheses requires evidence independent of mythology itself (e.g., contemporaneous anomalies in the geological record, non-natural genetic markers in ancient DNA, etc.). It must be emphasized that, of the four, the fourth hypothesis (civilizational-rupture encoding) has the weakest evidential basis and is the most speculative: no evidence independent of mythology currently supports it, placing it below the first three — which are each backed by cognitive science, geology, or anthropology. It is offered to enumerate the possibility space, not to claim parity of credibility with the first three.
 
-### 10.4 Mars Phase: Possible Early Deployment Node
+### 10.4 Mars Node: One Possible Starting Point
 
 Re-examining the Mars civilization hypothesis from Part IV, Chapter VI within the interstellar deployment framework:
 
-- **The Martian habitability window (~4.1–3.5 billion years ago; most clement in the Noachian, with episodic water into the Hesperian to ~3.0 billion years ago [129]) may represent the first deployment attempt.**
+- **The Martian habitability window (~4.1–3.5 billion years ago; most clement in the Noachian, with episodic water into the Hesperian to ~3.0 billion years ago [129]) may correspond to an early deployment attempt if a civilization arose there.** Mars could also have been a destination or a stop for others (Section 9.2).
 - The choices facing Martian civilization (if it existed) in the face of environmental upheaval:
   - Constructing enclosed dome structures
-  - Transferring deployment to Earth
+  - Transferring deployment to Earth, Venus or other bodies
   - Establishing multi-node redundancy backups
-- **Earth may have served as the backup node following the failure of the Mars node.**
+- **Earth may have served as the backup node following the failure of the Mars node.** Conversely, Mars may have served as a backup node for a civilization from Earth or Venus.
 
-However, if interplanetary communication and energy networks were severed during the deployment process, the Earth node may never have completed initialization — leaving behind only biological-level seeding rather than a complete civilizational transfer.
+However, if interplanetary communication and energy networks were severed during the deployment process, the Earth node may never have completed initialization — leaving behind only biological-level seeding rather than a complete civilizational transfer. Shklovskii & Sagan [184] had imagined seeding as a backup of a home planet's genetic heritage. This paper then asks what else is needed when a civilization is to be backed up (Section 11.3).
 
-### 10.4b Venus Phase: Possible Mid-Period Deployment Node
+### 10.4b Venus Node: Possible Starting Point, Destination or Relay
 
 Re-examining the Venus civilization hypothesis from Part IV, Chapter VI-b within the interstellar deployment framework:
 
-- **Venus's possible habitable window (~4.2–0.7 billion years ago in optimistic GCM scenarios only [22]; disfavored by [59][126][127]) would have closed after Mars's (~4.1–3.5 billion years ago) but long before the emergence of Earth civilization.** In those scenarios Venus would be positioned as a potential relay node between Mars and Earth.
+- **Venus's possible habitable window (~4.2–0.7 billion years ago in optimistic GCM scenarios only [22]; disfavored by [59][126][127]) would have closed after Mars's (~4.1–3.5 billion years ago) but long before the emergence of Earth civilization.** In those scenarios Venus could be a starting point, a destination or a relay between Mars and Earth in either direction.
 - The choices facing Venus civilization (if it existed) in the face of the runaway greenhouse effect:
   - Migrating to the upper atmospheric habitable zone (atmospheric habitation model)
-  - Transferring deployment to Earth
+  - Transferring deployment to Earth, Mars or other bodies
   - Establishing Venus orbital facilities as observation and relay stations
 - **Earth may simultaneously serve as the common backup target following the failure of both the Mars and Venus nodes.**
 
-The Venus phase adds a key derivation to the deployment framework:
+The Venus node adds several derivations to the deployment framework:
 
 - If Mars civilization migrated to Venus ~3.5 billion years ago, this is possible only within the optimistic Way & Del Genio (2020) scenarios in which Venus was already temperate by ~4.2 billion years ago [22] — scenarios disfavored by [59][126][127]; in that case Venus may represent the first backup node for Martian civilization.
 - If a settlement existed on Venus and lost its habitat, relocation to Earth would be one possible response.
-- A relay, separate arrivals from Mars and Venus, a direct arrival from Mars and local development on Earth are distinct alternatives. The proposed chronology does not select among them.
+- A relay, separate arrivals from Mars and Venus, a direct arrival from Mars, migration in the opposite direction, return journeys, dispersal and local development on Earth are distinct scenarios. The proposed chronology does not select among them.
 
-### 10.5 Earth Phase: Biological Continuity & Civilization Rebuild
+### 10.5 Earth Node: Biological Continuity & Civilization Rebuild
 
-If Earth is indeed a receiving node from an interstellar deployment, then human history may not be an evolutionary story "starting from zero" but rather **a reboot following one (or multiple) incomplete deployments**.
+If Earth is indeed a receiving node from an interstellar deployment, then human history may not be an evolutionary story "starting from zero" but rather **a reboot following one (or multiple) incomplete deployments**. Earth could also have been a starting point. If an ancient Earth civilization existed (Part IV, Chapter VII), migration could have spread outward from Earth and later returned.
 
 Observations sometimes cited as consistent with this inference (each has an established conventional explanation, and none constitutes evidence for the inference):
 
@@ -1288,7 +1315,7 @@ The ongoing Seabed 2030 project [25] will continue to expand global seabed mappi
 ### 12.6 Mars & Lunar Subsurface Exploration
 
 - **Mars subsurface radar detection** (e.g., SHARAD [30], MARSIS [31]) — Searching for artificial cavities or structures beneath the Martian surface.
-- **Lunar lava tube detection** — Using lunar orbiter radar and gravity data to search for anomalous cavities.
+- **Lunar lava tube detection** — Using lunar orbiter radar and gravity data to search for anomalous cavities. Davies & Wagner [193] also proposed searching lunar orbiter images for artifacts.
 - **Sample return missions** — Retrieving samples from Martian or lunar subsurface to analyze for artificial material traces.
 
 **Determination criterion**: If Mars and lunar subsurface exploration reveals no artificial structures, then relevant base models can be weakened.
@@ -1301,7 +1328,7 @@ The ongoing Seabed 2030 project [25] will continue to expand global seabed mappi
 
 The three examples above illustrate the range of natural explanations. Radiolytic hydrogen release is one proposed explanation for the acceleration of 1I/'Oumuamua [174]. The discovery process has not been calibrated here for artificial objects. These examples alone supply no quantitative update on the abundance of probes.
 
-**A null-result test.** Define a signature and the survey population before classifying objects. Let $f$ be the population fraction with the signature and $q$ the probability of recovering it when present. Under independent sampling, common sensitivity and no false positives, the probability of zero detections in $n$ trials is $(1-fq)^n$. For $q>0$ the one-sided 95% upper confidence bound is
+**A null-result test.** Haqq-Misra & Kopparapu [187] used conditional probability to assess how far an incomplete search can rule out artifacts in the solar system. This section asks instead how tightly a null result limits the fraction of a population that carries a signature. Define a signature and the survey population before classifying objects. Let $f$ be the population fraction with the signature and $q$ the probability of recovering it when present. Under independent sampling, common sensitivity and no false positives, the probability of zero detections in $n$ trials is $(1-fq)^n$. For $q>0$ the one-sided 95% upper confidence bound is
 
 $$f_{95}=\min\left(1,\frac{1-0.05^{1/n}}{q}\right).$$
 
@@ -1328,9 +1355,9 @@ If advanced civilizations exist, and if their engineering converges with traject
 4. **Reduced electromagnetic and thermal signatures** — Metamaterials and superconducting shielding could lower detectable signatures below current detection thresholds in specific bands (Section 3.3.4); waste heat cannot be eliminated, only redistributed.
 5. **Computation** — Fault-tolerant quantum algorithms could accelerate particular simulation tasks. Any advantage depends on the problem and the total cost of correction and readout.
 6. **Multiple settlements** — A shared dependency can limit the benefit of a new site. In the three-site example, even knowing every pairwise failure probability leaves the risk of a network-wide miss undetermined.
-7. **Planetary relay (Very Low)** — Early conditions on Venus remain contested [59][126][127]. Even if the proposed surface relay were chronologically possible, distinguishing it from direct arrival or local origins would require independent, dated evidence of transmission.
+7. **Migration between planets (example relay: Very Low)** — No order is assumed, and migration could go back and forth or disperse. In the example of Mars, Venus and Earth, early conditions on Venus remain contested [59][126][127]. Even if the proposed surface relay were chronologically possible, distinguishing it from direct arrival or local origins would require independent, dated evidence of transmission.
 
-The most informative test of the relay would look for a change acquired at the proposed intermediate stop. For example, first establish a dated sequence of related artifacts on Mars, Venus and Earth. A distinctive manufacturing change that appears on Venus after the Martian examples and persists in younger terrestrial examples would favor a relay over a simple direct route. That comparison would require reliable provenance, dating uncertainties small enough to resolve the order, and checks for contamination, parallel invention and gaps in sampling. No such sequence is known.
+In this example, the most informative test of the relay would look for a change acquired at the proposed intermediate stop. For example, first establish a dated sequence of related artifacts on Mars, Venus and Earth. A distinctive manufacturing change that appears on Venus after the Martian examples and persists in younger terrestrial examples would favor a relay over a simple direct route. That comparison would require reliable provenance, dating uncertainties small enough to resolve the order, and checks for contamination, parallel invention and gaps in sampling. The same method applies to other orders, with an added check for features that later returned to the starting point or split into several branches (Section 9.3). No such sequence is known.
 
 A search can constrain only the signatures it could have recovered. The practical next steps are to measure recovery rates for specific surveys and to test whether a settlement can restore a critical service after losing external supplies. Both questions remain meaningful even if life arose independently on every inhabited world.
 
@@ -1360,6 +1387,8 @@ Conditional on extraterrestrial intelligence being involved in any reported phen
 4. **Biological-mechanical hybrids** — Deep fusion of organic life and mechanical systems.
 5. **Martian migration descendants** — Continuation of ancient Martian civilization migrated to Earth.
 6. **Venus migration descendants** — Continuation of ancient Venus civilization migrated to Earth following the runaway greenhouse effect.
+
+A close precedent is Lomas et al. [196], who sorted intelligences that might be concealed on Earth or the Moon into four types. One of these has a supernatural character and is not adopted here. This paper instead separates candidate sources by physical constraints and by results that would weaken them.
 
 In the human context, these radically different entities are compressed into the single term "alien."
 
@@ -1737,7 +1766,7 @@ The author used GPT models (GPT-5, GPT-6.3 Astra) and Claude models (Opus, Fable
 
 [168] Hutsemékers, D. et al. (2026). "Pre-perihelion evolution of the NiI/FeI abundance ratio in the coma of the interstellar comet 3I/ATLAS: From extreme to normal." *Astronomy & Astrophysics*, 706, A43. https://doi.org/10.1051/0004-6361/202557484
 
-[169] Hibberd, A., Crowl, A. & Loeb, A. (2025). "Is the Interstellar Object 3I/ATLAS Alien Technology?" arXiv:2507.12213 (preprint, not peer-reviewed). https://arxiv.org/abs/2507.12213
+[169] Hibberd, A., Crowl, A. & Loeb, A. (2025). "Is the Interstellar Object 3I/ATLAS Alien Technology?" arXiv:2507.12213 (preprint; arXiv also lists a 2025 journal version, peer-review status unconfirmed). https://arxiv.org/abs/2507.12213
 
 [170] Vera C. Rubin Observatory (2026). "Survey Progress." Rubin Observatory LSST Survey Strategy documentation. https://survey-strategy.lsst.io/progress/index.html
 
@@ -1762,3 +1791,33 @@ The author used GPT models (GPT-5, GPT-6.3 Astra) and Claude models (Opus, Fable
 [180] Keeter, B. (2014, January 20). "ISS Daily Summary Report – 01/20/14." *NASA ISS On-Orbit Status Report*. https://www.nasa.gov/blogs/stationreport/2014/01/20/iss-daily-summary-report-01-20-14/
 
 [181] Keeter, B. (2014, July 18). "ISS Daily Summary Report – 07/18/14." *NASA ISS On-Orbit Status Report*. https://www.nasa.gov/blogs/stationreport/2014/07/18/iss-daily-summary-report-07-18-14/
+
+[182] Mileikowsky, C. et al. (2000). "Natural Transfer of Viable Microbes in Space: 1. From Mars to Earth and Earth to Mars." *Icarus*, 145(2), 391–427. https://doi.org/10.1006/icar.1999.6317
+
+[183] Ginsburg, I., Lingam, M. & Loeb, A. (2018). "Galactic Panspermia." *The Astrophysical Journal Letters*, 868(1), L12. https://doi.org/10.3847/2041-8213/aaef2d
+
+[184] Shklovskii, I. S. & Sagan, C. (1966). *Intelligent Life in the Universe*, ch. 15, p. 211. Holden-Day. https://archive.org/details/intelligentlifei00shkl
+
+[185] Crick, F. H. C. & Orgel, L. E. (1973). "Directed panspermia." *Icarus*, 19(3), 341–346. https://doi.org/10.1016/0019-1035(73)90110-3
+
+[186] Wright, J. T. (2018). "Prior indigenous technological species." *International Journal of Astrobiology*, 17(1), 96–100. https://doi.org/10.1017/S1473550417000143 (Online first 2017, print 2018)
+
+[187] Haqq-Misra, J. & Kopparapu, R. K. (2012). "On the likelihood of non-terrestrial artifacts in the Solar System." *Acta Astronautica*, 72, 15–20. https://doi.org/10.1016/j.actaastro.2011.10.010
+
+[188] Hart, M. H. (1975). "An Explanation for the Absence of Extraterrestrials on Earth." *Quarterly Journal of the Royal Astronomical Society*, 16, 128–135. https://articles.adsabs.harvard.edu/pdf/1975QJRAS..16..128H
+
+[189] Tipler, F. J. (1980). "Extraterrestrial Intelligent Beings do not Exist." *Quarterly Journal of the Royal Astronomical Society*, 21, 267–281. https://articles.adsabs.harvard.edu/pdf/1980QJRAS..21..267T
+
+[190] Sagan, C. & Newman, W. I. (1983). "The Solipsist Approach to Extraterrestrial Intelligence." *Quarterly Journal of the Royal Astronomical Society*, 24, 113–121. https://articles.adsabs.harvard.edu/pdf/1983QJRAS..24..113S
+
+[191] Carroll-Nellenback, J., Frank, A., Wright, J. & Scharf, C. (2019). "The Fermi Paradox and the Aurora Effect: Exo-civilization Settlement, Expansion, and Steady States." *The Astronomical Journal*, 158(3), 117. https://doi.org/10.3847/1538-3881/ab31a3
+
+[192] Bracewell, R. N. (1960). "Communications from Superior Galactic Communities." *Nature*, 186, 670–671. https://doi.org/10.1038/186670a0
+
+[193] Davies, P. C. W. & Wagner, R. V. (2013). "Searching for alien artifacts on the moon." *Acta Astronautica*, 89, 261–265. https://doi.org/10.1016/j.actaastro.2011.10.022
+
+[194] Freitas, R. A. Jr. & Valdes, F. (1980). "A search for natural or artificial objects located at the Earth-Moon libration points." *Icarus*, 42(3), 442–447. https://doi.org/10.1016/0019-1035(80)90106-2
+
+[195] Landis, G. A. (2003). "Colonization of Venus." *AIP Conference Proceedings*, 654, 1193–1198. https://doi.org/10.1063/1.1541418
+
+[196] Lomas, T., Case, B. & Masters, M. P. (2024). "The Cryptoterrestrial Hypothesis: A Case for Scientific Openness to a Concealed Earthly Explanation for Unidentified Anomalous Phenomena." *Philosophy and Cosmology*, 33, 67–122. https://doi.org/10.29202/phil-cosm/33/3
