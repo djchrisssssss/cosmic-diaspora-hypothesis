@@ -2,7 +2,9 @@
 
 Kris Lai · Aomi Labs · Working paper 4.0.1 · 2026-12-15 · [正體中文](../zh-TW/SUMMARY-zh-TW.md)
 
-**Even a universe full of life could have no migration at all.** Imagine every suitable planet developing life independently. Counting suitable planets would still tell us little about how often life moves between them.
+**Unless the probability of abiogenesis is extremely low, the diffusion of life through the universe is a statistically likely outcome.** Diffusion here has two layers. Life can appear on many worlds, and it can spread between them. The first depends on the origin rate and the number of suitable planets. The second also depends on transfer and survival.
+
+The paper makes two further claims. "Alien" phenomena can be read as the collective projection of several kinds of source. If advanced civilizations exist, their choice of sites, concealment and energy needs would leave derivable physical and engineering signatures.
 
 ## What would distinguish the routes?
 

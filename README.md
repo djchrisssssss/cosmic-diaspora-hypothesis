@@ -38,10 +38,10 @@ The author-run checks compare metadata or test link access. A successful respons
 
 | Primary check | Entries |
 |---|---:|
-| DOI | 140 |
-| URL | 39 |
+| DOI | 151 |
+| URL | 43 |
 | arXiv | 2 |
-| **Total references** | **181** |
+| **Total references** | **196** |
 
 ## Reproduce the checks
 
